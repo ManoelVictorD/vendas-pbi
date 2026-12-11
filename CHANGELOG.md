@@ -4,6 +4,16 @@ Todas as mudanças relevantes deste projeto, em ordem reversa.
 
 ## [1.0.0] — 2026-12-11
 
+### Corrigido (pós-publicação, mesma passada — regra 23)
+
+- Secret scan (TruffleHog): a ação já passa `--fail` por padrão; o `--fail`
+  repetido em `extra_args` quebrava o job (`flag 'fail' cannot be repeated`,
+  run 48722308469). Removido de `extra_args`; job verde no HEAD seguinte.
+- Code scanning: 5 alertas abertos, todos do OSSF Scorecard com severidade
+  `None` (Fuzzing, CII-Best-Practices, SAST, Code-Review, Maintained) —
+  heurísticas de repo novo (sem PRs mergeados, < 90 dias); 0 alertas de
+  severidade `error`. Semgrep (SAST real) roda no CI a cada push.
+
 ### Adicionado
 
 - Dashboard interativo completo (GitHub Pages): KPIs com tendência vs.
