@@ -1,0 +1,68 @@
+-- Medidas DAX — vendas-pbi
+-- Colar em Power BI Desktop → fato_vendas → Nova medida.
+-- Mesma semântica do dashboard web (ver powerbi/modelo.md).
+
+Receita =
+SUM ( fato_vendas[total] )
+
+Pedidos =
+COUNTROWS ( fato_vendas )
+
+Ticket Médio =
+DIVIDE ( [Receita], [Pedidos], 0 )
+
+Itens Vendidos =
+SUM ( fato_vendas[quantidade] )
+
+-- Período anterior: mesmo tamanho, imediatamente antes do período filtrado.
+-- Uso: selecione um intervalo no segmentador de data; a medida compara com
+-- o intervalo anterior de mesmo tamanho.
+Receita Período Anterior =
+VAR DiasSelecionados =
+    DATEDIFF ( MIN ( dim_data[data] ), MAX ( dim_data[data] ), DAY ) + 1
+VAR FimAnterior =
+    MIN ( dim_data[data] ) - 1
+VAR InicioAnterior =
+    FimAnterior - DiasSelecionados + 1
+RETURN
+    CALCULATE (
+        [Receita],
+        dim_data[data] >= InicioAnterior,
+        dim_data[data] <= FimAnterior,
+        REMOVEFILTERS ( dim_data )
+    )
+
+Pedidos Período Anterior =
+VAR DiasSelecionados =
+    DATEDIFF ( MIN ( dim_data[data] ), MAX ( dim_data[data] ), DAY ) + 1
+VAR FimAnterior =
+    MIN ( dim_data[data] ) - 1
+VAR InicioAnterior =
+    FimAnterior - DiasSelecionados + 1
+RETURN
+    CALCULATE (
+        [Pedidos],
+        dim_data[data] >= InicioAnterior,
+        dim_data[data] <= FimAnterior,
+        REMOVEFILTERS ( dim_data )
+    )
+
+Crescimento Receita % =
+DIVIDE (
+    [Receita] - [Receita Período Anterior],
+    [Receita Período Anterior],
+    BLANK ()
+)
+
+Crescimento Pedidos % =
+DIVIDE (
+    [Pedidos] - [Pedidos Período Anterior],
+    [Pedidos Período Anterior],
+    BLANK ()
+)
+
+Participação Receita % =
+DIVIDE (
+    [Receita],
+    CALCULATE ( [Receita], REMOVEFILTERS ( dim_produto ) )
+)

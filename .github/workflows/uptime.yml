@@ -1,0 +1,59 @@
+# Monitoramento de uptime do Vendas PBI (baseline A28 — gratuito, sem
+# serviço externo).
+#
+# POR QUE ESTE WORKFLOW EXISTE: sem monitoramento, uma queda do site no
+# GitHub Pages só é percebida quando alguém reclama. A baseline (A28)
+# exige uptime monitorado com alerta chegando ao Manoel. A alternativa
+# gratuita é este check agendado no GitHub Actions — sem UptimeRobot, sem
+# plano pago.
+#
+# O QUE ELE FAZ (toda hora, sem custo):
+#   1. Site publicado — GET https://manoelvictord.github.io/vendas-pbi/
+#      (espera 200).
+# SE O CHECK FALHAR: o job falha (visível em Actions + e-mail do GitHub) E
+# abre uma issue "Monitoramento: Vendas PBI fora do ar" (só uma por vez — se
+# já houver uma aberta com o mesmo título, não duplica).
+#
+# O QUE ELE NÃO COBRE (registrado com honestidade): o conteúdo do site (o
+# check prova que o Pages responde, não que o dashboard renderiza). A
+# verificação do conteúdo continua sendo o teste manual no navegador.
+#
+# SEGURANÇA: nenhuma credencial — só um GET público. Sem `uses:` (nenhuma
+# Action de terceiros), então não há SHA para fixar — mas o workflow TEM
+# entrada no actions.lock (lista vazia `'.github/workflows/uptime.yml': []`):
+# o `gh actions-lock --verify` exige entrada para TODO workflow e falha com
+# "workflow has no lockfile entry" sem ela. Permissões mínimas
+# (contents: read + issues: write só para abrir a issue de alerta).
+name: Monitoramento (uptime)
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch: # manual, para testar
+
+permissions:
+  contents: read
+  issues: write # só para abrir a issue de alerta quando o check falha
+
+jobs:
+  uptime:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Site publicado responde 200
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 https://manoelvictord.github.io/vendas-pbi/)
+          echo "Pages: HTTP $code"
+          test "$code" = "200"
+
+      - name: Abrir issue de alerta (se ainda não houver uma aberta)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          titulo="Monitoramento: Vendas PBI fora do ar"
+          abertas=$(gh issue list --search "$titulo in:title state:open" --json number --jq 'length')
+          if [ "$abertas" = "0" ]; then
+            gh issue create --title "$titulo" --body "O monitoramento horário falhou em $(date -u +%Y-%m-%dT%H:%M:%SZ). Ver o run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Checar: deploy do GitHub Pages. Fechar a issue quando o site voltar (o próximo run verde confirma)."
+          else
+            echo "Já existe uma issue aberta de alerta — sem duplicar."
+          fi

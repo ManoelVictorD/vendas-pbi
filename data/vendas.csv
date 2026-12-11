@@ -1,0 +1,1501 @@
+id;data;produto;categoria;canal;vendedor;regiao;quantidade;preco_unitario;total
+1230;2025-01-01;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;5,23;5,23
+66;2025-01-02;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Centro-Oeste;1;16,10;16,10
+1166;2025-01-02;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Sudeste;7;6,91;48,37
+3;2025-01-03;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;1;12,10;12,10
+902;2025-01-03;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;1;8,39;8,39
+977;2025-01-03;Feijão carioca 1 kg;Mercearia;Marketplace;Ana Souza;Sul;1;8,54;8,54
+1312;2025-01-03;Óleo de soja 900 ml;Mercearia;Site;Ana Souza;Sudeste;1;7,62;7,62
+644;2025-01-06;Sabão em pó 1 kg;Limpeza;WhatsApp;Carla Mendes;Nordeste;6;12,30;73,80
+728;2025-01-06;Arroz branco 5 kg;Mercearia;Site;Ana Souza;Sudeste;1;25,88;25,88
+1237;2025-01-06;Arroz branco 5 kg;Mercearia;Representante;Ana Souza;Sudeste;1;25,64;25,64
+610;2025-01-07;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;5;4,98;24,90
+828;2025-01-07;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;4;5,19;20,76
+594;2025-01-08;Arroz branco 5 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;10;25,56;255,60
+935;2025-01-08;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sul;5;20,28;101,40
+1275;2025-01-08;Pão francês (kg);Padaria;WhatsApp;Ana Souza;Sul;4;17,31;69,24
+139;2025-01-09;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sudeste;2;7,22;14,44
+433;2025-01-09;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Sudeste;4;5,45;21,80
+497;2025-01-09;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sudeste;6;11,99;71,94
+1333;2025-01-10;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;3;12,77;38,31
+489;2025-01-11;Shampoo 350 ml;Higiene;Site;Fábio Nunes;Nordeste;4;15,99;63,96
+799;2025-01-11;Frango resfriado (kg);Açougue;Loja física;Fábio Nunes;Nordeste;1;12,63;12,63
+1470;2025-01-11;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;24,38;24,38
+25;2025-01-14;Ovos brancos 12 un.;Laticínios;Site;Fábio Nunes;Sudeste;4;13,41;53,64
+358;2025-01-15;Açúcar cristal 1 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;4;4,91;19,64
+580;2025-01-15;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Norte;4;13,35;53,40
+973;2025-01-15;Açúcar cristal 1 kg;Mercearia;Marketplace;Elisa Prado;Centro-Oeste;1;5,20;5,20
+32;2025-01-16;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Centro-Oeste;2;8,24;16,48
+920;2025-01-16;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Norte;2;13,28;26,56
+698;2025-01-17;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;8;19,70;157,60
+313;2025-01-19;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Nordeste;1;13,27;13,27
+930;2025-01-20;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;4;8,11;32,44
+1345;2025-01-20;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sul;9;7,11;63,99
+16;2025-01-21;Banana prata (kg);Hortifruti;WhatsApp;Fábio Nunes;Nordeste;2;6,84;13,68
+1478;2025-01-21;Ovos brancos 12 un.;Laticínios;Loja física;Elisa Prado;Centro-Oeste;2;14,30;28,60
+44;2025-01-23;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Centro-Oeste;1;15,24;15,24
+589;2025-01-23;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Norte;1;18,99;18,99
+1330;2025-01-23;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Nordeste;7;20,12;140,84
+43;2025-01-24;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;4;20,20;80,80
+974;2025-01-24;Shampoo 350 ml;Higiene;Site;Ana Souza;Sudeste;1;15,90;15,90
+1500;2025-01-24;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sudeste;2;5,65;11,30
+145;2025-01-25;Sabão em pó 1 kg;Limpeza;Site;Carla Mendes;Nordeste;4;12,41;49,64
+1270;2025-01-26;Café torrado 500 g;Mercearia;Representante;Fábio Nunes;Nordeste;5;19,56;97,80
+5;2025-01-27;Pão francês (kg);Padaria;WhatsApp;Bruno Lima;Centro-Oeste;1;17,30;17,30
+1070;2025-01-27;Leite integral 1 L;Laticínios;Representante;Ana Souza;Sul;2;5,38;10,76
+1157;2025-01-27;Ovos brancos 12 un.;Laticínios;Loja física;Ana Souza;Sul;3;13,28;39,84
+363;2025-01-28;Leite integral 1 L;Laticínios;WhatsApp;Diego Ramos;Sul;7;5,67;39,69
+52;2025-01-29;Arroz branco 5 kg;Mercearia;Marketplace;Elisa Prado;Centro-Oeste;1;25,12;25,12
+126;2025-01-29;Óleo de soja 900 ml;Mercearia;Loja física;Diego Ramos;Sul;1;7,52;7,52
+757;2025-01-29;Leite integral 1 L;Laticínios;Site;Diego Ramos;Sul;3;5,72;17,16
+1243;2025-01-29;Arroz branco 5 kg;Mercearia;WhatsApp;Diego Ramos;Sul;2;25,97;51,94
+1471;2025-01-29;Leite integral 1 L;Laticínios;Loja física;Elisa Prado;Centro-Oeste;1;5,54;5,54
+369;2025-01-30;Banana prata (kg);Hortifruti;Site;Ana Souza;Sul;1;6,85;6,85
+852;2025-01-30;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sudeste;1;7,14;7,14
+863;2025-01-30;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Norte;5;20,00;100,00
+223;2025-01-31;Sabão em pó 1 kg;Limpeza;Site;Fábio Nunes;Nordeste;1;12,33;12,33
+55;2025-02-01;Leite integral 1 L;Laticínios;Loja física;Carla Mendes;Norte;2;5,54;11,08
+1291;2025-02-01;Arroz branco 5 kg;Mercearia;WhatsApp;Carla Mendes;Nordeste;1;25,58;25,58
+1417;2025-02-01;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Norte;6;11,93;71,58
+332;2025-02-02;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;4;8,77;35,08
+556;2025-02-02;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;1;6,72;6,72
+1199;2025-02-02;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;2;4,89;9,78
+1359;2025-02-02;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sul;1;24,86;24,86
+209;2025-02-03;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;1;8,66;8,66
+704;2025-02-03;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;1;15,63;15,63
+1337;2025-02-03;Leite integral 1 L;Laticínios;Site;Fábio Nunes;Sudeste;4;5,38;21,52
+506;2025-02-04;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;1;12,26;12,26
+60;2025-02-05;Café torrado 500 g;Mercearia;WhatsApp;Carla Mendes;Norte;5;20,48;102,40
+1117;2025-02-05;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Nordeste;5;14,43;72,15
+1143;2025-02-05;Óleo de soja 900 ml;Mercearia;WhatsApp;Fábio Nunes;Nordeste;2;7,90;15,80
+1299;2025-02-05;Arroz branco 5 kg;Mercearia;Site;Fábio Nunes;Nordeste;1;26,07;26,07
+270;2025-02-06;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;3;5,07;15,21
+560;2025-02-06;Pão francês (kg);Padaria;WhatsApp;Ana Souza;Sul;1;17,05;17,05
+965;2025-02-06;Leite integral 1 L;Laticínios;Marketplace;Elisa Prado;Sul;6;5,58;33,48
+1163;2025-02-07;Shampoo 350 ml;Higiene;Loja física;Elisa Prado;Centro-Oeste;6;15,90;95,40
+917;2025-02-08;Ovos brancos 12 un.;Laticínios;Marketplace;Fábio Nunes;Sudeste;8;13,51;108,08
+1310;2025-02-08;Pão francês (kg);Padaria;Loja física;Ana Souza;Sul;6;16,34;98,04
+353;2025-02-09;Sabão em pó 1 kg;Limpeza;WhatsApp;Elisa Prado;Sul;1;13,42;13,42
+936;2025-02-09;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;4;8,75;35,00
+1363;2025-02-09;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;2;12,51;25,02
+535;2025-02-10;Óleo de soja 900 ml;Mercearia;Marketplace;Elisa Prado;Centro-Oeste;6;8,18;49,08
+736;2025-02-10;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sudeste;4;12,23;48,92
+991;2025-02-11;Ovos brancos 12 un.;Laticínios;WhatsApp;Fábio Nunes;Nordeste;6;14,57;87,42
+1128;2025-02-11;Açúcar cristal 1 kg;Mercearia;WhatsApp;Bruno Lima;Sudeste;3;4,98;14,94
+1171;2025-02-11;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sul;4;12,48;49,92
+65;2025-02-12;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;1;12,66;12,66
+890;2025-02-12;Banana prata (kg);Hortifruti;Marketplace;Carla Mendes;Norte;3;7,26;21,78
+743;2025-02-13;Açúcar cristal 1 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;1;4,82;4,82
+818;2025-02-13;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sudeste;6;15,13;90,78
+946;2025-02-13;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Centro-Oeste;4;8,26;33,04
+143;2025-02-14;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Nordeste;1;26,05;26,05
+182;2025-02-15;Óleo de soja 900 ml;Mercearia;Site;Carla Mendes;Norte;6;7,92;47,52
+298;2025-02-15;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Sudeste;2;5,33;10,66
+926;2025-02-15;Feijão carioca 1 kg;Mercearia;Site;Bruno Lima;Centro-Oeste;10;8,58;85,80
+574;2025-02-16;Shampoo 350 ml;Higiene;Marketplace;Elisa Prado;Centro-Oeste;2;16,29;32,58
+913;2025-02-16;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Norte;3;7,07;21,21
+1009;2025-02-16;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Centro-Oeste;6;8,04;48,24
+1390;2025-02-17;Feijão carioca 1 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;6;8,37;50,22
+678;2025-02-18;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Nordeste;3;16,63;49,89
+1089;2025-02-18;Sabão em pó 1 kg;Limpeza;Site;Carla Mendes;Norte;5;12,96;64,80
+645;2025-02-19;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;6;8,59;51,54
+251;2025-02-20;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Nordeste;3;13,45;40,35
+856;2025-02-20;Banana prata (kg);Hortifruti;WhatsApp;Bruno Lima;Centro-Oeste;6;6,74;40,44
+862;2025-02-20;Pão francês (kg);Padaria;Loja física;Ana Souza;Sul;2;16,16;32,32
+735;2025-02-21;Pão francês (kg);Padaria;WhatsApp;Ana Souza;Sul;4;17,45;69,80
+335;2025-02-22;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Centro-Oeste;3;20,41;61,23
+361;2025-02-22;Café torrado 500 g;Mercearia;Marketplace;Bruno Lima;Centro-Oeste;3;19,67;59,01
+983;2025-02-22;Óleo de soja 900 ml;Mercearia;Marketplace;Carla Mendes;Norte;6;7,87;47,22
+174;2025-02-23;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sul;3;6,68;20,04
+488;2025-02-24;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Nordeste;2;20,83;41,66
+274;2025-02-25;Pão francês (kg);Padaria;Marketplace;Bruno Lima;Centro-Oeste;1;16,88;16,88
+1145;2025-02-25;Ovos brancos 12 un.;Laticínios;WhatsApp;Diego Ramos;Sudeste;2;14,39;28,78
+1397;2025-02-25;Banana prata (kg);Hortifruti;Site;Bruno Lima;Centro-Oeste;2;7,24;14,48
+962;2025-02-26;Açúcar cristal 1 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;2;4,98;9,96
+1398;2025-02-26;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sul;1;5,70;5,70
+204;2025-02-27;Leite integral 1 L;Laticínios;Loja física;Elisa Prado;Sul;3;5,55;16,65
+334;2025-02-27;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;3;19,82;59,46
+761;2025-02-27;Açúcar cristal 1 kg;Mercearia;Site;Fábio Nunes;Sudeste;2;4,94;9,88
+955;2025-02-27;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Centro-Oeste;3;16,48;49,44
+1086;2025-02-27;Ovos brancos 12 un.;Laticínios;Marketplace;Carla Mendes;Norte;2;13,85;27,70
+1386;2025-02-27;Sabão em pó 1 kg;Limpeza;Loja física;Bruno Lima;Centro-Oeste;7;12,27;85,89
+682;2025-02-28;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sul;5;8,61;43,05
+206;2025-03-01;Pão francês (kg);Padaria;Loja física;Elisa Prado;Sul;2;16,29;32,58
+775;2025-03-01;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Norte;1;8,22;8,22
+975;2025-03-01;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sul;6;6,71;40,26
+1252;2025-03-01;Frango resfriado (kg);Açougue;Representante;Elisa Prado;Sul;3;12,46;37,38
+243;2025-03-02;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Norte;1;8,82;8,82
+512;2025-03-02;Sabão em pó 1 kg;Limpeza;Site;Ana Souza;Sudeste;2;12,78;25,56
+796;2025-03-02;Açúcar cristal 1 kg;Mercearia;Representante;Carla Mendes;Norte;1;5,20;5,20
+1323;2025-03-02;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Centro-Oeste;1;19,74;19,74
+135;2025-03-03;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;3;8,72;26,16
+397;2025-03-03;Feijão carioca 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;6;8,70;52,20
+679;2025-03-03;Arroz branco 5 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;4;25,86;103,44
+943;2025-03-03;Frango resfriado (kg);Açougue;Loja física;Fábio Nunes;Nordeste;1;12,05;12,05
+676;2025-03-04;Shampoo 350 ml;Higiene;Representante;Bruno Lima;Sudeste;5;15,11;75,55
+1495;2025-03-04;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sudeste;1;13,40;13,40
+938;2025-03-05;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;4;12,17;48,68
+950;2025-03-05;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Sul;1;20,16;20,16
+800;2025-03-07;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;6;12,00;72,00
+1414;2025-03-07;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sul;1;16,60;16,60
+385;2025-03-08;Frango resfriado (kg);Açougue;Marketplace;Bruno Lima;Centro-Oeste;7;13,08;91,56
+724;2025-03-08;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;3;8,73;26,19
+1262;2025-03-08;Óleo de soja 900 ml;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;1;7,99;7,99
+1436;2025-03-08;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;9;4,86;43,74
+455;2025-03-09;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Sudeste;4;24,12;96,48
+692;2025-03-09;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sul;2;8,51;17,02
+1030;2025-03-09;Ovos brancos 12 un.;Laticínios;Site;Elisa Prado;Centro-Oeste;5;14,20;71,00
+1160;2025-03-10;Ovos brancos 12 un.;Laticínios;WhatsApp;Ana Souza;Sudeste;2;13,35;26,70
+1450;2025-03-10;Café torrado 500 g;Mercearia;Site;Fábio Nunes;Sudeste;4;19,57;78,28
+1124;2025-03-11;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Norte;9;12,99;116,91
+408;2025-03-12;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;4;13,70;54,80
+1092;2025-03-12;Arroz branco 5 kg;Mercearia;Representante;Elisa Prado;Sul;1;24,84;24,84
+564;2025-03-13;Banana prata (kg);Hortifruti;Site;Elisa Prado;Centro-Oeste;1;7,12;7,12
+1135;2025-03-13;Pão francês (kg);Padaria;Site;Fábio Nunes;Nordeste;1;16,20;16,20
+1195;2025-03-13;Shampoo 350 ml;Higiene;Representante;Bruno Lima;Centro-Oeste;3;16,60;49,80
+1371;2025-03-13;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Nordeste;1;7,71;7,71
+200;2025-03-14;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;1;4,91;4,91
+344;2025-03-14;Sabão em pó 1 kg;Limpeza;Marketplace;Ana Souza;Sudeste;7;13,33;93,31
+508;2025-03-14;Banana prata (kg);Hortifruti;WhatsApp;Fábio Nunes;Nordeste;1;7,14;7,14
+567;2025-03-14;Shampoo 350 ml;Higiene;WhatsApp;Carla Mendes;Norte;1;16,40;16,40
+1334;2025-03-14;Pão francês (kg);Padaria;Site;Bruno Lima;Centro-Oeste;2;17,12;34,24
+1453;2025-03-14;Sabão em pó 1 kg;Limpeza;Site;Fábio Nunes;Sudeste;5;13,24;66,20
+727;2025-03-15;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;2;4,77;9,54
+883;2025-03-15;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;3;7,21;21,63
+601;2025-03-16;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Sudeste;2;16,89;33,78
+638;2025-03-16;Arroz branco 5 kg;Mercearia;WhatsApp;Ana Souza;Sul;1;24,80;24,80
+963;2025-03-16;Açúcar cristal 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;3;5,00;15,00
+1201;2025-03-16;Óleo de soja 900 ml;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;1;8,17;8,17
+1231;2025-03-16;Shampoo 350 ml;Higiene;Marketplace;Bruno Lima;Sudeste;1;15,85;15,85
+195;2025-03-17;Óleo de soja 900 ml;Mercearia;WhatsApp;Elisa Prado;Sul;9;7,59;68,31
+240;2025-03-17;Óleo de soja 900 ml;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;1;8,04;8,04
+381;2025-03-17;Café torrado 500 g;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;1;19,54;19,54
+788;2025-03-18;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sudeste;1;20,01;20,01
+1219;2025-03-18;Banana prata (kg);Hortifruti;Site;Diego Ramos;Sul;9;7,00;63,00
+1332;2025-03-18;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Nordeste;3;16,38;49,14
+259;2025-03-19;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sul;4;5,25;21,00
+748;2025-03-19;Pão francês (kg);Padaria;Marketplace;Bruno Lima;Centro-Oeste;1;17,66;17,66
+1063;2025-03-19;Óleo de soja 900 ml;Mercearia;WhatsApp;Fábio Nunes;Sudeste;4;7,87;31,48
+1197;2025-03-19;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;1;20,08;20,08
+238;2025-03-20;Sabão em pó 1 kg;Limpeza;Marketplace;Diego Ramos;Sudeste;1;13,13;13,13
+166;2025-03-21;Frango resfriado (kg);Açougue;WhatsApp;Ana Souza;Sul;3;11,96;35,88
+985;2025-03-21;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Norte;1;8,47;8,47
+189;2025-03-22;Açúcar cristal 1 kg;Mercearia;Representante;Fábio Nunes;Nordeste;1;5,19;5,19
+290;2025-03-22;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;2;8,34;16,68
+172;2025-03-23;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;3;24,28;72,84
+599;2025-03-23;Óleo de soja 900 ml;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;5;7,54;37,70
+823;2025-03-23;Café torrado 500 g;Mercearia;WhatsApp;Carla Mendes;Norte;4;20,02;80,08
+157;2025-03-24;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sudeste;3;16,30;48,90
+591;2025-03-24;Óleo de soja 900 ml;Mercearia;Marketplace;Carla Mendes;Norte;4;7,93;31,72
+1326;2025-03-24;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sul;1;13,22;13,22
+507;2025-03-26;Banana prata (kg);Hortifruti;Site;Bruno Lima;Sudeste;2;7,33;14,66
+437;2025-03-27;Arroz branco 5 kg;Mercearia;Site;Elisa Prado;Centro-Oeste;7;24,60;172,20
+625;2025-03-28;Feijão carioca 1 kg;Mercearia;Site;Ana Souza;Sudeste;6;8,34;50,04
+1273;2025-03-28;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;4;25,61;102,44
+549;2025-03-29;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Norte;6;12,29;73,74
+700;2025-03-29;Feijão carioca 1 kg;Mercearia;WhatsApp;Carla Mendes;Norte;6;8,85;53,10
+843;2025-03-29;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Sul;5;24,66;123,30
+317;2025-03-30;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sul;3;7,31;21,93
+1187;2025-03-30;Banana prata (kg);Hortifruti;Site;Fábio Nunes;Nordeste;3;7,12;21,36
+900;2025-03-31;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sudeste;1;5,31;5,31
+673;2025-04-01;Arroz branco 5 kg;Mercearia;Site;Elisa Prado;Centro-Oeste;5;24,77;123,85
+14;2025-04-02;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Centro-Oeste;10;7,66;76,60
+349;2025-04-02;Pão francês (kg);Padaria;WhatsApp;Diego Ramos;Sul;3;16,38;49,14
+383;2025-04-03;Café torrado 500 g;Mercearia;Site;Ana Souza;Sul;3;19,56;58,68
+1366;2025-04-03;Leite integral 1 L;Laticínios;Representante;Fábio Nunes;Nordeste;2;5,53;11,06
+320;2025-04-04;Leite integral 1 L;Laticínios;Site;Carla Mendes;Norte;2;5,41;10,82
+654;2025-04-04;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;5;12,17;60,85
+931;2025-04-04;Arroz branco 5 kg;Mercearia;Site;Elisa Prado;Sul;5;24,36;121,80
+1046;2025-04-08;Pão francês (kg);Padaria;Loja física;Bruno Lima;Centro-Oeste;3;16,30;48,90
+1274;2025-04-08;Arroz branco 5 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;9;24,74;222,66
+897;2025-04-09;Frango resfriado (kg);Açougue;Marketplace;Carla Mendes;Norte;1;11,94;11,94
+940;2025-04-09;Pão francês (kg);Padaria;Representante;Diego Ramos;Sudeste;3;16,76;50,28
+1121;2025-04-09;Ovos brancos 12 un.;Laticínios;WhatsApp;Bruno Lima;Sudeste;10;13,38;133,80
+941;2025-04-10;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;1;5,23;5,23
+671;2025-04-11;Pão francês (kg);Padaria;WhatsApp;Diego Ramos;Sul;1;17,10;17,10
+982;2025-04-11;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sul;2;12,39;24,78
+1066;2025-04-11;Arroz branco 5 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;2;25,69;51,38
+1384;2025-04-11;Arroz branco 5 kg;Mercearia;Representante;Carla Mendes;Norte;3;25,19;75,57
+154;2025-04-13;Banana prata (kg);Hortifruti;WhatsApp;Bruno Lima;Sudeste;2;6,84;13,68
+281;2025-04-13;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;4;16,41;65,64
+28;2025-04-14;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;1;4,74;4,74
+29;2025-04-14;Arroz branco 5 kg;Mercearia;Marketplace;Carla Mendes;Norte;1;23,80;23,80
+505;2025-04-14;Banana prata (kg);Hortifruti;WhatsApp;Bruno Lima;Centro-Oeste;1;6,93;6,93
+1455;2025-04-14;Feijão carioca 1 kg;Mercearia;WhatsApp;Bruno Lima;Sudeste;6;8,53;51,18
+378;2025-04-15;Pão francês (kg);Padaria;Marketplace;Elisa Prado;Sul;3;16,31;48,93
+681;2025-04-15;Sabão em pó 1 kg;Limpeza;Loja física;Bruno Lima;Sudeste;2;12,66;25,32
+1034;2025-04-15;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Nordeste;2;12,93;25,86
+230;2025-04-16;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Norte;1;19,20;19,20
+1044;2025-04-17;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;6;5,12;30,72
+1210;2025-04-19;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Centro-Oeste;6;6,78;40,68
+733;2025-04-20;Shampoo 350 ml;Higiene;Representante;Fábio Nunes;Nordeste;5;15,80;79,00
+1214;2025-04-20;Banana prata (kg);Hortifruti;Site;Ana Souza;Sul;6;7,07;42,42
+840;2025-04-21;Ovos brancos 12 un.;Laticínios;Representante;Bruno Lima;Centro-Oeste;1;14,58;14,58
+1357;2025-04-21;Shampoo 350 ml;Higiene;Site;Bruno Lima;Centro-Oeste;3;15,19;45,57
+1457;2025-04-21;Leite integral 1 L;Laticínios;WhatsApp;Ana Souza;Sudeste;3;5,73;17,19
+322;2025-04-24;Shampoo 350 ml;Higiene;WhatsApp;Fábio Nunes;Sudeste;3;16,30;48,90
+850;2025-04-24;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;4,86;4,86
+13;2025-04-25;Óleo de soja 900 ml;Mercearia;Loja física;Diego Ramos;Sul;4;7,81;31,24
+1002;2025-04-25;Sabão em pó 1 kg;Limpeza;Representante;Bruno Lima;Sudeste;6;12,71;76,26
+1176;2025-04-25;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Sudeste;4;7,56;30,24
+146;2025-04-26;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sudeste;7;7,34;51,38
+908;2025-04-26;Arroz branco 5 kg;Mercearia;Marketplace;Ana Souza;Sul;1;24,28;24,28
+730;2025-04-27;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;6;4,81;28,86
+759;2025-04-27;Ovos brancos 12 un.;Laticínios;Loja física;Elisa Prado;Centro-Oeste;4;14,36;57,44
+797;2025-04-27;Açúcar cristal 1 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;1;4,75;4,75
+1129;2025-04-27;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Sudeste;4;7,04;28,16
+1272;2025-04-27;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sudeste;6;13,18;79,08
+1309;2025-04-27;Frango resfriado (kg);Açougue;Site;Ana Souza;Sudeste;3;12,88;38,64
+413;2025-04-28;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sul;1;4,98;4,98
+19;2025-04-29;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;2;4,98;9,96
+123;2025-04-29;Frango resfriado (kg);Açougue;Site;Elisa Prado;Centro-Oeste;7;12,17;85,19
+180;2025-04-30;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sul;6;5,29;31,74
+436;2025-04-30;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sul;3;8,72;26,16
+854;2025-04-30;Sabão em pó 1 kg;Limpeza;Marketplace;Bruno Lima;Sudeste;4;12,33;49,32
+708;2025-05-01;Frango resfriado (kg);Açougue;WhatsApp;Carla Mendes;Norte;4;13,10;52,40
+923;2025-05-01;Shampoo 350 ml;Higiene;Representante;Bruno Lima;Sudeste;2;15,60;31,20
+1058;2025-05-01;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;1;12,72;12,72
+1204;2025-05-01;Açúcar cristal 1 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;2;4,96;9,92
+553;2025-05-02;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sul;5;12,98;64,90
+112;2025-05-03;Leite integral 1 L;Laticínios;WhatsApp;Carla Mendes;Nordeste;3;5,58;16,74
+1106;2025-05-03;Óleo de soja 900 ml;Mercearia;Site;Ana Souza;Sudeste;2;7,80;15,60
+1372;2025-05-03;Shampoo 350 ml;Higiene;WhatsApp;Fábio Nunes;Sudeste;1;15,32;15,32
+531;2025-05-04;Banana prata (kg);Hortifruti;Site;Ana Souza;Sudeste;1;7,07;7,07
+686;2025-05-04;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Sudeste;2;5,54;11,08
+1348;2025-05-04;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Nordeste;2;13,19;26,38
+1015;2025-05-06;Banana prata (kg);Hortifruti;WhatsApp;Carla Mendes;Norte;2;6,87;13,74
+1369;2025-05-06;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;3;12,06;36,18
+1472;2025-05-06;Feijão carioca 1 kg;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;4;8,61;34,44
+1485;2025-05-06;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Norte;1;8,05;8,05
+1490;2025-05-06;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Nordeste;1;5,67;5,67
+64;2025-05-07;Sabão em pó 1 kg;Limpeza;WhatsApp;Diego Ramos;Sul;9;12,26;110,34
+1022;2025-05-07;Arroz branco 5 kg;Mercearia;Site;Ana Souza;Sudeste;1;24,41;24,41
+1152;2025-05-07;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Sudeste;5;16,11;80,55
+350;2025-05-08;Banana prata (kg);Hortifruti;Representante;Diego Ramos;Sudeste;3;6,92;20,76
+1178;2025-05-08;Frango resfriado (kg);Açougue;Representante;Carla Mendes;Nordeste;10;12,58;125,80
+1341;2025-05-08;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sul;2;12,55;25,10
+205;2025-05-09;Frango resfriado (kg);Açougue;WhatsApp;Diego Ramos;Sudeste;1;12,44;12,44
+405;2025-05-09;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Nordeste;3;13,85;41,55
+158;2025-05-10;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Norte;2;6,66;13,32
+219;2025-05-10;Arroz branco 5 kg;Mercearia;Marketplace;Diego Ramos;Sul;3;25,00;75,00
+429;2025-05-10;Sabão em pó 1 kg;Limpeza;WhatsApp;Elisa Prado;Sul;1;12,81;12,81
+1090;2025-05-10;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Centro-Oeste;5;7,53;37,65
+402;2025-05-11;Açúcar cristal 1 kg;Mercearia;Loja física;Carla Mendes;Norte;2;5,04;10,08
+1217;2025-05-11;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Sudeste;6;20,01;120,06
+362;2025-05-12;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Centro-Oeste;9;13,55;121,95
+1370;2025-05-12;Shampoo 350 ml;Higiene;Loja física;Fábio Nunes;Sudeste;5;15,76;78,80
+122;2025-05-13;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Centro-Oeste;3;6,87;20,61
+837;2025-05-15;Pão francês (kg);Padaria;Loja física;Bruno Lima;Centro-Oeste;3;16,47;49,41
+1421;2025-05-15;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Centro-Oeste;8;14,23;113,84
+127;2025-05-16;Banana prata (kg);Hortifruti;Marketplace;Carla Mendes;Nordeste;3;6,80;20,40
+278;2025-05-16;Feijão carioca 1 kg;Mercearia;Site;Fábio Nunes;Sudeste;1;8,62;8,62
+689;2025-05-16;Café torrado 500 g;Mercearia;Marketplace;Carla Mendes;Nordeste;5;20,31;101,55
+27;2025-05-17;Pão francês (kg);Padaria;Loja física;Carla Mendes;Nordeste;2;16,57;33,14
+118;2025-05-17;Pão francês (kg);Padaria;WhatsApp;Bruno Lima;Centro-Oeste;9;17,71;159,39
+829;2025-05-17;Sabão em pó 1 kg;Limpeza;Marketplace;Elisa Prado;Centro-Oeste;5;12,83;64,15
+1056;2025-05-17;Café torrado 500 g;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;5;19,21;96,05
+121;2025-05-20;Café torrado 500 g;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;1;19,20;19,20
+438;2025-05-20;Ovos brancos 12 un.;Laticínios;WhatsApp;Elisa Prado;Sul;1;14,16;14,16
+1293;2025-05-20;Shampoo 350 ml;Higiene;Site;Elisa Prado;Sul;5;15,30;76,50
+809;2025-05-22;Feijão carioca 1 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;6;8,22;49,32
+494;2025-05-23;Açúcar cristal 1 kg;Mercearia;WhatsApp;Carla Mendes;Norte;3;4,85;14,55
+1216;2025-05-23;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Nordeste;4;16,61;66,44
+1221;2025-05-23;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Norte;3;12,76;38,28
+1306;2025-05-23;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sudeste;6;15,76;94,56
+1158;2025-05-24;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Nordeste;5;16,32;81,60
+161;2025-05-26;Pão francês (kg);Padaria;Site;Ana Souza;Sul;1;17,39;17,39
+903;2025-05-26;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;1;16,06;16,06
+992;2025-05-28;Pão francês (kg);Padaria;Site;Ana Souza;Sul;1;17,45;17,45
+1115;2025-05-28;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;2;16,19;32,38
+392;2025-05-29;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;6;11,95;71,70
+398;2025-05-29;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;7;19,86;139,02
+780;2025-05-30;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;3;6,66;19,98
+1060;2025-05-30;Frango resfriado (kg);Açougue;Site;Diego Ramos;Sul;2;12,97;25,94
+208;2025-05-31;Café torrado 500 g;Mercearia;WhatsApp;Ana Souza;Sudeste;4;20,81;83,24
+113;2025-06-01;Shampoo 350 ml;Higiene;WhatsApp;Ana Souza;Sudeste;2;15,26;30,52
+772;2025-06-01;Café torrado 500 g;Mercearia;Marketplace;Ana Souza;Sul;8;20,36;162,88
+1118;2025-06-01;Ovos brancos 12 un.;Laticínios;WhatsApp;Diego Ramos;Sudeste;1;14,17;14,17
+1308;2025-06-02;Shampoo 350 ml;Higiene;Loja física;Fábio Nunes;Nordeste;1;15,67;15,67
+1251;2025-06-03;Pão francês (kg);Padaria;Loja física;Ana Souza;Sul;6;17,51;105,06
+319;2025-06-05;Ovos brancos 12 un.;Laticínios;WhatsApp;Fábio Nunes;Nordeste;3;14,48;43,44
+590;2025-06-05;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sudeste;1;13,10;13,10
+741;2025-06-05;Óleo de soja 900 ml;Mercearia;Site;Ana Souza;Sudeste;1;8,10;8,10
+933;2025-06-05;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Nordeste;4;7,21;28,84
+94;2025-06-06;Feijão carioca 1 kg;Mercearia;Representante;Bruno Lima;Sudeste;5;8,54;42,70
+949;2025-06-06;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Centro-Oeste;2;5,34;10,68
+80;2025-06-07;Óleo de soja 900 ml;Mercearia;Site;Diego Ramos;Sudeste;2;7,76;15,52
+431;2025-06-07;Ovos brancos 12 un.;Laticínios;Representante;Fábio Nunes;Sudeste;1;14,58;14,58
+1283;2025-06-07;Shampoo 350 ml;Higiene;WhatsApp;Bruno Lima;Sudeste;2;15,33;30,66
+1463;2025-06-07;Frango resfriado (kg);Açougue;Site;Fábio Nunes;Sudeste;10;11,93;119,30
+280;2025-06-08;Café torrado 500 g;Mercearia;Marketplace;Ana Souza;Sudeste;7;19,94;139,58
+984;2025-06-08;Frango resfriado (kg);Açougue;WhatsApp;Ana Souza;Sudeste;6;12,66;75,96
+836;2025-06-09;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Norte;1;15,32;15,32
+1203;2025-06-09;Frango resfriado (kg);Açougue;Marketplace;Diego Ramos;Sul;6;12,11;72,66
+1426;2025-06-09;Shampoo 350 ml;Higiene;Site;Ana Souza;Sudeste;1;15,88;15,88
+403;2025-06-10;Sabão em pó 1 kg;Limpeza;Representante;Fábio Nunes;Sudeste;1;12,95;12,95
+1328;2025-06-10;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Centro-Oeste;7;8,24;57,68
+283;2025-06-12;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sudeste;2;19,59;39,18
+288;2025-06-12;Shampoo 350 ml;Higiene;Representante;Fábio Nunes;Nordeste;2;15,92;31,84
+386;2025-06-12;Óleo de soja 900 ml;Mercearia;Loja física;Diego Ramos;Sul;1;7,59;7,59
+544;2025-06-13;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sul;6;26,09;156,54
+551;2025-06-13;Pão francês (kg);Padaria;WhatsApp;Ana Souza;Sudeste;8;17,31;138,48
+768;2025-06-13;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Centro-Oeste;7;12,00;84,00
+207;2025-06-15;Açúcar cristal 1 kg;Mercearia;Site;Ana Souza;Sul;11;5,02;55,22
+737;2025-06-15;Leite integral 1 L;Laticínios;Loja física;Carla Mendes;Nordeste;7;5,37;37,59
+740;2025-06-15;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Sudeste;2;6,74;13,48
+967;2025-06-15;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;3;12,83;38,49
+1032;2025-06-15;Sabão em pó 1 kg;Limpeza;Loja física;Elisa Prado;Sul;3;12,61;37,83
+1406;2025-06-15;Óleo de soja 900 ml;Mercearia;Loja física;Ana Souza;Sul;9;8,28;74,52
+720;2025-06-17;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Centro-Oeste;3;7,14;21,42
+282;2025-06-18;Frango resfriado (kg);Açougue;Loja física;Fábio Nunes;Sudeste;3;12,82;38,46
+1113;2025-06-18;Frango resfriado (kg);Açougue;Marketplace;Fábio Nunes;Sudeste;7;12,60;88,20
+119;2025-06-19;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sul;10;25,52;255,20
+784;2025-06-20;Ovos brancos 12 un.;Laticínios;WhatsApp;Bruno Lima;Centro-Oeste;1;13,94;13,94
+907;2025-06-20;Banana prata (kg);Hortifruti;WhatsApp;Elisa Prado;Centro-Oeste;1;7,04;7,04
+1146;2025-06-20;Feijão carioca 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;8;8,75;70,00
+866;2025-06-21;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sul;11;8,41;92,51
+1107;2025-06-21;Açúcar cristal 1 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;2;4,91;9,82
+111;2025-06-22;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;3;20,41;61,23
+263;2025-06-22;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Centro-Oeste;8;5,76;46,08
+325;2025-06-22;Banana prata (kg);Hortifruti;Site;Fábio Nunes;Nordeste;2;6,70;13,40
+357;2025-06-22;Ovos brancos 12 un.;Laticínios;Representante;Fábio Nunes;Nordeste;3;13,62;40,86
+1255;2025-06-22;Shampoo 350 ml;Higiene;Loja física;Elisa Prado;Sul;7;15,43;108,01
+1487;2025-06-22;Açúcar cristal 1 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;6;4,91;29,46
+430;2025-06-24;Shampoo 350 ml;Higiene;WhatsApp;Bruno Lima;Centro-Oeste;6;16,41;98,46
+881;2025-06-24;Leite integral 1 L;Laticínios;Site;Bruno Lima;Sudeste;8;5,76;46,08
+981;2025-06-24;Sabão em pó 1 kg;Limpeza;Site;Ana Souza;Sul;10;13,47;134,70
+1285;2025-06-24;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Centro-Oeste;1;7,90;7,90
+435;2025-06-25;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;1;8,70;8,70
+623;2025-06-25;Leite integral 1 L;Laticínios;Site;Ana Souza;Sudeste;5;5,26;26,30
+738;2025-06-25;Óleo de soja 900 ml;Mercearia;WhatsApp;Fábio Nunes;Nordeste;5;7,75;38,75
+104;2025-06-26;Ovos brancos 12 un.;Laticínios;Loja física;Ana Souza;Sul;1;13,45;13,45
+133;2025-06-27;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;3;19,38;58,14
+173;2025-06-27;Pão francês (kg);Padaria;Representante;Elisa Prado;Centro-Oeste;3;16,85;50,55
+898;2025-06-27;Óleo de soja 900 ml;Mercearia;Loja física;Diego Ramos;Sudeste;2;7,99;15,98
+106;2025-06-28;Sabão em pó 1 kg;Limpeza;Site;Fábio Nunes;Nordeste;2;13,07;26,14
+641;2025-06-28;Óleo de soja 900 ml;Mercearia;WhatsApp;Fábio Nunes;Nordeste;4;8,02;32,08
+783;2025-06-28;Leite integral 1 L;Laticínios;Site;Fábio Nunes;Sudeste;3;5,69;17,07
+100;2025-06-29;Shampoo 350 ml;Higiene;Loja física;Elisa Prado;Centro-Oeste;2;16,13;32,26
+583;2025-06-29;Ovos brancos 12 un.;Laticínios;WhatsApp;Bruno Lima;Centro-Oeste;8;14,08;112,64
+1038;2025-06-29;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;2;5,20;10,40
+1240;2025-06-29;Pão francês (kg);Padaria;Loja física;Bruno Lima;Sudeste;5;17,07;85,35
+1190;2025-06-30;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;6;8,30;49,80
+1461;2025-06-30;Pão francês (kg);Padaria;Loja física;Elisa Prado;Sul;1;17,17;17,17
+124;2025-07-01;Café torrado 500 g;Mercearia;Representante;Ana Souza;Sul;4;20,71;82,84
+272;2025-07-01;Shampoo 350 ml;Higiene;WhatsApp;Ana Souza;Sudeste;3;16,02;48,06
+495;2025-07-01;Café torrado 500 g;Mercearia;Site;Ana Souza;Sudeste;1;19,58;19,58
+635;2025-07-01;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;1;6,80;6,80
+1137;2025-07-01;Banana prata (kg);Hortifruti;Site;Ana Souza;Sul;1;7,12;7,12
+1235;2025-07-01;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Centro-Oeste;1;5,57;5,57
+648;2025-07-02;Óleo de soja 900 ml;Mercearia;Loja física;Diego Ramos;Sudeste;1;7,92;7,92
+128;2025-07-03;Leite integral 1 L;Laticínios;WhatsApp;Fábio Nunes;Sudeste;1;5,50;5,50
+1458;2025-07-03;Arroz branco 5 kg;Mercearia;WhatsApp;Carla Mendes;Norte;8;25,07;200,56
+516;2025-07-04;Café torrado 500 g;Mercearia;WhatsApp;Carla Mendes;Nordeste;1;20,35;20,35
+1475;2025-07-04;Shampoo 350 ml;Higiene;Representante;Ana Souza;Sul;6;16,03;96,18
+467;2025-07-05;Shampoo 350 ml;Higiene;Loja física;Fábio Nunes;Nordeste;5;16,59;82,95
+1003;2025-07-05;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Norte;5;7,89;39,45
+1239;2025-07-06;Leite integral 1 L;Laticínios;Site;Fábio Nunes;Sudeste;1;5,25;5,25
+421;2025-07-07;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;2;23,90;47,80
+348;2025-07-08;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sul;2;12,22;24,44
+254;2025-07-09;Leite integral 1 L;Laticínios;Marketplace;Diego Ramos;Sul;1;5,66;5,66
+26;2025-07-10;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Norte;7;25,61;179,27
+922;2025-07-10;Frango resfriado (kg);Açougue;Loja física;Fábio Nunes;Sudeste;2;12,17;24,34
+1360;2025-07-10;Açúcar cristal 1 kg;Mercearia;WhatsApp;Bruno Lima;Sudeste;1;5,24;5,24
+107;2025-07-12;Shampoo 350 ml;Higiene;WhatsApp;Diego Ramos;Sul;5;16,63;83,15
+1098;2025-07-12;Ovos brancos 12 un.;Laticínios;WhatsApp;Elisa Prado;Sul;1;13,93;13,93
+197;2025-07-13;Óleo de soja 900 ml;Mercearia;Loja física;Ana Souza;Sudeste;2;7,59;15,18
+752;2025-07-13;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sudeste;2;12,84;25,68
+1244;2025-07-13;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sul;1;7,17;7,17
+1055;2025-07-14;Açúcar cristal 1 kg;Mercearia;Marketplace;Bruno Lima;Centro-Oeste;2;4,76;9,52
+336;2025-07-15;Ovos brancos 12 un.;Laticínios;Site;Diego Ramos;Sudeste;5;13,66;68,30
+865;2025-07-15;Frango resfriado (kg);Açougue;Representante;Elisa Prado;Centro-Oeste;1;12,37;12,37
+1405;2025-07-15;Feijão carioca 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;7;8,43;59,01
+75;2025-07-16;Leite integral 1 L;Laticínios;Site;Ana Souza;Sul;1;5,56;5,56
+1286;2025-07-16;Sabão em pó 1 kg;Limpeza;Marketplace;Elisa Prado;Sul;5;13,05;65,25
+131;2025-07-17;Leite integral 1 L;Laticínios;Marketplace;Fábio Nunes;Sudeste;4;5,34;21,36
+477;2025-07-17;Café torrado 500 g;Mercearia;Loja física;Diego Ramos;Sudeste;5;19,40;97,00
+496;2025-07-17;Leite integral 1 L;Laticínios;WhatsApp;Fábio Nunes;Sudeste;2;5,30;10,60
+422;2025-07-18;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Centro-Oeste;2;15,55;31,10
+668;2025-07-19;Pão francês (kg);Padaria;Representante;Fábio Nunes;Sudeste;5;17,00;85,00
+1047;2025-07-19;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sudeste;1;5,52;5,52
+1380;2025-07-19;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sudeste;1;25,98;25,98
+443;2025-07-21;Óleo de soja 900 ml;Mercearia;Site;Ana Souza;Sudeste;4;8,13;32,52
+1173;2025-07-21;Arroz branco 5 kg;Mercearia;Representante;Bruno Lima;Sudeste;1;26,10;26,10
+1481;2025-07-21;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Nordeste;7;5,64;39,48
+371;2025-07-22;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;2;8,86;17,72
+479;2025-07-22;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sul;7;12,36;86,52
+569;2025-07-22;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Nordeste;4;7,75;31,00
+84;2025-07-23;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;2;4,76;9,52
+499;2025-07-23;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Sudeste;2;5,47;10,94
+595;2025-07-23;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Sudeste;3;6,71;20,13
+473;2025-07-24;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sul;3;5,63;16,89
+1382;2025-07-24;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Nordeste;4;12,26;49,04
+155;2025-07-26;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;2;6,94;13,88
+1077;2025-07-27;Feijão carioca 1 kg;Mercearia;Site;Ana Souza;Sudeste;3;8,40;25,20
+434;2025-07-28;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Sudeste;4;7,51;30,04
+1315;2025-07-28;Óleo de soja 900 ml;Mercearia;Site;Ana Souza;Sudeste;1;7,64;7,64
+287;2025-07-30;Banana prata (kg);Hortifruti;Site;Diego Ramos;Sul;2;6,67;13,34
+331;2025-07-30;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Norte;1;19,19;19,19
+459;2025-07-30;Óleo de soja 900 ml;Mercearia;WhatsApp;Elisa Prado;Sul;5;8,13;40,65
+1376;2025-07-30;Café torrado 500 g;Mercearia;Marketplace;Fábio Nunes;Sudeste;6;19,75;118,50
+1339;2025-08-03;Frango resfriado (kg);Açougue;Site;Diego Ramos;Sul;8;12,01;96,08
+35;2025-08-04;Sabão em pó 1 kg;Limpeza;Marketplace;Carla Mendes;Norte;4;12,79;51,16
+593;2025-08-04;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Nordeste;1;5,63;5,63
+418;2025-08-05;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;3;8,38;25,14
+1427;2025-08-06;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;4;5,18;20,72
+231;2025-08-07;Leite integral 1 L;Laticínios;Site;Elisa Prado;Centro-Oeste;4;5,33;21,32
+271;2025-08-07;Ovos brancos 12 un.;Laticínios;Marketplace;Elisa Prado;Centro-Oeste;1;13,91;13,91
+1019;2025-08-07;Sabão em pó 1 kg;Limpeza;Site;Ana Souza;Sul;8;13,04;104,32
+163;2025-08-08;Frango resfriado (kg);Açougue;Loja física;Bruno Lima;Centro-Oeste;2;12,03;24,06
+457;2025-08-08;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Sul;5;7,94;39,70
+749;2025-08-08;Banana prata (kg);Hortifruti;WhatsApp;Carla Mendes;Nordeste;2;6,65;13,30
+1073;2025-08-08;Pão francês (kg);Padaria;Marketplace;Ana Souza;Sul;1;16,36;16,36
+1367;2025-08-08;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sul;2;5,71;11,42
+1492;2025-08-09;Feijão carioca 1 kg;Mercearia;Marketplace;Bruno Lima;Sudeste;2;8,85;17,70
+321;2025-08-11;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Sul;4;7,07;28,28
+586;2025-08-11;Açúcar cristal 1 kg;Mercearia;WhatsApp;Bruno Lima;Sudeste;5;5,07;25,35
+70;2025-08-12;Pão francês (kg);Padaria;Representante;Ana Souza;Sul;8;16,48;131,84
+447;2025-08-12;Ovos brancos 12 un.;Laticínios;WhatsApp;Fábio Nunes;Sudeste;1;13,78;13,78
+1184;2025-08-12;Frango resfriado (kg);Açougue;Representante;Fábio Nunes;Sudeste;11;11,93;131,23
+1224;2025-08-12;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;5;4,92;24,60
+1431;2025-08-12;Açúcar cristal 1 kg;Mercearia;Site;Bruno Lima;Centro-Oeste;2;4,93;9,86
+1466;2025-08-12;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Sudeste;7;5,42;37,94
+620;2025-08-13;Arroz branco 5 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;2;24,62;49,24
+1082;2025-08-13;Frango resfriado (kg);Açougue;WhatsApp;Diego Ramos;Sul;1;12,95;12,95
+563;2025-08-14;Sabão em pó 1 kg;Limpeza;Marketplace;Fábio Nunes;Nordeste;1;13,40;13,40
+1432;2025-08-15;Café torrado 500 g;Mercearia;WhatsApp;Bruno Lima;Sudeste;2;19,26;38,52
+216;2025-08-16;Banana prata (kg);Hortifruti;WhatsApp;Elisa Prado;Centro-Oeste;5;6,76;33,80
+1144;2025-08-16;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;4;4,91;19,64
+242;2025-08-17;Frango resfriado (kg);Açougue;WhatsApp;Ana Souza;Sul;1;12,30;12,30
+59;2025-08-18;Leite integral 1 L;Laticínios;Marketplace;Diego Ramos;Sudeste;1;5,61;5,61
+989;2025-08-18;Feijão carioca 1 kg;Mercearia;Site;Ana Souza;Sul;1;8,07;8,07
+1266;2025-08-18;Shampoo 350 ml;Higiene;WhatsApp;Diego Ramos;Sul;9;16,58;149,22
+267;2025-08-19;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Nordeste;1;12,97;12,97
+1329;2025-08-19;Ovos brancos 12 un.;Laticínios;Representante;Diego Ramos;Sul;4;13,57;54,28
+1489;2025-08-19;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;1;19,78;19,78
+1338;2025-08-20;Leite integral 1 L;Laticínios;WhatsApp;Elisa Prado;Centro-Oeste;4;5,75;23,00
+1342;2025-08-20;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;1;8,14;8,14
+476;2025-08-21;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Nordeste;4;12,75;51,00
+517;2025-08-21;Frango resfriado (kg);Açougue;WhatsApp;Ana Souza;Sudeste;3;11,89;35,67
+1259;2025-08-21;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sul;3;12,97;38,91
+1403;2025-08-22;Shampoo 350 ml;Higiene;WhatsApp;Bruno Lima;Sudeste;2;16,43;32,86
+910;2025-08-23;Sabão em pó 1 kg;Limpeza;Marketplace;Diego Ramos;Sul;4;12,76;51,04
+1041;2025-08-23;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Nordeste;1;12,99;12,99
+359;2025-08-24;Pão francês (kg);Padaria;Loja física;Diego Ramos;Sudeste;8;16,21;129,68
+669;2025-08-25;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;1;8,63;8,63
+36;2025-08-26;Frango resfriado (kg);Açougue;WhatsApp;Fábio Nunes;Sudeste;1;13,07;13,07
+76;2025-08-26;Ovos brancos 12 un.;Laticínios;WhatsApp;Elisa Prado;Sul;1;14,43;14,43
+368;2025-08-28;Café torrado 500 g;Mercearia;Marketplace;Fábio Nunes;Sudeste;3;19,19;57,57
+882;2025-08-28;Banana prata (kg);Hortifruti;Representante;Fábio Nunes;Sudeste;4;6,77;27,08
+1101;2025-08-28;Banana prata (kg);Hortifruti;WhatsApp;Carla Mendes;Norte;2;7,23;14,46
+1383;2025-08-28;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sul;1;7,00;7,00
+299;2025-08-29;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;2;12,60;25,20
+519;2025-08-29;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sul;1;7,27;7,27
+994;2025-08-30;Leite integral 1 L;Laticínios;Representante;Ana Souza;Sul;6;5,50;33,00
+285;2025-08-31;Arroz branco 5 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;4;24,07;96,28
+168;2025-09-02;Açúcar cristal 1 kg;Mercearia;Site;Fábio Nunes;Sudeste;2;5,16;10,32
+596;2025-09-02;Café torrado 500 g;Mercearia;WhatsApp;Ana Souza;Sul;3;19,62;58,86
+1295;2025-09-02;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Nordeste;2;16,71;33,42
+1451;2025-09-02;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Centro-Oeste;2;13,57;27,14
+1126;2025-09-03;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;5;8,85;44,25
+1233;2025-09-03;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Nordeste;1;19,72;19,72
+1381;2025-09-04;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Nordeste;1;8,86;8,86
+525;2025-09-06;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Nordeste;2;25,05;50,10
+711;2025-09-06;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;2;24,44;48,88
+714;2025-09-06;Café torrado 500 g;Mercearia;Representante;Elisa Prado;Sul;1;20,35;20,35
+721;2025-09-06;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sudeste;1;16,51;16,51
+827;2025-09-06;Ovos brancos 12 un.;Laticínios;Loja física;Ana Souza;Sudeste;4;14,14;56,56
+1279;2025-09-06;Açúcar cristal 1 kg;Mercearia;Loja física;Carla Mendes;Nordeste;5;4,91;24,55
+1389;2025-09-06;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sudeste;7;5,51;38,57
+1439;2025-09-06;Banana prata (kg);Hortifruti;Site;Carla Mendes;Norte;2;6,76;13,52
+656;2025-09-07;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sudeste;11;12,91;142,01
+1346;2025-09-07;Ovos brancos 12 un.;Laticínios;Site;Bruno Lima;Sudeste;8;13,78;110,24
+649;2025-09-08;Feijão carioca 1 kg;Mercearia;Marketplace;Carla Mendes;Nordeste;1;8,57;8,57
+756;2025-09-09;Shampoo 350 ml;Higiene;WhatsApp;Ana Souza;Sul;2;16,16;32,32
+1253;2025-09-09;Açúcar cristal 1 kg;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;3;4,79;14,37
+171;2025-09-10;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sudeste;1;20,52;20,52
+367;2025-09-10;Sabão em pó 1 kg;Limpeza;WhatsApp;Ana Souza;Sul;1;12,41;12,41
+1188;2025-09-10;Frango resfriado (kg);Açougue;Loja física;Bruno Lima;Centro-Oeste;2;12,32;24,64
+687;2025-09-12;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Nordeste;1;16,97;16,97
+810;2025-09-12;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;7,95;7,95
+134;2025-09-13;Café torrado 500 g;Mercearia;Site;Ana Souza;Sudeste;7;19,82;138,74
+186;2025-09-13;Sabão em pó 1 kg;Limpeza;Site;Carla Mendes;Norte;1;12,99;12,99
+1042;2025-09-13;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sul;1;18,99;18,99
+160;2025-09-14;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;20,35;20,35
+661;2025-09-14;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Norte;3;7,04;21,12
+1024;2025-09-14;Ovos brancos 12 un.;Laticínios;Marketplace;Fábio Nunes;Nordeste;1;13,63;13,63
+201;2025-09-15;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Centro-Oeste;4;19,26;77,04
+1075;2025-09-15;Feijão carioca 1 kg;Mercearia;Marketplace;Carla Mendes;Norte;3;8,08;24,24
+30;2025-09-17;Sabão em pó 1 kg;Limpeza;WhatsApp;Ana Souza;Sul;6;13,28;79,68
+257;2025-09-17;Pão francês (kg);Padaria;WhatsApp;Fábio Nunes;Sudeste;1;16,14;16,14
+337;2025-09-17;Banana prata (kg);Hortifruti;WhatsApp;Carla Mendes;Nordeste;4;6,66;26,64
+419;2025-09-18;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Nordeste;6;8,54;51,24
+295;2025-09-19;Arroz branco 5 kg;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;2;25,54;51,08
+501;2025-09-19;Arroz branco 5 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;6;24,96;149,76
+804;2025-09-19;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;1;8,69;8,69
+997;2025-09-19;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;4;20,05;80,20
+1467;2025-09-19;Feijão carioca 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;7;8,51;59,57
+78;2025-09-20;Frango resfriado (kg);Açougue;WhatsApp;Bruno Lima;Sudeste;1;12,53;12,53
+1014;2025-09-20;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Nordeste;2;17,16;34,32
+529;2025-09-21;Shampoo 350 ml;Higiene;Marketplace;Carla Mendes;Norte;4;16,62;66,48
+602;2025-09-21;Frango resfriado (kg);Açougue;Representante;Ana Souza;Sul;1;11,98;11,98
+253;2025-09-22;Açúcar cristal 1 kg;Mercearia;Representante;Ana Souza;Sul;2;4,87;9,74
+20;2025-09-23;Frango resfriado (kg);Açougue;Site;Carla Mendes;Nordeste;6;12,92;77,52
+475;2025-09-23;Arroz branco 5 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;2;25,19;50,38
+1062;2025-09-23;Café torrado 500 g;Mercearia;Marketplace;Carla Mendes;Norte;6;20,35;122,10
+1301;2025-09-23;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sul;4;23,97;95,88
+522;2025-09-24;Leite integral 1 L;Laticínios;WhatsApp;Elisa Prado;Centro-Oeste;4;5,59;22,36
+803;2025-09-24;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Norte;2;7,17;14,34
+105;2025-09-25;Leite integral 1 L;Laticínios;Site;Fábio Nunes;Sudeste;3;5,42;16,26
+514;2025-09-25;Óleo de soja 900 ml;Mercearia;Site;Diego Ramos;Sul;4;8,19;32,76
+786;2025-09-25;Sabão em pó 1 kg;Limpeza;Site;Fábio Nunes;Sudeste;4;13,09;52,36
+213;2025-09-26;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Nordeste;5;15,14;75,70
+859;2025-09-26;Pão francês (kg);Padaria;Loja física;Bruno Lima;Sudeste;1;16,44;16,44
+1212;2025-09-27;Frango resfriado (kg);Açougue;WhatsApp;Carla Mendes;Nordeste;2;12,26;24,52
+1208;2025-09-28;Shampoo 350 ml;Higiene;WhatsApp;Ana Souza;Sul;3;15,52;46,56
+395;2025-09-30;Pão francês (kg);Padaria;WhatsApp;Elisa Prado;Sul;3;17,09;51,27
+877;2025-10-01;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;3;24,65;73,95
+17;2025-10-03;Leite integral 1 L;Laticínios;Site;Carla Mendes;Nordeste;4;5,49;21,96
+234;2025-10-03;Frango resfriado (kg);Açougue;Site;Fábio Nunes;Nordeste;2;12,87;25,74
+651;2025-10-03;Sabão em pó 1 kg;Limpeza;WhatsApp;Elisa Prado;Sul;4;13,04;52,16
+763;2025-10-03;Feijão carioca 1 kg;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;7;8,13;56,91
+211;2025-10-04;Pão francês (kg);Padaria;Loja física;Bruno Lima;Sudeste;12;16,87;202,44
+352;2025-10-04;Arroz branco 5 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;2;24,73;49,46
+978;2025-10-04;Sabão em pó 1 kg;Limpeza;Site;Bruno Lima;Sudeste;5;12,71;63,55
+577;2025-10-05;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Sudeste;1;6,95;6,95
+905;2025-10-05;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;5;8,20;41,00
+884;2025-10-07;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sul;2;7,24;14,48
+1123;2025-10-07;Ovos brancos 12 un.;Laticínios;Site;Carla Mendes;Nordeste;4;13,49;53,96
+248;2025-10-08;Shampoo 350 ml;Higiene;WhatsApp;Elisa Prado;Centro-Oeste;1;16,45;16,45
+356;2025-10-08;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Nordeste;9;12,97;116,73
+861;2025-10-08;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;3;11,87;35,61
+1228;2025-10-08;Pão francês (kg);Padaria;WhatsApp;Elisa Prado;Sul;7;17,61;123,27
+130;2025-10-10;Pão francês (kg);Padaria;Loja física;Ana Souza;Sudeste;2;16,10;32,20
+1395;2025-10-11;Açúcar cristal 1 kg;Mercearia;Marketplace;Ana Souza;Sudeste;2;4,93;9,86
+415;2025-10-12;Ovos brancos 12 un.;Laticínios;WhatsApp;Carla Mendes;Norte;1;13,40;13,40
+690;2025-10-12;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sudeste;7;7,03;49,21
+869;2025-10-12;Leite integral 1 L;Laticínios;Loja física;Elisa Prado;Centro-Oeste;9;5,37;48,33
+1379;2025-10-12;Açúcar cristal 1 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;1;4,86;4,86
+74;2025-10-13;Arroz branco 5 kg;Mercearia;Site;Carla Mendes;Nordeste;1;25,27;25,27
+82;2025-10-13;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sudeste;1;19,58;19,58
+324;2025-10-13;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Sudeste;1;16,54;16,54
+1164;2025-10-13;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Sudeste;5;7,13;35,65
+1165;2025-10-15;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;7;8,57;59,99
+1409;2025-10-16;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Nordeste;2;7,99;15,98
+790;2025-10-17;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Norte;7;23,94;167,58
+528;2025-10-18;Leite integral 1 L;Laticínios;WhatsApp;Fábio Nunes;Sudeste;1;5,31;5,31
+585;2025-10-18;Banana prata (kg);Hortifruti;WhatsApp;Carla Mendes;Nordeste;1;6,85;6,85
+1054;2025-10-18;Arroz branco 5 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;1;24,67;24,67
+948;2025-10-19;Café torrado 500 g;Mercearia;Site;Ana Souza;Sudeste;4;20,25;81,00
+1040;2025-10-20;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Centro-Oeste;2;14,44;28,88
+1247;2025-10-20;Frango resfriado (kg);Açougue;Representante;Carla Mendes;Nordeste;6;12,53;75,18
+502;2025-10-21;Sabão em pó 1 kg;Limpeza;Representante;Elisa Prado;Centro-Oeste;1;13,19;13,19
+725;2025-10-21;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Nordeste;1;5,50;5,50
+871;2025-10-21;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Norte;1;12,87;12,87
+1422;2025-10-21;Frango resfriado (kg);Açougue;WhatsApp;Fábio Nunes;Nordeste;7;12,78;89,46
+825;2025-10-23;Banana prata (kg);Hortifruti;Marketplace;Fábio Nunes;Nordeste;2;7,31;14,62
+1298;2025-10-23;Feijão carioca 1 kg;Mercearia;Representante;Ana Souza;Sul;6;8,10;48,60
+707;2025-10-24;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Sudeste;1;5,67;5,67
+1006;2025-10-24;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sul;1;8,59;8,59
+817;2025-10-25;Shampoo 350 ml;Higiene;WhatsApp;Bruno Lima;Centro-Oeste;4;15,19;60,76
+1193;2025-10-25;Pão francês (kg);Padaria;WhatsApp;Elisa Prado;Centro-Oeste;4;17,23;68,92
+95;2025-10-26;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Sul;5;8,01;40,05
+699;2025-10-26;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sul;1;24,01;24,01
+1108;2025-10-26;Ovos brancos 12 un.;Laticínios;Loja física;Ana Souza;Sudeste;2;14,29;28,58
+1162;2025-10-27;Ovos brancos 12 un.;Laticínios;Marketplace;Carla Mendes;Norte;4;13,78;55,12
+653;2025-10-28;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;2;25,41;50,82
+667;2025-10-28;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;1;5,22;5,22
+675;2025-10-28;Açúcar cristal 1 kg;Mercearia;Representante;Bruno Lima;Sudeste;2;5,15;10,30
+773;2025-10-28;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sul;1;24,85;24,85
+11;2025-10-29;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Sul;9;4,79;43,11
+1391;2025-10-29;Banana prata (kg);Hortifruti;Site;Fábio Nunes;Sudeste;2;6,98;13,96
+1396;2025-10-29;Feijão carioca 1 kg;Mercearia;Marketplace;Fábio Nunes;Nordeste;4;8,59;34,36
+774;2025-10-30;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;1;23,75;23,75
+1104;2025-10-30;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;12;25,50;306,00
+776;2025-10-31;Frango resfriado (kg);Açougue;Marketplace;Ana Souza;Sul;4;12,95;51,80
+527;2025-11-02;Pão francês (kg);Padaria;Marketplace;Elisa Prado;Centro-Oeste;2;17,32;34,64
+581;2025-11-02;Pão francês (kg);Padaria;Site;Diego Ramos;Sul;1;16,46;16,46
+650;2025-11-02;Leite integral 1 L;Laticínios;Representante;Diego Ramos;Sul;5;5,76;28,80
+202;2025-11-04;Sabão em pó 1 kg;Limpeza;WhatsApp;Carla Mendes;Norte;1;13,04;13,04
+629;2025-11-05;Frango resfriado (kg);Açougue;Site;Bruno Lima;Sudeste;1;12,57;12,57
+1076;2025-11-05;Feijão carioca 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;1;8,40;8,40
+1294;2025-11-05;Sabão em pó 1 kg;Limpeza;Marketplace;Carla Mendes;Norte;11;12,53;137,83
+1378;2025-11-05;Leite integral 1 L;Laticínios;Loja física;Carla Mendes;Norte;1;5,74;5,74
+1462;2025-11-05;Café torrado 500 g;Mercearia;Marketplace;Elisa Prado;Centro-Oeste;2;19,46;38,92
+503;2025-11-07;Shampoo 350 ml;Higiene;WhatsApp;Fábio Nunes;Sudeste;6;15,13;90,78
+703;2025-11-07;Banana prata (kg);Hortifruti;WhatsApp;Elisa Prado;Sul;3;6,69;20,07
+339;2025-11-08;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;3;5,17;15,51
+448;2025-11-08;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sul;3;8,26;24,78
+370;2025-11-09;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Nordeste;2;7,76;15,52
+424;2025-11-10;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;4;12,35;49,40
+860;2025-11-10;Sabão em pó 1 kg;Limpeza;Representante;Elisa Prado;Sul;3;13,46;40,38
+543;2025-11-11;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Norte;2;12,96;25,92
+86;2025-11-12;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sudeste;3;23,70;71,10
+1140;2025-11-12;Feijão carioca 1 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;1;8,78;8,78
+642;2025-11-13;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Sul;1;6,89;6,89
+293;2025-11-14;Shampoo 350 ml;Higiene;Representante;Carla Mendes;Nordeste;5;15,71;78,55
+646;2025-11-14;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Nordeste;5;19,29;96,45
+723;2025-11-14;Sabão em pó 1 kg;Limpeza;WhatsApp;Fábio Nunes;Nordeste;1;12,58;12,58
+932;2025-11-14;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Nordeste;2;24,85;49,70
+1246;2025-11-14;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sudeste;1;5,31;5,31
+621;2025-11-15;Açúcar cristal 1 kg;Mercearia;Marketplace;Fábio Nunes;Nordeste;1;5,12;5,12
+744;2025-11-16;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;7;8,29;58,03
+835;2025-11-16;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;3;5,03;15,09
+555;2025-11-17;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Centro-Oeste;5;6,76;33,80
+99;2025-11-18;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;1;4,82;4,82
+1480;2025-11-18;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Norte;3;25,84;77,52
+210;2025-11-19;Banana prata (kg);Hortifruti;Representante;Elisa Prado;Centro-Oeste;2;7,20;14,40
+493;2025-11-19;Leite integral 1 L;Laticínios;WhatsApp;Elisa Prado;Centro-Oeste;10;5,33;53,30
+1297;2025-11-19;Ovos brancos 12 un.;Laticínios;Loja física;Diego Ramos;Sudeste;11;14,35;157,85
+1430;2025-11-19;Leite integral 1 L;Laticínios;Loja física;Carla Mendes;Norte;3;5,40;16,20
+147;2025-11-20;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Centro-Oeste;2;8,24;16,48
+483;2025-11-21;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Norte;1;12,80;12,80
+658;2025-11-21;Pão francês (kg);Padaria;Loja física;Bruno Lima;Sudeste;1;17,49;17,49
+312;2025-11-22;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Centro-Oeste;1;5,65;5,65
+925;2025-11-23;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Sudeste;4;16,44;65,76
+347;2025-11-24;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sul;5;5,58;27,90
+1028;2025-11-24;Pão francês (kg);Padaria;Loja física;Carla Mendes;Nordeste;1;16,34;16,34
+1418;2025-11-24;Pão francês (kg);Padaria;WhatsApp;Ana Souza;Sudeste;3;16,89;50,67
+217;2025-11-25;Arroz branco 5 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;3;24,00;72,00
+575;2025-11-25;Ovos brancos 12 un.;Laticínios;WhatsApp;Diego Ramos;Sudeste;1;14,23;14,23
+841;2025-11-25;Sabão em pó 1 kg;Limpeza;Site;Diego Ramos;Sudeste;1;12,78;12,78
+911;2025-11-26;Shampoo 350 ml;Higiene;Loja física;Fábio Nunes;Nordeste;1;16,29;16,29
+1132;2025-11-26;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Sudeste;1;7,94;7,94
+1147;2025-11-26;Ovos brancos 12 un.;Laticínios;Marketplace;Diego Ramos;Sudeste;1;14,26;14,26
+1172;2025-11-26;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Nordeste;6;20,29;121,74
+2;2025-11-27;Frango resfriado (kg);Açougue;Site;Bruno Lima;Sudeste;5;12,63;63,15
+934;2025-11-27;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Sudeste;12;19,86;238,32
+1016;2025-11-27;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sul;9;12,49;112,41
+1416;2025-11-27;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;4;24,51;98,04
+410;2025-11-28;Shampoo 350 ml;Higiene;Site;Elisa Prado;Sul;7;15,82;110,74
+487;2025-11-28;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;5;25,30;126,50
+1036;2025-11-28;Arroz branco 5 kg;Mercearia;Site;Fábio Nunes;Sudeste;3;25,32;75,96
+12;2025-11-29;Feijão carioca 1 kg;Mercearia;Representante;Bruno Lima;Centro-Oeste;2;8,42;16,84
+1263;2025-11-29;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;3;12,79;38,37
+1355;2025-11-29;Ovos brancos 12 un.;Laticínios;WhatsApp;Ana Souza;Sul;7;14,09;98,63
+375;2025-11-30;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Centro-Oeste;1;20,37;20,37
+888;2025-11-30;Frango resfriado (kg);Açougue;WhatsApp;Carla Mendes;Nordeste;7;12,83;89,81
+1010;2025-12-01;Shampoo 350 ml;Higiene;Loja física;Fábio Nunes;Nordeste;3;16,51;49,53
+144;2025-12-02;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Sudeste;1;7,56;7,56
+1350;2025-12-02;Frango resfriado (kg);Açougue;Representante;Fábio Nunes;Sudeste;1;12,87;12,87
+8;2025-12-03;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Centro-Oeste;3;12,09;36,27
+559;2025-12-04;Ovos brancos 12 un.;Laticínios;Site;Carla Mendes;Nordeste;8;13,60;108,80
+1154;2025-12-04;Shampoo 350 ml;Higiene;WhatsApp;Fábio Nunes;Nordeste;4;15,15;60,60
+1488;2025-12-04;Feijão carioca 1 kg;Mercearia;WhatsApp;Carla Mendes;Nordeste;1;8,44;8,44
+627;2025-12-05;Café torrado 500 g;Mercearia;Representante;Diego Ramos;Sul;1;19,04;19,04
+1078;2025-12-05;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Sudeste;4;5,42;21,68
+51;2025-12-06;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Nordeste;2;5,49;10,98
+1211;2025-12-06;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sudeste;1;5,70;5,70
+1456;2025-12-06;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sul;4;15,64;62,56
+37;2025-12-07;Ovos brancos 12 un.;Laticínios;Site;Elisa Prado;Centro-Oeste;2;14,46;28,92
+354;2025-12-07;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Centro-Oeste;2;7,30;14,60
+409;2025-12-07;Leite integral 1 L;Laticínios;Loja física;Elisa Prado;Centro-Oeste;7;5,70;39,90
+1413;2025-12-07;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Sul;1;7,87;7,87
+1460;2025-12-07;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sul;2;19,02;38,04
+310;2025-12-08;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Sudeste;8;6,65;53,20
+380;2025-12-08;Sabão em pó 1 kg;Limpeza;WhatsApp;Fábio Nunes;Sudeste;4;13,49;53,96
+1097;2025-12-09;Ovos brancos 12 un.;Laticínios;WhatsApp;Fábio Nunes;Nordeste;4;13,81;55,24
+22;2025-12-10;Frango resfriado (kg);Açougue;Site;Ana Souza;Sudeste;2;12,71;25,42
+351;2025-12-10;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Centro-Oeste;4;7,89;31,56
+794;2025-12-10;Óleo de soja 900 ml;Mercearia;WhatsApp;Ana Souza;Sul;1;8,12;8,12
+1250;2025-12-10;Arroz branco 5 kg;Mercearia;Loja física;Elisa Prado;Sul;2;24,86;49,72
+98;2025-12-11;Óleo de soja 900 ml;Mercearia;Site;Carla Mendes;Norte;1;8,08;8,08
+34;2025-12-12;Pão francês (kg);Padaria;Site;Diego Ramos;Sul;12;17,35;208,20
+406;2025-12-12;Pão francês (kg);Padaria;Loja física;Ana Souza;Sul;12;16,20;194,40
+1105;2025-12-12;Pão francês (kg);Padaria;Loja física;Elisa Prado;Sul;4;17,48;69,92
+712;2025-12-13;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;5;7,07;35,35
+1052;2025-12-14;Açúcar cristal 1 kg;Mercearia;Marketplace;Elisa Prado;Sul;2;5,20;10,40
+1206;2025-12-14;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Sudeste;5;20,22;101,10
+572;2025-12-15;Feijão carioca 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;8;8,40;67,20
+762;2025-12-15;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;2;20,72;41,44
+834;2025-12-15;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;2;24,59;49,18
+1005;2025-12-15;Arroz branco 5 kg;Mercearia;Site;Diego Ramos;Sudeste;3;24,31;72,93
+1155;2025-12-15;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;23,67;23,67
+414;2025-12-17;Ovos brancos 12 un.;Laticínios;Representante;Ana Souza;Sudeste;2;13,74;27,48
+441;2025-12-17;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;1;12,10;12,10
+894;2025-12-17;Shampoo 350 ml;Higiene;Loja física;Elisa Prado;Sul;2;15,60;31,20
+811;2025-12-19;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;6;12,40;74,40
+425;2025-12-20;Sabão em pó 1 kg;Limpeza;Marketplace;Fábio Nunes;Sudeste;2;12,82;25,64
+460;2025-12-20;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;2;12,81;25,62
+1148;2025-12-20;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Centro-Oeste;1;12,07;12,07
+545;2025-12-21;Café torrado 500 g;Mercearia;Site;Ana Souza;Sul;2;20,08;40,16
+1012;2025-12-21;Feijão carioca 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;1;8,65;8,65
+1327;2025-12-21;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;20,38;20,38
+1412;2025-12-21;Óleo de soja 900 ml;Mercearia;Site;Diego Ramos;Sul;9;8,24;74,16
+291;2025-12-22;Pão francês (kg);Padaria;Site;Carla Mendes;Norte;5;17,34;86,70
+1111;2025-12-23;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;2;14,54;29,08
+152;2025-12-24;Shampoo 350 ml;Higiene;WhatsApp;Bruno Lima;Sudeste;2;16,63;33,26
+1125;2025-12-24;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sudeste;1;25,24;25,24
+655;2025-12-25;Frango resfriado (kg);Açougue;Marketplace;Bruno Lima;Sudeste;3;12,95;38,85
+346;2025-12-26;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;1;5,22;5,22
+1282;2025-12-28;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Sudeste;1;7,27;7,27
+1423;2025-12-28;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Nordeste;8;17,39;139,12
+42;2025-12-29;Ovos brancos 12 un.;Laticínios;Loja física;Elisa Prado;Centro-Oeste;2;13,29;26,58
+753;2025-12-29;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sudeste;4;6,84;27,36
+986;2025-12-29;Sabão em pó 1 kg;Limpeza;WhatsApp;Fábio Nunes;Nordeste;2;12,43;24,86
+9;2025-12-30;Feijão carioca 1 kg;Mercearia;Representante;Diego Ramos;Sul;4;8,35;33,40
+523;2025-12-30;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sul;7;25,69;179,83
+808;2025-12-30;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;11;16,40;180,40
+953;2025-12-30;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Norte;2;8,73;17,46
+1254;2025-12-30;Frango resfriado (kg);Açougue;WhatsApp;Diego Ramos;Sul;4;12,28;49,12
+617;2025-12-31;Arroz branco 5 kg;Mercearia;Marketplace;Carla Mendes;Norte;1;24,34;24,34
+1321;2025-12-31;Arroz branco 5 kg;Mercearia;Marketplace;Fábio Nunes;Sudeste;2;24,76;49,52
+79;2026-01-01;Banana prata (kg);Hortifruti;WhatsApp;Elisa Prado;Centro-Oeste;10;6,70;67,00
+116;2026-01-01;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Sul;1;5,05;5,05
+868;2026-01-02;Óleo de soja 900 ml;Mercearia;WhatsApp;Fábio Nunes;Nordeste;3;7,60;22,80
+449;2026-01-03;Arroz branco 5 kg;Mercearia;Marketplace;Ana Souza;Sul;7;23,80;166,60
+691;2026-01-03;Açúcar cristal 1 kg;Mercearia;Marketplace;Carla Mendes;Nordeste;1;4,85;4,85
+31;2026-01-04;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sudeste;3;20,24;60,72
+252;2026-01-06;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;4;8,21;32,84
+114;2026-01-07;Açúcar cristal 1 kg;Mercearia;Loja física;Carla Mendes;Nordeste;5;4,86;24,30
+277;2026-01-07;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Sul;5;18,98;94,90
+929;2026-01-07;Café torrado 500 g;Mercearia;Loja física;Diego Ramos;Sul;1;20,31;20,31
+1119;2026-01-07;Sabão em pó 1 kg;Limpeza;Loja física;Bruno Lima;Sudeste;10;13,01;130,10
+1387;2026-01-07;Pão francês (kg);Padaria;Representante;Carla Mendes;Norte;1;17,13;17,13
+579;2026-01-08;Óleo de soja 900 ml;Mercearia;Marketplace;Elisa Prado;Sul;1;8,16;8,16
+857;2026-01-08;Óleo de soja 900 ml;Mercearia;Site;Ana Souza;Sudeste;4;7,91;31,64
+944;2026-01-08;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;3;15,76;47,28
+1497;2026-01-09;Frango resfriado (kg);Açougue;Loja física;Bruno Lima;Centro-Oeste;7;11,96;83,72
+222;2026-01-10;Leite integral 1 L;Laticínios;Marketplace;Carla Mendes;Nordeste;2;5,75;11,50
+444;2026-01-10;Shampoo 350 ml;Higiene;Site;Elisa Prado;Sul;5;16,32;81,60
+1393;2026-01-10;Arroz branco 5 kg;Mercearia;Site;Carla Mendes;Norte;1;24,69;24,69
+156;2026-01-11;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Centro-Oeste;1;6,85;6,85
+212;2026-01-11;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sudeste;6;25,88;155,28
+622;2026-01-11;Pão francês (kg);Padaria;WhatsApp;Ana Souza;Sudeste;4;16,45;65,80
+1404;2026-01-11;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;3;8,51;25,53
+185;2026-01-12;Sabão em pó 1 kg;Limpeza;Loja física;Elisa Prado;Centro-Oeste;5;12,52;62,60
+1374;2026-01-12;Óleo de soja 900 ml;Mercearia;Site;Bruno Lima;Centro-Oeste;1;7,88;7,88
+1454;2026-01-12;Ovos brancos 12 un.;Laticínios;Representante;Ana Souza;Sul;3;14,28;42,84
+224;2026-01-13;Arroz branco 5 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;1;23,92;23,92
+968;2026-01-13;Óleo de soja 900 ml;Mercearia;Representante;Ana Souza;Sul;3;8,25;24,75
+1048;2026-01-13;Feijão carioca 1 kg;Mercearia;Site;Fábio Nunes;Sudeste;2;8,23;16,46
+1491;2026-01-13;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sudeste;10;5,25;52,50
+343;2026-01-14;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Sudeste;6;7,82;46,92
+839;2026-01-14;Sabão em pó 1 kg;Limpeza;Marketplace;Bruno Lima;Sudeste;1;12,94;12,94
+38;2026-01-16;Arroz branco 5 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;3;25,19;75,57
+588;2026-01-16;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Nordeste;1;16,88;16,88
+847;2026-01-16;Café torrado 500 g;Mercearia;WhatsApp;Carla Mendes;Nordeste;9;20,80;187,20
+1051;2026-01-16;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;2;4,78;9,56
+184;2026-01-17;Açúcar cristal 1 kg;Mercearia;WhatsApp;Carla Mendes;Norte;1;5,15;5,15
+1023;2026-01-17;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Sudeste;3;5,71;17,13
+193;2026-01-18;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Centro-Oeste;6;7,91;47,46
+838;2026-01-18;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sul;2;19,75;39,50
+53;2026-01-19;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Norte;1;16,06;16,06
+138;2026-01-19;Ovos brancos 12 un.;Laticínios;Marketplace;Bruno Lima;Sudeste;11;14,22;156,42
+377;2026-01-19;Banana prata (kg);Hortifruti;WhatsApp;Fábio Nunes;Sudeste;3;7,30;21,90
+432;2026-01-19;Óleo de soja 900 ml;Mercearia;WhatsApp;Diego Ramos;Sul;1;7,70;7,70
+612;2026-01-19;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;1;5,08;5,08
+709;2026-01-19;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sul;1;16,49;16,49
+853;2026-01-19;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sudeste;7;12,88;90,16
+1112;2026-01-20;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;7;8,88;62,16
+175;2026-01-21;Leite integral 1 L;Laticínios;Site;Ana Souza;Sul;1;5,73;5,73
+849;2026-01-21;Shampoo 350 ml;Higiene;WhatsApp;Carla Mendes;Norte;8;16,67;133,36
+952;2026-01-21;Shampoo 350 ml;Higiene;Marketplace;Bruno Lima;Sudeste;2;16,23;32,46
+1425;2026-01-21;Pão francês (kg);Padaria;Site;Fábio Nunes;Sudeste;6;16,46;98,76
+292;2026-01-22;Sabão em pó 1 kg;Limpeza;WhatsApp;Ana Souza;Sul;3;13,46;40,38
+474;2026-01-22;Óleo de soja 900 ml;Mercearia;Site;Fábio Nunes;Sudeste;5;7,76;38,80
+1207;2026-01-23;Banana prata (kg);Hortifruti;Marketplace;Fábio Nunes;Sudeste;5;6,76;33,80
+57;2026-01-24;Frango resfriado (kg);Açougue;WhatsApp;Fábio Nunes;Sudeste;10;13,06;130,60
+972;2026-01-25;Arroz branco 5 kg;Mercearia;Representante;Elisa Prado;Sul;7;24,04;168,28
+1031;2026-01-25;Açúcar cristal 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;1;4,75;4,75
+1335;2026-01-25;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;1;20,62;20,62
+1311;2026-01-26;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sul;5;6,99;34,95
+979;2026-01-27;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Nordeste;8;14,34;114,72
+1388;2026-01-28;Shampoo 350 ml;Higiene;Loja física;Elisa Prado;Centro-Oeste;3;15,27;45,81
+798;2026-01-29;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Norte;9;7,21;64,89
+1318;2026-01-29;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sudeste;2;13,45;26,90
+498;2026-01-30;Frango resfriado (kg);Açougue;Marketplace;Diego Ramos;Sudeste;2;12,16;24,32
+652;2026-01-30;Óleo de soja 900 ml;Mercearia;Site;Bruno Lima;Sudeste;6;7,53;45,18
+266;2026-01-31;Café torrado 500 g;Mercearia;Representante;Carla Mendes;Nordeste;1;20,68;20,68
+109;2026-02-01;Óleo de soja 900 ml;Mercearia;Loja física;Diego Ramos;Sudeste;4;8,25;33,00
+110;2026-02-01;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Nordeste;4;20,22;80,88
+791;2026-02-01;Óleo de soja 900 ml;Mercearia;WhatsApp;Fábio Nunes;Sudeste;3;7,99;23,97
+153;2026-02-02;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;1;5,01;5,01
+1191;2026-02-02;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Sudeste;5;5,58;27,90
+244;2026-02-03;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;3;25,14;75,42
+685;2026-02-03;Açúcar cristal 1 kg;Mercearia;Site;Bruno Lima;Centro-Oeste;1;4,91;4,91
+136;2026-02-04;Shampoo 350 ml;Higiene;WhatsApp;Carla Mendes;Nordeste;8;16,59;132,72
+265;2026-02-04;Feijão carioca 1 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;2;8,31;16,62
+373;2026-02-04;Açúcar cristal 1 kg;Mercearia;Marketplace;Diego Ramos;Sul;1;4,77;4,77
+942;2026-02-04;Banana prata (kg);Hortifruti;Representante;Diego Ramos;Sudeste;3;6,68;20,04
+947;2026-02-04;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sudeste;3;6,77;20,31
+360;2026-02-05;Óleo de soja 900 ml;Mercearia;Representante;Carla Mendes;Nordeste;2;8,02;16,04
+524;2026-02-05;Frango resfriado (kg);Açougue;WhatsApp;Bruno Lima;Sudeste;5;12,07;60,35
+710;2026-02-05;Café torrado 500 g;Mercearia;Marketplace;Carla Mendes;Nordeste;2;20,60;41,20
+760;2026-02-05;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sudeste;1;12,50;12,50
+1267;2026-02-05;Leite integral 1 L;Laticínios;Site;Diego Ramos;Sul;10;5,76;57,60
+663;2026-02-06;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Sul;4;19,22;76,88
+896;2026-02-07;Pão francês (kg);Padaria;WhatsApp;Diego Ramos;Sudeste;5;17,32;86,60
+300;2026-02-08;Arroz branco 5 kg;Mercearia;Marketplace;Bruno Lima;Sudeste;3;24,29;72,87
+269;2026-02-09;Frango resfriado (kg);Açougue;Site;Bruno Lima;Sudeste;4;12,32;49,28
+401;2026-02-09;Leite integral 1 L;Laticínios;Representante;Bruno Lima;Sudeste;5;5,56;27,80
+781;2026-02-09;Sabão em pó 1 kg;Limpeza;Loja física;Bruno Lima;Sudeste;3;12,59;37,77
+1245;2026-02-09;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Nordeste;1;13,45;13,45
+921;2026-02-10;Açúcar cristal 1 kg;Mercearia;Site;Diego Ramos;Sudeste;5;4,92;24,60
+510;2026-02-11;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;3;4,83;14,49
+885;2026-02-11;Leite integral 1 L;Laticínios;Representante;Elisa Prado;Sul;7;5,37;37,59
+232;2026-02-12;Café torrado 500 g;Mercearia;Marketplace;Carla Mendes;Norte;7;20,27;141,89
+1141;2026-02-12;Banana prata (kg);Hortifruti;WhatsApp;Fábio Nunes;Nordeste;5;6,87;34,35
+597;2026-02-13;Shampoo 350 ml;Higiene;WhatsApp;Fábio Nunes;Nordeste;1;16,66;16,66
+1499;2026-02-13;Ovos brancos 12 un.;Laticínios;Site;Bruno Lima;Centro-Oeste;2;13,87;27,74
+1192;2026-02-14;Frango resfriado (kg);Açougue;Site;Diego Ramos;Sul;1;12,43;12,43
+1368;2026-02-14;Pão francês (kg);Padaria;Loja física;Diego Ramos;Sul;2;17,11;34,22
+73;2026-02-15;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;5;12,65;63,25
+562;2026-02-15;Pão francês (kg);Padaria;Loja física;Elisa Prado;Sul;3;17,70;53,10
+615;2026-02-15;Feijão carioca 1 kg;Mercearia;Site;Bruno Lima;Sudeste;1;8,23;8,23
+1094;2026-02-15;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sudeste;1;6,71;6,71
+1103;2026-02-15;Sabão em pó 1 kg;Limpeza;WhatsApp;Bruno Lima;Sudeste;4;12,68;50,72
+1424;2026-02-15;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Norte;12;8,09;97,08
+404;2026-02-16;Café torrado 500 g;Mercearia;WhatsApp;Carla Mendes;Nordeste;3;19,97;59,91
+485;2026-02-16;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Centro-Oeste;4;12,96;51,84
+571;2026-02-16;Leite integral 1 L;Laticínios;WhatsApp;Diego Ramos;Sul;3;5,74;17,22
+696;2026-02-16;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;4;7,07;28,28
+715;2026-02-16;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Nordeste;12;13,43;161,16
+1241;2026-02-16;Ovos brancos 12 un.;Laticínios;Loja física;Elisa Prado;Sul;4;14,43;57,72
+1401;2026-02-16;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;1;5,01;5,01
+67;2026-02-17;Pão francês (kg);Padaria;Loja física;Diego Ramos;Sudeste;2;16,28;32,56
+787;2026-02-17;Ovos brancos 12 un.;Laticínios;Marketplace;Ana Souza;Sul;1;14,30;14,30
+101;2026-02-18;Shampoo 350 ml;Higiene;Marketplace;Elisa Prado;Centro-Oeste;3;16,06;48,18
+1437;2026-02-18;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Nordeste;5;13,38;66,90
+747;2026-02-19;Sabão em pó 1 kg;Limpeza;Loja física;Bruno Lima;Sudeste;1;13,00;13,00
+1175;2026-02-20;Óleo de soja 900 ml;Mercearia;WhatsApp;Ana Souza;Sudeste;2;7,67;15,34
+1474;2026-02-20;Banana prata (kg);Hortifruti;Marketplace;Carla Mendes;Norte;8;6,69;53,52
+10;2026-02-21;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Norte;9;13,40;120,60
+241;2026-02-21;Arroz branco 5 kg;Mercearia;Site;Elisa Prado;Centro-Oeste;3;24,29;72,87
+566;2026-02-21;Banana prata (kg);Hortifruti;WhatsApp;Bruno Lima;Centro-Oeste;4;6,99;27,96
+228;2026-02-22;Shampoo 350 ml;Higiene;Representante;Bruno Lima;Centro-Oeste;1;15,13;15,13
+636;2026-02-22;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Sul;1;5,20;5,20
+770;2026-02-22;Banana prata (kg);Hortifruti;WhatsApp;Diego Ramos;Sudeste;3;6,84;20,52
+355;2026-02-23;Shampoo 350 ml;Higiene;Loja física;Elisa Prado;Sul;3;15,13;45,39
+892;2026-02-23;Sabão em pó 1 kg;Limpeza;Loja física;Bruno Lima;Sudeste;5;12,58;62,90
+1182;2026-02-23;Banana prata (kg);Hortifruti;WhatsApp;Fábio Nunes;Nordeste;2;7,11;14,22
+1289;2026-02-23;Banana prata (kg);Hortifruti;Representante;Fábio Nunes;Sudeste;2;6,72;13,44
+93;2026-02-24;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;4;14,33;57,32
+958;2026-02-24;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Sul;2;4,92;9,84
+1314;2026-02-24;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sul;1;25,02;25,02
+1441;2026-02-24;Sabão em pó 1 kg;Limpeza;Marketplace;Bruno Lima;Centro-Oeste;3;12,43;37,29
+1;2026-02-25;Frango resfriado (kg);Açougue;WhatsApp;Bruno Lima;Centro-Oeste;3;12,95;38,85
+142;2026-02-25;Ovos brancos 12 un.;Laticínios;Site;Bruno Lima;Sudeste;1;14,28;14,28
+1307;2026-02-25;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sul;1;12,54;12,54
+1394;2026-02-25;Banana prata (kg);Hortifruti;Site;Elisa Prado;Centro-Oeste;10;6,70;67,00
+302;2026-02-26;Feijão carioca 1 kg;Mercearia;Loja física;Ana Souza;Sul;4;8,88;35,52
+364;2026-02-26;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sul;2;15,38;30,76
+568;2026-02-26;Frango resfriado (kg);Açougue;Loja física;Fábio Nunes;Nordeste;1;12,37;12,37
+1194;2026-02-26;Café torrado 500 g;Mercearia;Marketplace;Carla Mendes;Norte;4;20,43;81,72
+15;2026-02-27;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Centro-Oeste;1;19,57;19,57
+504;2026-02-27;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Sudeste;5;8,15;40,75
+606;2026-02-28;Café torrado 500 g;Mercearia;Marketplace;Diego Ramos;Sudeste;8;20,70;165,60
+771;2026-02-28;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sul;5;5,34;26,70
+842;2026-02-28;Feijão carioca 1 kg;Mercearia;Site;Ana Souza;Sul;2;8,62;17,24
+148;2026-03-01;Açúcar cristal 1 kg;Mercearia;Site;Bruno Lima;Sudeste;8;4,93;39,44
+782;2026-03-01;Café torrado 500 g;Mercearia;Loja física;Diego Ramos;Sudeste;1;19,55;19,55
+18;2026-03-03;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Sudeste;3;13,51;40,53
+873;2026-03-03;Frango resfriado (kg);Açougue;WhatsApp;Ana Souza;Sudeste;5;12,97;64,85
+465;2026-03-04;Açúcar cristal 1 kg;Mercearia;WhatsApp;Carla Mendes;Norte;1;4,86;4,86
+626;2026-03-04;Óleo de soja 900 ml;Mercearia;Loja física;Ana Souza;Sul;2;7,94;15,88
+969;2026-03-04;Leite integral 1 L;Laticínios;Marketplace;Diego Ramos;Sudeste;11;5,67;62,37
+1120;2026-03-04;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;4;5,13;20,52
+1139;2026-03-05;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;8;5,01;40,08
+181;2026-03-06;Feijão carioca 1 kg;Mercearia;Site;Ana Souza;Sudeste;3;8,34;25,02
+821;2026-03-06;Café torrado 500 g;Mercearia;WhatsApp;Ana Souza;Sul;2;20,25;40,50
+1232;2026-03-06;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;19,31;19,31
+1375;2026-03-06;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Nordeste;3;15,64;46,92
+694;2026-03-07;Açúcar cristal 1 kg;Mercearia;Loja física;Carla Mendes;Norte;11;4,84;53,24
+115;2026-03-10;Pão francês (kg);Padaria;Marketplace;Fábio Nunes;Nordeste;1;17,39;17,39
+246;2026-03-10;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sul;1;8,19;8,19
+812;2026-03-10;Feijão carioca 1 kg;Mercearia;Loja física;Ana Souza;Sul;2;8,08;16,16
+164;2026-03-11;Sabão em pó 1 kg;Limpeza;Site;Ana Souza;Sudeste;4;12,37;49,48
+445;2026-03-11;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Norte;1;8,86;8,86
+509;2026-03-11;Pão francês (kg);Padaria;Loja física;Bruno Lima;Centro-Oeste;2;16,70;33,40
+1167;2026-03-11;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;5;16,40;82,00
+1198;2026-03-12;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sul;1;20,07;20,07
+1071;2026-03-13;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Sul;4;7,25;29,00
+194;2026-03-14;Pão francês (kg);Padaria;Loja física;Bruno Lima;Sudeste;1;16,45;16,45
+521;2026-03-14;Shampoo 350 ml;Higiene;Site;Bruno Lima;Centro-Oeste;2;15,42;30,84
+739;2026-03-14;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sudeste;1;16,67;16,67
+746;2026-03-14;Arroz branco 5 kg;Mercearia;Loja física;Elisa Prado;Sul;1;24,61;24,61
+848;2026-03-14;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Sul;1;4,96;4,96
+961;2026-03-14;Café torrado 500 g;Mercearia;Site;Ana Souza;Sul;2;20,24;40,48
+1000;2026-03-14;Frango resfriado (kg);Açougue;Representante;Diego Ramos;Sudeste;1;12,34;12,34
+72;2026-03-15;Pão francês (kg);Padaria;Loja física;Carla Mendes;Nordeste;7;17,17;120,19
+179;2026-03-15;Açúcar cristal 1 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;2;4,82;9,64
+412;2026-03-15;Óleo de soja 900 ml;Mercearia;Site;Diego Ramos;Sudeste;2;8,16;16,32
+1169;2026-03-15;Pão francês (kg);Padaria;WhatsApp;Elisa Prado;Centro-Oeste;1;16,25;16,25
+1438;2026-03-15;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sudeste;1;15,50;15,50
+1459;2026-03-15;Arroz branco 5 kg;Mercearia;Site;Carla Mendes;Nordeste;11;25,51;280,61
+311;2026-03-16;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Nordeste;3;13,11;39,33
+719;2026-03-16;Pão francês (kg);Padaria;WhatsApp;Diego Ramos;Sudeste;3;16,82;50,46
+1029;2026-03-16;Leite integral 1 L;Laticínios;WhatsApp;Carla Mendes;Norte;9;5,64;50,76
+1483;2026-03-16;Ovos brancos 12 un.;Laticínios;Marketplace;Diego Ramos;Sul;1;13,90;13,90
+666;2026-03-17;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sul;1;8,51;8,51
+684;2026-03-17;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sudeste;1;12,75;12,75
+755;2026-03-17;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Sudeste;1;7,85;7,85
+214;2026-03-18;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;9;4,92;44,28
+225;2026-03-18;Feijão carioca 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;2;8,10;16,20
+1064;2026-03-18;Açúcar cristal 1 kg;Mercearia;WhatsApp;Elisa Prado;Sul;1;5,08;5,08
+1435;2026-03-18;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Nordeste;1;7,59;7,59
+795;2026-03-19;Óleo de soja 900 ml;Mercearia;Representante;Bruno Lima;Centro-Oeste;10;7,83;78,30
+924;2026-03-19;Açúcar cristal 1 kg;Mercearia;WhatsApp;Carla Mendes;Nordeste;4;5,07;20,28
+557;2026-03-20;Sabão em pó 1 kg;Limpeza;Site;Diego Ramos;Sudeste;2;13,12;26,24
+893;2026-03-20;Feijão carioca 1 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;5;8,43;42,15
+1229;2026-03-20;Frango resfriado (kg);Açougue;WhatsApp;Diego Ramos;Sudeste;3;11,94;35,82
+1322;2026-03-21;Leite integral 1 L;Laticínios;WhatsApp;Carla Mendes;Norte;1;5,47;5,47
+976;2026-03-22;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;8;20,49;163,92
+1445;2026-03-22;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Sudeste;1;13,03;13,03
+1288;2026-03-23;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sul;6;15,76;94,56
+236;2026-03-24;Ovos brancos 12 un.;Laticínios;Loja física;Diego Ramos;Sul;2;13,63;27,26
+971;2026-03-24;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;2;14,10;28,20
+330;2026-03-25;Shampoo 350 ml;Higiene;Loja física;Fábio Nunes;Nordeste;2;16,33;32,66
+249;2026-03-26;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Norte;2;8,13;16,26
+327;2026-03-26;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Nordeste;1;13,28;13,28
+1116;2026-03-26;Banana prata (kg);Hortifruti;Marketplace;Ana Souza;Sudeste;1;6,96;6,96
+63;2026-03-27;Leite integral 1 L;Laticínios;WhatsApp;Fábio Nunes;Nordeste;2;5,75;11,50
+81;2026-03-27;Frango resfriado (kg);Açougue;Loja física;Diego Ramos;Sudeste;5;12,58;62,90
+537;2026-03-27;Açúcar cristal 1 kg;Mercearia;Site;Diego Ramos;Sul;10;5,01;50,10
+1215;2026-03-27;Frango resfriado (kg);Açougue;WhatsApp;Fábio Nunes;Sudeste;1;12,83;12,83
+1419;2026-03-27;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sudeste;3;5,76;17,28
+1452;2026-03-27;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sudeste;2;5,25;10,50
+855;2026-03-28;Sabão em pó 1 kg;Limpeza;Marketplace;Carla Mendes;Nordeste;1;13,41;13,41
+540;2026-03-30;Arroz branco 5 kg;Mercearia;Marketplace;Elisa Prado;Centro-Oeste;2;24,46;48,92
+1410;2026-03-30;Frango resfriado (kg);Açougue;WhatsApp;Carla Mendes;Norte;4;12,18;48,72
+1316;2026-03-31;Pão francês (kg);Padaria;Loja física;Elisa Prado;Sul;1;16,22;16,22
+129;2026-04-01;Feijão carioca 1 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;1;8,47;8,47
+802;2026-04-01;Açúcar cristal 1 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;11;4,84;53,24
+162;2026-04-02;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;4;8,21;32,84
+1354;2026-04-03;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Norte;4;16,27;65,08
+394;2026-04-04;Banana prata (kg);Hortifruti;Marketplace;Bruno Lima;Sudeste;1;7,07;7,07
+640;2026-04-04;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;2;13,78;27,56
+1067;2026-04-04;Feijão carioca 1 kg;Mercearia;WhatsApp;Carla Mendes;Norte;4;8,18;32,72
+471;2026-04-05;Açúcar cristal 1 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;10;5,00;50,00
+1081;2026-04-05;Shampoo 350 ml;Higiene;WhatsApp;Elisa Prado;Sul;1;15,96;15,96
+578;2026-04-06;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Nordeste;3;13,51;40,53
+785;2026-04-06;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sudeste;5;13,09;65,45
+1324;2026-04-06;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sul;5;5,51;27,55
+1079;2026-04-07;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Nordeste;1;19,11;19,11
+491;2026-04-08;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;2;8,86;17,72
+659;2026-04-08;Leite integral 1 L;Laticínios;Marketplace;Bruno Lima;Centro-Oeste;6;5,27;31,62
+1261;2026-04-08;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sul;5;13,30;66,50
+1408;2026-04-08;Banana prata (kg);Hortifruti;Site;Diego Ramos;Sul;1;7,26;7,26
+734;2026-04-09;Sabão em pó 1 kg;Limpeza;WhatsApp;Diego Ramos;Sudeste;4;12,34;49,36
+1181;2026-04-09;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sudeste;5;7,26;36,30
+1300;2026-04-09;Frango resfriado (kg);Açougue;WhatsApp;Elisa Prado;Sul;1;12,09;12,09
+565;2026-04-11;Banana prata (kg);Hortifruti;Marketplace;Bruno Lima;Sudeste;1;6,91;6,91
+1068;2026-04-11;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Sul;1;5,08;5,08
+1179;2026-04-11;Frango resfriado (kg);Açougue;Loja física;Bruno Lima;Centro-Oeste;3;12,96;38,88
+1352;2026-04-11;Leite integral 1 L;Laticínios;WhatsApp;Carla Mendes;Nordeste;1;5,58;5,58
+801;2026-04-12;Ovos brancos 12 un.;Laticínios;WhatsApp;Fábio Nunes;Sudeste;3;13,31;39,93
+878;2026-04-12;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Centro-Oeste;2;20,22;40,44
+901;2026-04-12;Pão francês (kg);Padaria;Site;Ana Souza;Sul;2;16,81;33,62
+916;2026-04-12;Óleo de soja 900 ml;Mercearia;Site;Bruno Lima;Sudeste;10;7,60;76,00
+1225;2026-04-12;Café torrado 500 g;Mercearia;WhatsApp;Carla Mendes;Nordeste;2;19,87;39,74
+1290;2026-04-12;Banana prata (kg);Hortifruti;WhatsApp;Bruno Lima;Centro-Oeste;2;6,85;13,70
+541;2026-04-13;Banana prata (kg);Hortifruti;Marketplace;Fábio Nunes;Nordeste;9;6,70;60,30
+1007;2026-04-14;Ovos brancos 12 un.;Laticínios;Site;Fábio Nunes;Nordeste;6;13,50;81,00
+1469;2026-04-14;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;2;8,71;17,42
+305;2026-04-15;Açúcar cristal 1 kg;Mercearia;Site;Elisa Prado;Sul;7;5,02;35,14
+1223;2026-04-15;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Nordeste;2;12,85;25,70
+1185;2026-04-16;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;8;4,99;39,92
+1465;2026-04-16;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Sudeste;1;20,78;20,78
+1473;2026-04-16;Arroz branco 5 kg;Mercearia;Marketplace;Fábio Nunes;Nordeste;3;25,03;75,09
+46;2026-04-17;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;5;15,43;77,15
+50;2026-04-17;Banana prata (kg);Hortifruti;Marketplace;Carla Mendes;Nordeste;5;6,95;34,75
+1180;2026-04-17;Café torrado 500 g;Mercearia;Site;Ana Souza;Sul;1;19,35;19,35
+520;2026-04-18;Óleo de soja 900 ml;Mercearia;Site;Fábio Nunes;Nordeste;1;7,63;7,63
+318;2026-04-19;Óleo de soja 900 ml;Mercearia;Loja física;Ana Souza;Sul;5;7,79;38,95
+1400;2026-04-19;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Sudeste;3;12,68;38,04
+177;2026-04-21;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;8;13,54;108,32
+758;2026-04-21;Óleo de soja 900 ml;Mercearia;WhatsApp;Bruno Lima;Sudeste;1;7,98;7,98
+1356;2026-04-21;Frango resfriado (kg);Açougue;WhatsApp;Carla Mendes;Nordeste;5;12,30;61,50
+647;2026-04-22;Frango resfriado (kg);Açougue;WhatsApp;Diego Ramos;Sudeste;1;12,43;12,43
+731;2026-04-22;Pão francês (kg);Padaria;Marketplace;Ana Souza;Sudeste;1;16,08;16,08
+806;2026-04-22;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;4;8,83;35,32
+939;2026-04-22;Banana prata (kg);Hortifruti;WhatsApp;Carla Mendes;Nordeste;1;6,86;6,86
+40;2026-04-23;Arroz branco 5 kg;Mercearia;Loja física;Elisa Prado;Sul;7;25,92;181,44
+426;2026-04-23;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;1;24,00;24,00
+260;2026-04-24;Pão francês (kg);Padaria;Loja física;Diego Ramos;Sudeste;7;16,26;113,82
+90;2026-04-26;Arroz branco 5 kg;Mercearia;Marketplace;Bruno Lima;Centro-Oeste;1;24,34;24,34
+428;2026-04-26;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sudeste;5;15,62;78,10
+919;2026-04-26;Feijão carioca 1 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;1;8,46;8,46
+341;2026-04-27;Ovos brancos 12 un.;Laticínios;Representante;Elisa Prado;Centro-Oeste;4;13,24;52,96
+365;2026-04-27;Café torrado 500 g;Mercearia;WhatsApp;Bruno Lima;Sudeste;8;19,11;152,88
+423;2026-04-27;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sul;4;20,18;80,72
+1127;2026-04-27;Pão francês (kg);Padaria;Representante;Carla Mendes;Nordeste;1;16,72;16,72
+203;2026-04-28;Frango resfriado (kg);Açougue;Marketplace;Bruno Lima;Centro-Oeste;2;12,15;24,30
+693;2026-04-28;Açúcar cristal 1 kg;Mercearia;Loja física;Carla Mendes;Nordeste;2;4,82;9,64
+909;2026-04-28;Ovos brancos 12 un.;Laticínios;Site;Ana Souza;Sudeste;8;13,32;106,56
+966;2026-04-28;Banana prata (kg);Hortifruti;Representante;Diego Ramos;Sul;3;6,75;20,25
+54;2026-04-29;Óleo de soja 900 ml;Mercearia;Site;Fábio Nunes;Nordeste;7;7,86;55,02
+229;2026-04-29;Ovos brancos 12 un.;Laticínios;Representante;Diego Ramos;Sudeste;6;13,29;79,74
+1498;2026-04-29;Pão francês (kg);Padaria;Marketplace;Ana Souza;Sudeste;6;17,08;102,48
+237;2026-04-30;Óleo de soja 900 ml;Mercearia;Site;Elisa Prado;Sul;5;7,74;38,70
+633;2026-04-30;Ovos brancos 12 un.;Laticínios;WhatsApp;Ana Souza;Sudeste;3;14,08;42,24
+1156;2026-04-30;Frango resfriado (kg);Açougue;Loja física;Fábio Nunes;Nordeste;4;11,92;47,68
+1479;2026-04-30;Óleo de soja 900 ml;Mercearia;Loja física;Ana Souza;Sudeste;5;8,19;40,95
+742;2026-05-01;Leite integral 1 L;Laticínios;Loja física;Carla Mendes;Nordeste;4;5,44;21,76
+1159;2026-05-02;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;25,65;25,65
+239;2026-05-03;Banana prata (kg);Hortifruti;Marketplace;Elisa Prado;Sul;6;6,93;41,58
+513;2026-05-03;Café torrado 500 g;Mercearia;Marketplace;Carla Mendes;Norte;8;20,64;165,12
+539;2026-05-03;Café torrado 500 g;Mercearia;WhatsApp;Ana Souza;Sudeste;2;19,55;39,10
+576;2026-05-03;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sul;9;5,20;46,80
+1287;2026-05-04;Ovos brancos 12 un.;Laticínios;WhatsApp;Ana Souza;Sul;2;13,33;26,66
+1486;2026-05-04;Leite integral 1 L;Laticínios;Marketplace;Carla Mendes;Norte;2;5,58;11,16
+389;2026-05-05;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sul;8;15,34;122,72
+442;2026-05-05;Frango resfriado (kg);Açougue;Marketplace;Carla Mendes;Nordeste;5;12,60;63,00
+618;2026-05-05;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;1;8,36;8,36
+1080;2026-05-05;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sul;4;6,87;27,48
+316;2026-05-06;Açúcar cristal 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;1;5,20;5,20
+587;2026-05-06;Café torrado 500 g;Mercearia;Loja física;Diego Ramos;Sul;1;19,96;19,96
+1200;2026-05-06;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Nordeste;1;12,90;12,90
+702;2026-05-07;Pão francês (kg);Padaria;Site;Fábio Nunes;Sudeste;5;17,24;86,20
+874;2026-05-07;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;4;19,83;79,32
+1131;2026-05-07;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;8;6,64;53,12
+906;2026-05-08;Leite integral 1 L;Laticínios;WhatsApp;Ana Souza;Sul;5;5,47;27,35
+1017;2026-05-08;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;7;8,39;58,73
+1292;2026-05-08;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;4;4,88;19,52
+340;2026-05-09;Arroz branco 5 kg;Mercearia;Representante;Carla Mendes;Nordeste;4;23,72;94,88
+68;2026-05-10;Açúcar cristal 1 kg;Mercearia;Marketplace;Fábio Nunes;Nordeste;3;5,07;15,21
+256;2026-05-10;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;2;26,03;52,06
+464;2026-05-10;Leite integral 1 L;Laticínios;Loja física;Ana Souza;Sul;8;5,46;43,68
+1264;2026-05-10;Frango resfriado (kg);Açougue;WhatsApp;Ana Souza;Sudeste;1;12,07;12,07
+1205;2026-05-11;Óleo de soja 900 ml;Mercearia;Site;Carla Mendes;Norte;6;8,01;48,06
+1494;2026-05-11;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;2;8,23;16,46
+255;2026-05-12;Café torrado 500 g;Mercearia;Site;Fábio Nunes;Nordeste;4;19,27;77,08
+262;2026-05-12;Café torrado 500 g;Mercearia;Representante;Ana Souza;Sudeste;1;20,24;20,24
+716;2026-05-12;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Sudeste;10;5,55;55,50
+1248;2026-05-12;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Norte;7;16,14;112,98
+48;2026-05-13;Açúcar cristal 1 kg;Mercearia;Marketplace;Carla Mendes;Nordeste;4;4,83;19,32
+1085;2026-05-13;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;4;11,92;47,68
+1095;2026-05-15;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;2;5,04;10,08
+245;2026-05-16;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;9;13,00;117,00
+289;2026-05-16;Shampoo 350 ml;Higiene;Representante;Ana Souza;Sudeste;8;15,73;125,84
+39;2026-05-17;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sudeste;4;25,74;102,96
+614;2026-05-17;Café torrado 500 g;Mercearia;Marketplace;Elisa Prado;Sul;2;19,82;39,64
+1320;2026-05-17;Shampoo 350 ml;Higiene;Site;Fábio Nunes;Nordeste;1;15,26;15,26
+814;2026-05-18;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;1;24,28;24,28
+1265;2026-05-18;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Sul;3;12,44;37,32
+338;2026-05-19;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Sul;1;20,77;20,77
+891;2026-05-19;Arroz branco 5 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;5;23,68;118,40
+960;2026-05-19;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;11;8,33;91,63
+199;2026-05-20;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;2;6,80;13,60
+407;2026-05-20;Açúcar cristal 1 kg;Mercearia;Marketplace;Carla Mendes;Nordeste;2;4,89;9,78
+660;2026-05-20;Arroz branco 5 kg;Mercearia;Site;Diego Ramos;Sul;3;24,10;72,30
+674;2026-05-20;Frango resfriado (kg);Açougue;Site;Carla Mendes;Nordeste;12;12,49;149,88
+1168;2026-05-20;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Centro-Oeste;1;15,86;15,86
+552;2026-05-21;Pão francês (kg);Padaria;Loja física;Bruno Lima;Centro-Oeste;1;16,89;16,89
+190;2026-05-23;Arroz branco 5 kg;Mercearia;Representante;Bruno Lima;Sudeste;1;26,06;26,06
+307;2026-05-23;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Sudeste;1;7,61;7,61
+1083;2026-05-23;Banana prata (kg);Hortifruti;Marketplace;Elisa Prado;Sul;4;6,68;26,72
+1331;2026-05-23;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Centro-Oeste;3;6,67;20,01
+1493;2026-05-23;Açúcar cristal 1 kg;Mercearia;WhatsApp;Carla Mendes;Norte;3;5,23;15,69
+1035;2026-05-24;Leite integral 1 L;Laticínios;Site;Bruno Lima;Sudeste;2;5,51;11,02
+1278;2026-05-24;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;11;4,87;53,57
+117;2026-05-26;Banana prata (kg);Hortifruti;WhatsApp;Fábio Nunes;Sudeste;8;6,89;55,12
+399;2026-05-26;Leite integral 1 L;Laticínios;WhatsApp;Ana Souza;Sul;2;5,62;11,24
+632;2026-05-26;Leite integral 1 L;Laticínios;Site;Elisa Prado;Sul;4;5,60;22,40
+141;2026-05-27;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;2;5,02;10,04
+345;2026-05-27;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Nordeste;3;15,39;46,17
+927;2026-05-27;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Norte;6;7,75;46,50
+1134;2026-05-27;Ovos brancos 12 un.;Laticínios;Loja física;Diego Ramos;Sudeste;4;13,53;54,12
+1256;2026-05-28;Sabão em pó 1 kg;Limpeza;WhatsApp;Fábio Nunes;Sudeste;4;12,36;49,44
+1448;2026-05-28;Feijão carioca 1 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;3;8,26;24,78
+500;2026-05-29;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Sudeste;1;7,13;7,13
+643;2026-05-30;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;8;19,38;155,04
+314;2026-05-31;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sul;6;7,30;43,80
+61;2026-06-01;Sabão em pó 1 kg;Limpeza;Marketplace;Bruno Lima;Centro-Oeste;6;12,75;76,50
+258;2026-06-01;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sudeste;4;7,14;28,56
+1008;2026-06-02;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Norte;7;6,85;47,95
+261;2026-06-03;Leite integral 1 L;Laticínios;Site;Ana Souza;Sudeste;1;5,71;5,71
+616;2026-06-03;Pão francês (kg);Padaria;Site;Bruno Lima;Sudeste;1;17,67;17,67
+1013;2026-06-03;Café torrado 500 g;Mercearia;Site;Elisa Prado;Centro-Oeste;8;19,89;159,12
+1186;2026-06-03;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;1;13,33;13,33
+619;2026-06-04;Açúcar cristal 1 kg;Mercearia;Site;Bruno Lima;Sudeste;3;5,08;15,24
+777;2026-06-04;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Sudeste;2;7,20;14,40
+745;2026-06-05;Banana prata (kg);Hortifruti;Site;Bruno Lima;Sudeste;2;7,19;14,38
+826;2026-06-06;Leite integral 1 L;Laticínios;Site;Diego Ramos;Sudeste;3;5,37;16,11
+151;2026-06-07;Leite integral 1 L;Laticínios;WhatsApp;Elisa Prado;Centro-Oeste;2;5,45;10,90
+393;2026-06-08;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sul;2;4,92;9,84
+1226;2026-06-08;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Sudeste;3;7,62;22,86
+333;2026-06-09;Pão francês (kg);Padaria;Loja física;Ana Souza;Sudeste;4;17,26;69,04
+1249;2026-06-09;Açúcar cristal 1 kg;Mercearia;Representante;Fábio Nunes;Sudeste;6;4,92;29,52
+85;2026-06-10;Arroz branco 5 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;3;26,08;78,24
+954;2026-06-10;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Centro-Oeste;3;14,08;42,24
+1183;2026-06-10;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sudeste;10;25,24;252,40
+1433;2026-06-10;Shampoo 350 ml;Higiene;WhatsApp;Diego Ramos;Sul;4;15,12;60,48
+1196;2026-06-12;Óleo de soja 900 ml;Mercearia;WhatsApp;Fábio Nunes;Nordeste;2;7,62;15,24
+718;2026-06-13;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Nordeste;2;12,34;24,68
+993;2026-06-13;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;3;5,21;15,63
+1130;2026-06-13;Frango resfriado (kg);Açougue;Representante;Elisa Prado;Sul;2;12,93;25,86
+956;2026-06-14;Shampoo 350 ml;Higiene;Marketplace;Bruno Lima;Sudeste;4;15,58;62,32
+1317;2026-06-14;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Sudeste;5;13,16;65,80
+268;2026-06-15;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sul;3;7,19;21,57
+23;2026-06-16;Shampoo 350 ml;Higiene;WhatsApp;Fábio Nunes;Sudeste;3;15,82;47,46
+159;2026-06-16;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Sudeste;4;19,10;76,40
+672;2026-06-16;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Sudeste;3;15,55;46,65
+864;2026-06-16;Açúcar cristal 1 kg;Mercearia;Loja física;Carla Mendes;Nordeste;8;5,09;40,72
+1057;2026-06-16;Café torrado 500 g;Mercearia;WhatsApp;Ana Souza;Sudeste;2;19,97;39,94
+876;2026-06-17;Sabão em pó 1 kg;Limpeza;Loja física;Bruno Lima;Sudeste;1;13,47;13,47
+609;2026-06-18;Arroz branco 5 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;1;24,22;24,22
+1351;2026-06-18;Banana prata (kg);Hortifruti;Site;Ana Souza;Sul;4;6,87;27,48
+150;2026-06-19;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sul;1;25,56;25,56
+83;2026-06-20;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Sudeste;2;5,63;11,26
+634;2026-06-20;Shampoo 350 ml;Higiene;Marketplace;Bruno Lima;Sudeste;1;15,12;15,12
+1411;2026-06-20;Pão francês (kg);Padaria;Marketplace;Diego Ramos;Sul;5;16,97;84,85
+726;2026-06-21;Feijão carioca 1 kg;Mercearia;Representante;Diego Ramos;Sudeste;6;8,22;49,32
+137;2026-06-22;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Sudeste;8;13,88;111,04
+573;2026-06-22;Café torrado 500 g;Mercearia;Site;Ana Souza;Sudeste;1;18,94;18,94
+1218;2026-06-22;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;3;25,78;77,34
+1343;2026-06-22;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Norte;2;14,12;28,24
+276;2026-06-23;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;8,49;8,49
+611;2026-06-23;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;3;26,07;78,21
+872;2026-06-23;Banana prata (kg);Hortifruti;WhatsApp;Diego Ramos;Sudeste;5;6,80;34,00
+387;2026-06-24;Pão francês (kg);Padaria;Loja física;Ana Souza;Sudeste;3;17,27;51,81
+816;2026-06-24;Banana prata (kg);Hortifruti;Loja física;Carla Mendes;Nordeste;1;6,81;6,81
+1296;2026-06-24;Óleo de soja 900 ml;Mercearia;WhatsApp;Ana Souza;Sul;1;8,23;8,23
+45;2026-06-25;Frango resfriado (kg);Açougue;Site;Carla Mendes;Norte;1;12,56;12,56
+706;2026-06-25;Banana prata (kg);Hortifruti;Representante;Fábio Nunes;Nordeste;6;7,01;42,06
+722;2026-06-25;Pão francês (kg);Padaria;WhatsApp;Diego Ramos;Sul;1;17,13;17,13
+1496;2026-06-26;Banana prata (kg);Hortifruti;Site;Elisa Prado;Sul;2;7,06;14,12
+515;2026-06-27;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Sudeste;1;13,93;13,93
+705;2026-06-28;Sabão em pó 1 kg;Limpeza;Loja física;Elisa Prado;Sul;5;12,79;63,95
+1150;2026-06-28;Sabão em pó 1 kg;Limpeza;Marketplace;Diego Ramos;Sudeste;1;12,97;12,97
+1468;2026-06-30;Frango resfriado (kg);Açougue;WhatsApp;Ana Souza;Sudeste;2;12,07;24,14
+701;2026-07-01;Ovos brancos 12 un.;Laticínios;WhatsApp;Elisa Prado;Centro-Oeste;10;14,56;145,60
+832;2026-07-01;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;4;24,46;97,84
+4;2026-07-02;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;4;24,78;99,12
+416;2026-07-02;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Sudeste;1;14,05;14,05
+484;2026-07-02;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sul;1;25,54;25,54
+1362;2026-07-03;Banana prata (kg);Hortifruti;Site;Carla Mendes;Nordeste;4;7,04;28,16
+1446;2026-07-03;Café torrado 500 g;Mercearia;Marketplace;Elisa Prado;Centro-Oeste;1;19,86;19,86
+379;2026-07-04;Feijão carioca 1 kg;Mercearia;Loja física;Carla Mendes;Norte;1;8,61;8,61
+603;2026-07-05;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Nordeste;5;20,31;101,55
+833;2026-07-05;Óleo de soja 900 ml;Mercearia;WhatsApp;Ana Souza;Sul;6;7,80;46,80
+880;2026-07-05;Café torrado 500 g;Mercearia;Marketplace;Carla Mendes;Norte;2;20,06;40,12
+1001;2026-07-05;Shampoo 350 ml;Higiene;Marketplace;Diego Ramos;Sul;6;15,76;94,56
+103;2026-07-07;Banana prata (kg);Hortifruti;Marketplace;Fábio Nunes;Sudeste;3;7,24;21,72
+326;2026-07-07;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sudeste;3;16,59;49,77
+482;2026-07-07;Frango resfriado (kg);Açougue;Loja física;Bruno Lima;Sudeste;1;12,93;12,93
+235;2026-07-08;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sudeste;8;16,47;131,76
+951;2026-07-08;Feijão carioca 1 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;2;8,80;17,60
+478;2026-07-09;Feijão carioca 1 kg;Mercearia;Site;Ana Souza;Sul;2;8,54;17,08
+542;2026-07-09;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Norte;1;12,63;12,63
+959;2026-07-09;Café torrado 500 g;Mercearia;WhatsApp;Bruno Lima;Centro-Oeste;1;19,22;19,22
+1415;2026-07-10;Frango resfriado (kg);Açougue;Loja física;Fábio Nunes;Sudeste;1;12,91;12,91
+870;2026-07-11;Café torrado 500 g;Mercearia;Marketplace;Diego Ramos;Sul;1;20,72;20,72
+306;2026-07-12;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Centro-Oeste;5;5,44;27,20
+998;2026-07-12;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;1;23,66;23,66
+1161;2026-07-12;Sabão em pó 1 kg;Limpeza;Site;Diego Ramos;Sul;3;13,22;39,66
+945;2026-07-14;Frango resfriado (kg);Açougue;Loja física;Elisa Prado;Centro-Oeste;2;12,10;24,20
+1093;2026-07-14;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Norte;1;8,09;8,09
+120;2026-07-16;Frango resfriado (kg);Açougue;WhatsApp;Fábio Nunes;Nordeste;1;12,33;12,33
+598;2026-07-16;Leite integral 1 L;Laticínios;Marketplace;Ana Souza;Sudeste;2;5,42;10,84
+662;2026-07-16;Ovos brancos 12 un.;Laticínios;WhatsApp;Bruno Lima;Sudeste;3;13,68;41,04
+1284;2026-07-16;Café torrado 500 g;Mercearia;Loja física;Ana Souza;Sul;2;19,89;39,78
+390;2026-07-17;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;11;5,18;56,98
+1340;2026-07-17;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;2;8,36;16,72
+1053;2026-07-19;Sabão em pó 1 kg;Limpeza;Marketplace;Ana Souza;Sudeste;1;12,47;12,47
+468;2026-07-20;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Nordeste;2;8,07;16,14
+592;2026-07-21;Shampoo 350 ml;Higiene;Site;Carla Mendes;Norte;1;15,13;15,13
+899;2026-07-21;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;1;8,39;8,39
+915;2026-07-21;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sul;2;12,72;25,44
+1464;2026-07-21;Pão francês (kg);Padaria;Loja física;Bruno Lima;Centro-Oeste;1;17,05;17,05
+58;2026-07-22;Feijão carioca 1 kg;Mercearia;Representante;Ana Souza;Sudeste;8;8,72;69,76
+695;2026-07-22;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;2;8,55;17,10
+904;2026-07-23;Açúcar cristal 1 kg;Mercearia;Loja física;Carla Mendes;Norte;2;5,12;10,24
+1477;2026-07-23;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;2;26,07;52,14
+301;2026-07-26;Leite integral 1 L;Laticínios;Marketplace;Diego Ramos;Sul;3;5,66;16,98
+536;2026-07-26;Banana prata (kg);Hortifruti;Loja física;Elisa Prado;Sul;3;6,64;19,92
+867;2026-07-26;Banana prata (kg);Hortifruti;Site;Ana Souza;Sul;1;6,90;6,90
+1021;2026-07-26;Arroz branco 5 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;3;25,93;77,79
+1428;2026-07-26;Óleo de soja 900 ml;Mercearia;Site;Carla Mendes;Norte;8;8,17;65,36
+108;2026-07-27;Frango resfriado (kg);Açougue;Site;Fábio Nunes;Nordeste;2;12,36;24,72
+1043;2026-07-27;Óleo de soja 900 ml;Mercearia;WhatsApp;Diego Ramos;Sul;2;8,02;16,04
+1349;2026-07-27;Pão francês (kg);Padaria;Loja física;Diego Ramos;Sul;4;16,46;65,84
+461;2026-07-28;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Sudeste;1;13,31;13,31
+769;2026-07-28;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Centro-Oeste;1;13,36;13,36
+858;2026-07-28;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sudeste;11;15,66;172,26
+511;2026-07-29;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sul;1;15,30;15,30
+1091;2026-07-29;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Sudeste;1;5,72;5,72
+914;2026-07-30;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Sudeste;1;16,65;16,65
+683;2026-08-01;Óleo de soja 900 ml;Mercearia;Marketplace;Fábio Nunes;Nordeste;7;8,00;56,00
+1344;2026-08-01;Ovos brancos 12 un.;Laticínios;Marketplace;Diego Ramos;Sul;1;13,57;13,57
+1392;2026-08-01;Leite integral 1 L;Laticínios;WhatsApp;Elisa Prado;Sul;2;5,41;10,82
+789;2026-08-02;Pão francês (kg);Padaria;Loja física;Bruno Lima;Sudeste;2;16,82;33,64
+1364;2026-08-02;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Norte;1;16,37;16,37
+215;2026-08-03;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Nordeste;2;12,97;25,94
+1222;2026-08-03;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Nordeste;3;16,55;49,65
+1242;2026-08-03;Café torrado 500 g;Mercearia;Marketplace;Fábio Nunes;Nordeste;2;19,63;39,26
+1304;2026-08-03;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Centro-Oeste;1;6,67;6,67
+481;2026-08-04;Feijão carioca 1 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;1;8,07;8,07
+570;2026-08-04;Pão francês (kg);Padaria;Loja física;Diego Ramos;Sul;6;16,07;96,42
+600;2026-08-04;Shampoo 350 ml;Higiene;Marketplace;Elisa Prado;Centro-Oeste;7;15,17;106,19
+831;2026-08-04;Açúcar cristal 1 kg;Mercearia;Representante;Fábio Nunes;Nordeste;2;5,19;10,38
+1072;2026-08-04;Feijão carioca 1 kg;Mercearia;Marketplace;Fábio Nunes;Nordeste;6;8,19;49,14
+1151;2026-08-04;Café torrado 500 g;Mercearia;Site;Bruno Lima;Sudeste;8;19,52;156,16
+1385;2026-08-04;Pão francês (kg);Padaria;Loja física;Ana Souza;Sudeste;8;16,37;130,96
+767;2026-08-05;Óleo de soja 900 ml;Mercearia;Loja física;Diego Ramos;Sul;1;7,90;7,90
+1399;2026-08-06;Sabão em pó 1 kg;Limpeza;Site;Bruno Lima;Centro-Oeste;2;13,53;27,06
+813;2026-08-07;Café torrado 500 g;Mercearia;Site;Diego Ramos;Sul;3;19,68;59,04
+170;2026-08-08;Arroz branco 5 kg;Mercearia;Site;Diego Ramos;Sul;2;25,30;50,60
+279;2026-08-08;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;1;8,48;8,48
+294;2026-08-09;Açúcar cristal 1 kg;Mercearia;Representante;Diego Ramos;Sul;4;4,75;19,00
+284;2026-08-10;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sul;7;7,03;49,21
+1202;2026-08-10;Shampoo 350 ml;Higiene;Loja física;Elisa Prado;Sul;6;15,12;90,72
+384;2026-08-11;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;1;4,88;4,88
+1319;2026-08-11;Arroz branco 5 kg;Mercearia;Marketplace;Diego Ramos;Sudeste;2;24,76;49,52
+1449;2026-08-11;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Norte;2;13,26;26,52
+62;2026-08-12;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;2;4,78;9,56
+427;2026-08-12;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Sudeste;8;20,81;166,48
+558;2026-08-12;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;5;4,83;24,15
+1050;2026-08-12;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;2;8,17;16,34
+304;2026-08-15;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;8;5,11;40,88
+466;2026-08-15;Sabão em pó 1 kg;Limpeza;Site;Carla Mendes;Norte;1;12,99;12,99
+912;2026-08-15;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Centro-Oeste;2;14,55;29,10
+1142;2026-08-15;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;6;4,91;29,46
+1358;2026-08-16;Ovos brancos 12 un.;Laticínios;Loja física;Elisa Prado;Centro-Oeste;7;13,86;97,02
+342;2026-08-17;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sudeste;2;12,54;25,08
+453;2026-08-17;Feijão carioca 1 kg;Mercearia;Marketplace;Fábio Nunes;Sudeste;2;8,61;17,22
+657;2026-08-17;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sul;4;15,78;63,12
+613;2026-08-18;Açúcar cristal 1 kg;Mercearia;Representante;Bruno Lima;Centro-Oeste;4;5,01;20,04
+49;2026-08-19;Feijão carioca 1 kg;Mercearia;Representante;Bruno Lima;Sudeste;4;8,48;33,92
+665;2026-08-19;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Nordeste;3;14,54;43,62
+765;2026-08-20;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Norte;3;15,54;46,62
+807;2026-08-20;Leite integral 1 L;Laticínios;Representante;Bruno Lima;Sudeste;2;5,36;10,72
+191;2026-08-21;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;10;24,61;246,10
+315;2026-08-21;Leite integral 1 L;Laticínios;Marketplace;Bruno Lima;Centro-Oeste;4;5,76;23,04
+456;2026-08-21;Ovos brancos 12 un.;Laticínios;Loja física;Diego Ramos;Sul;7;13,60;95,20
+820;2026-08-21;Ovos brancos 12 un.;Laticínios;WhatsApp;Ana Souza;Sudeste;8;13,42;107,36
+140;2026-08-22;Arroz branco 5 kg;Mercearia;Representante;Carla Mendes;Norte;2;25,64;51,28
+607;2026-08-22;Shampoo 350 ml;Higiene;Loja física;Diego Ramos;Sudeste;8;15,73;125,84
+889;2026-08-22;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;2;12,82;25,64
+1209;2026-08-22;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Norte;4;23,74;94,96
+547;2026-08-23;Feijão carioca 1 kg;Mercearia;Site;Ana Souza;Sudeste;4;8,39;33,56
+6;2026-08-24;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Sudeste;6;20,28;121,68
+77;2026-08-24;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sul;9;5,44;48,96
+286;2026-08-24;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sudeste;1;7,20;7,20
+296;2026-08-24;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Sul;2;20,85;41,70
+1277;2026-08-24;Leite integral 1 L;Laticínios;WhatsApp;Bruno Lima;Centro-Oeste;1;5,28;5,28
+1444;2026-08-24;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Norte;1;12,26;12,26
+226;2026-08-25;Frango resfriado (kg);Açougue;Loja física;Ana Souza;Sul;5;12,15;60,75
+1020;2026-08-25;Açúcar cristal 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;6;4,94;29,64
+970;2026-08-26;Ovos brancos 12 un.;Laticínios;Loja física;Carla Mendes;Norte;1;14,46;14,46
+1276;2026-08-26;Óleo de soja 900 ml;Mercearia;Site;Diego Ramos;Sudeste;4;7,75;31,00
+188;2026-08-27;Óleo de soja 900 ml;Mercearia;Site;Ana Souza;Sul;4;7,89;31,56
+1361;2026-08-27;Pão francês (kg);Padaria;Loja física;Bruno Lima;Sudeste;1;17,20;17,20
+458;2026-08-28;Shampoo 350 ml;Higiene;Loja física;Ana Souza;Sudeste;8;15,56;124,48
+548;2026-08-28;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Centro-Oeste;4;5,54;22,16
+192;2026-08-29;Sabão em pó 1 kg;Limpeza;Loja física;Elisa Prado;Sul;4;12,65;50,60
+628;2026-08-29;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Sudeste;4;12,28;49,12
+233;2026-08-30;Pão francês (kg);Padaria;Site;Carla Mendes;Norte;2;17,60;35,20
+1026;2026-08-30;Feijão carioca 1 kg;Mercearia;WhatsApp;Bruno Lima;Sudeste;5;8,11;40,55
+1088;2026-08-30;Sabão em pó 1 kg;Limpeza;WhatsApp;Diego Ramos;Sudeste;2;12,34;24,68
+178;2026-09-01;Arroz branco 5 kg;Mercearia;Loja física;Diego Ramos;Sul;2;24,45;48,90
+227;2026-09-01;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Nordeste;1;19,46;19,46
+554;2026-09-01;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;2;19,47;38,94
+303;2026-09-02;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Sudeste;1;13,91;13,91
+764;2026-09-02;Óleo de soja 900 ml;Mercearia;Marketplace;Ana Souza;Sudeste;4;7,56;30,24
+987;2026-09-02;Óleo de soja 900 ml;Mercearia;Marketplace;Ana Souza;Sul;2;7,66;15,32
+1149;2026-09-03;Ovos brancos 12 un.;Laticínios;Site;Fábio Nunes;Sudeste;8;13,95;111,60
+165;2026-09-04;Shampoo 350 ml;Higiene;WhatsApp;Diego Ramos;Sul;1;16,27;16,27
+220;2026-09-04;Ovos brancos 12 un.;Laticínios;WhatsApp;Carla Mendes;Nordeste;5;13,97;69,85
+490;2026-09-04;Sabão em pó 1 kg;Limpeza;Loja física;Elisa Prado;Sul;11;13,37;147,07
+546;2026-09-04;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sudeste;1;12,55;12,55
+844;2026-09-05;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Sudeste;1;16,18;16,18
+24;2026-09-06;Óleo de soja 900 ml;Mercearia;Representante;Diego Ramos;Sudeste;2;7,78;15,56
+96;2026-09-06;Leite integral 1 L;Laticínios;Site;Ana Souza;Sudeste;4;5,32;21,28
+534;2026-09-06;Arroz branco 5 kg;Mercearia;Marketplace;Fábio Nunes;Nordeste;5;23,77;118,85
+1061;2026-09-06;Feijão carioca 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;3;8,90;26,70
+264;2026-09-07;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;1;5,16;5,16
+824;2026-09-07;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Sudeste;3;7,50;22,50
+1100;2026-09-07;Frango resfriado (kg);Açougue;Marketplace;Carla Mendes;Norte;2;12,22;24,44
+1442;2026-09-07;Shampoo 350 ml;Higiene;Site;Elisa Prado;Sul;2;16,29;32,58
+1136;2026-09-08;Ovos brancos 12 un.;Laticínios;Loja física;Fábio Nunes;Nordeste;8;13,36;106,88
+1482;2026-09-08;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Centro-Oeste;2;8,47;16,94
+376;2026-09-09;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;1;4,87;4,87
+486;2026-09-10;Açúcar cristal 1 kg;Mercearia;Loja física;Elisa Prado;Sul;10;4,99;49,90
+729;2026-09-10;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Sudeste;8;25,41;203,28
+605;2026-09-11;Sabão em pó 1 kg;Limpeza;Loja física;Diego Ramos;Sul;7;12,69;88,83
+751;2026-09-11;Leite integral 1 L;Laticínios;Representante;Elisa Prado;Centro-Oeste;2;5,47;10,94
+670;2026-09-12;Frango resfriado (kg);Açougue;Representante;Fábio Nunes;Sudeste;7;12,99;90,93
+1087;2026-09-12;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Norte;1;17,35;17,35
+41;2026-09-13;Feijão carioca 1 kg;Mercearia;WhatsApp;Bruno Lima;Sudeste;1;8,68;8,68
+88;2026-09-13;Sabão em pó 1 kg;Limpeza;WhatsApp;Elisa Prado;Sul;1;13,43;13,43
+717;2026-09-13;Banana prata (kg);Hortifruti;Marketplace;Fábio Nunes;Sudeste;3;6,90;20,70
+1238;2026-09-13;Feijão carioca 1 kg;Mercearia;Loja física;Diego Ramos;Sul;6;8,70;52,20
+532;2026-09-14;Sabão em pó 1 kg;Limpeza;Site;Fábio Nunes;Sudeste;6;13,25;79,50
+1069;2026-09-14;Pão francês (kg);Padaria;Loja física;Bruno Lima;Centro-Oeste;3;17,36;52,08
+372;2026-09-15;Leite integral 1 L;Laticínios;Site;Bruno Lima;Centro-Oeste;5;5,48;27,40
+374;2026-09-15;Ovos brancos 12 un.;Laticínios;WhatsApp;Fábio Nunes;Nordeste;2;14,04;28,08
+639;2026-09-15;Shampoo 350 ml;Higiene;WhatsApp;Diego Ramos;Sul;1;15,11;15,11
+1074;2026-09-15;Arroz branco 5 kg;Mercearia;Site;Diego Ramos;Sudeste;3;25,24;75,72
+1429;2026-09-15;Frango resfriado (kg);Açougue;Site;Elisa Prado;Sul;4;12,83;51,32
+805;2026-09-17;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Nordeste;1;16,16;16,16
+1174;2026-09-17;Arroz branco 5 kg;Mercearia;Representante;Carla Mendes;Norte;3;24,96;74,88
+1407;2026-09-17;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sul;2;4,81;9,62
+21;2026-09-18;Feijão carioca 1 kg;Mercearia;WhatsApp;Elisa Prado;Sul;3;8,90;26,70
+1336;2026-09-18;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Sudeste;1;12,82;12,82
+550;2026-09-20;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Sul;9;25,64;230,76
+1227;2026-09-20;Banana prata (kg);Hortifruti;WhatsApp;Elisa Prado;Centro-Oeste;2;6,69;13,38
+822;2026-09-21;Leite integral 1 L;Laticínios;Site;Carla Mendes;Norte;2;5,75;11,50
+91;2026-09-22;Pão francês (kg);Padaria;Loja física;Ana Souza;Sul;1;16,62;16,62
+1213;2026-09-22;Café torrado 500 g;Mercearia;Loja física;Carla Mendes;Norte;8;20,32;162,56
+187;2026-09-23;Ovos brancos 12 un.;Laticínios;Marketplace;Diego Ramos;Sul;3;13,58;40,74
+754;2026-09-23;Arroz branco 5 kg;Mercearia;Loja física;Carla Mendes;Norte;2;26,07;52,14
+1220;2026-09-24;Arroz branco 5 kg;Mercearia;Site;Bruno Lima;Sudeste;10;24,40;244,00
+1236;2026-09-24;Banana prata (kg);Hortifruti;Site;Carla Mendes;Nordeste;4;7,18;28,72
+1170;2026-09-25;Leite integral 1 L;Laticínios;WhatsApp;Ana Souza;Sul;8;5,75;46,00
+1269;2026-09-25;Ovos brancos 12 un.;Laticínios;Loja física;Ana Souza;Sudeste;1;13,31;13,31
+411;2026-09-26;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Centro-Oeste;1;16,32;16,32
+1018;2026-09-26;Ovos brancos 12 un.;Laticínios;Site;Ana Souza;Sudeste;8;13,83;110,64
+366;2026-09-28;Shampoo 350 ml;Higiene;Site;Diego Ramos;Sul;7;15,34;107,38
+793;2026-09-28;Pão francês (kg);Padaria;Loja física;Elisa Prado;Sul;2;17,07;34,14
+1122;2026-09-28;Banana prata (kg);Hortifruti;WhatsApp;Diego Ramos;Sul;3;7,04;21,12
+1004;2026-09-29;Café torrado 500 g;Mercearia;Site;Bruno Lima;Centro-Oeste;1;18,97;18,97
+480;2026-09-30;Frango resfriado (kg);Açougue;Site;Elisa Prado;Sul;1;12,32;12,32
+688;2026-10-02;Leite integral 1 L;Laticínios;WhatsApp;Carla Mendes;Nordeste;2;5,46;10,92
+1011;2026-10-02;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Nordeste;3;7,63;22,89
+1045;2026-10-02;Frango resfriado (kg);Açougue;Loja física;Bruno Lima;Centro-Oeste;5;12,54;62,70
+1234;2026-10-02;Sabão em pó 1 kg;Limpeza;Site;Carla Mendes;Nordeste;6;12,70;76,20
+132;2026-10-04;Sabão em pó 1 kg;Limpeza;Marketplace;Diego Ramos;Sul;3;12,99;38,97
+937;2026-10-04;Leite integral 1 L;Laticínios;WhatsApp;Fábio Nunes;Sudeste;6;5,68;34,08
+417;2026-10-05;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;11;4,77;52,47
+439;2026-10-05;Frango resfriado (kg);Açougue;Representante;Ana Souza;Sudeste;4;12,68;50,72
+697;2026-10-05;Ovos brancos 12 un.;Laticínios;WhatsApp;Fábio Nunes;Nordeste;1;13,87;13,87
+1096;2026-10-05;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Sudeste;9;5,67;51,03
+1260;2026-10-05;Shampoo 350 ml;Higiene;WhatsApp;Bruno Lima;Centro-Oeste;2;16,66;33,32
+1303;2026-10-05;Leite integral 1 L;Laticínios;Loja física;Bruno Lima;Sudeste;2;5,62;11,24
+328;2026-10-06;Leite integral 1 L;Laticínios;Representante;Bruno Lima;Centro-Oeste;1;5,57;5,57
+47;2026-10-07;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Sudeste;1;12,68;12,68
+1443;2026-10-07;Café torrado 500 g;Mercearia;Marketplace;Bruno Lima;Centro-Oeste;3;19,28;57,84
+608;2026-10-08;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Nordeste;4;12,69;50,76
+713;2026-10-08;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sul;1;4,76;4,76
+792;2026-10-08;Leite integral 1 L;Laticínios;Representante;Diego Ramos;Sul;7;5,59;39,13
+1059;2026-10-08;Banana prata (kg);Hortifruti;Loja física;Ana Souza;Sul;4;7,23;28,92
+887;2026-10-09;Açúcar cristal 1 kg;Mercearia;Representante;Carla Mendes;Norte;6;4,90;29,40
+1114;2026-10-09;Frango resfriado (kg);Açougue;WhatsApp;Carla Mendes;Norte;6;12,51;75,06
+1353;2026-10-10;Banana prata (kg);Hortifruti;WhatsApp;Carla Mendes;Nordeste;6;6,97;41,82
+7;2026-10-11;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Nordeste;1;6,89;6,89
+183;2026-10-11;Feijão carioca 1 kg;Mercearia;Marketplace;Fábio Nunes;Nordeste;5;8,44;42,20
+1138;2026-10-11;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Sudeste;7;6,78;47,46
+492;2026-10-12;Óleo de soja 900 ml;Mercearia;WhatsApp;Bruno Lima;Sudeste;1;7,72;7,72
+218;2026-10-13;Óleo de soja 900 ml;Mercearia;Loja física;Fábio Nunes;Nordeste;1;7,76;7,76
+440;2026-10-13;Banana prata (kg);Hortifruti;WhatsApp;Bruno Lima;Centro-Oeste;3;7,14;21,42
+732;2026-10-13;Feijão carioca 1 kg;Mercearia;Representante;Bruno Lima;Sudeste;6;8,87;53,22
+89;2026-10-14;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;1;8,60;8,60
+518;2026-10-14;Shampoo 350 ml;Higiene;Marketplace;Ana Souza;Sudeste;3;16,63;49,89
+830;2026-10-14;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sul;9;5,09;45,81
+1268;2026-10-14;Arroz branco 5 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;1;25,34;25,34
+1347;2026-10-14;Arroz branco 5 kg;Mercearia;WhatsApp;Elisa Prado;Sul;1;25,64;25,64
+664;2026-10-16;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sudeste;7;4,87;34,09
+1133;2026-10-16;Leite integral 1 L;Laticínios;Site;Fábio Nunes;Nordeste;1;5,30;5,30
+1313;2026-10-16;Pão francês (kg);Padaria;Site;Ana Souza;Sudeste;2;17,62;35,24
+1476;2026-10-16;Café torrado 500 g;Mercearia;WhatsApp;Fábio Nunes;Sudeste;11;19,02;209,22
+561;2026-10-17;Shampoo 350 ml;Higiene;WhatsApp;Ana Souza;Sul;6;16,55;99,30
+382;2026-10-18;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sul;1;5,24;5,24
+149;2026-10-19;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Nordeste;3;13,08;39,24
+886;2026-10-19;Feijão carioca 1 kg;Mercearia;Loja física;Elisa Prado;Sul;3;8,31;24,93
+1049;2026-10-19;Ovos brancos 12 un.;Laticínios;Site;Elisa Prado;Sul;3;13,74;41,22
+1271;2026-10-19;Ovos brancos 12 un.;Laticínios;Loja física;Bruno Lima;Sudeste;3;13,48;40,44
+167;2026-10-20;Feijão carioca 1 kg;Mercearia;WhatsApp;Carla Mendes;Nordeste;3;8,83;26,49
+196;2026-10-20;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Nordeste;4;12,50;50,00
+980;2026-10-20;Banana prata (kg);Hortifruti;Site;Ana Souza;Sul;4;6,99;27,96
+779;2026-10-21;Óleo de soja 900 ml;Mercearia;Marketplace;Diego Ramos;Sul;5;8,28;41,40
+1109;2026-10-21;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sul;8;4,80;38,40
+1065;2026-10-22;Shampoo 350 ml;Higiene;WhatsApp;Bruno Lima;Centro-Oeste;6;15,18;91,08
+1447;2026-10-22;Arroz branco 5 kg;Mercearia;Marketplace;Carla Mendes;Nordeste;1;23,91;23,91
+56;2026-10-23;Leite integral 1 L;Laticínios;Loja física;Fábio Nunes;Nordeste;4;5,59;22,36
+846;2026-10-23;Ovos brancos 12 un.;Laticínios;Marketplace;Diego Ramos;Sul;1;13,44;13,44
+125;2026-10-24;Café torrado 500 g;Mercearia;Loja física;Diego Ramos;Sul;4;19,03;76,12
+630;2026-10-24;Pão francês (kg);Padaria;Marketplace;Elisa Prado;Centro-Oeste;5;16,29;81,45
+1177;2026-10-24;Feijão carioca 1 kg;Mercearia;Site;Diego Ramos;Sudeste;4;8,68;34,72
+1484;2026-10-24;Pão francês (kg);Padaria;WhatsApp;Bruno Lima;Sudeste;1;17,67;17,67
+273;2026-10-25;Leite integral 1 L;Laticínios;Marketplace;Carla Mendes;Nordeste;2;5,66;11,32
+309;2026-10-25;Frango resfriado (kg);Açougue;WhatsApp;Bruno Lima;Centro-Oeste;2;12,45;24,90
+388;2026-10-25;Shampoo 350 ml;Higiene;Loja física;Bruno Lima;Sudeste;2;16,01;32,02
+996;2026-10-25;Açúcar cristal 1 kg;Mercearia;Loja física;Diego Ramos;Sul;7;4,90;34,30
+1099;2026-10-25;Arroz branco 5 kg;Mercearia;WhatsApp;Fábio Nunes;Nordeste;1;26,12;26,12
+1257;2026-10-25;Óleo de soja 900 ml;Mercearia;WhatsApp;Ana Souza;Sul;1;8,24;8,24
+450;2026-10-26;Sabão em pó 1 kg;Limpeza;Loja física;Carla Mendes;Nordeste;1;13,23;13,23
+538;2026-10-26;Feijão carioca 1 kg;Mercearia;Loja física;Ana Souza;Sudeste;4;8,13;32,52
+604;2026-10-26;Feijão carioca 1 kg;Mercearia;WhatsApp;Fábio Nunes;Sudeste;2;8,53;17,06
+988;2026-10-26;Feijão carioca 1 kg;Mercearia;Marketplace;Ana Souza;Sul;2;8,42;16,84
+452;2026-10-27;Açúcar cristal 1 kg;Mercearia;Representante;Bruno Lima;Sudeste;3;5,08;15,24
+624;2026-10-27;Leite integral 1 L;Laticínios;Loja física;Carla Mendes;Norte;8;5,65;45,20
+1189;2026-10-27;Leite integral 1 L;Laticínios;Loja física;Diego Ramos;Sul;1;5,47;5,47
+33;2026-10-28;Pão francês (kg);Padaria;Marketplace;Fábio Nunes;Sudeste;6;16,58;99,48
+92;2026-10-28;Shampoo 350 ml;Higiene;Loja física;Carla Mendes;Nordeste;1;15,97;15,97
+396;2026-10-28;Óleo de soja 900 ml;Mercearia;Site;Elisa Prado;Sul;6;7,96;47,76
+778;2026-10-28;Arroz branco 5 kg;Mercearia;Marketplace;Fábio Nunes;Sudeste;7;25,92;181,44
+879;2026-10-28;Café torrado 500 g;Mercearia;Representante;Ana Souza;Sul;8;19,36;154,88
+1025;2026-10-28;Açúcar cristal 1 kg;Mercearia;Loja física;Ana Souza;Sul;4;5,07;20,28
+1037;2026-10-28;Feijão carioca 1 kg;Mercearia;Site;Carla Mendes;Nordeste;1;8,22;8,22
+308;2026-10-29;Leite integral 1 L;Laticínios;Site;Ana Souza;Sul;4;5,59;22,36
+999;2026-10-30;Shampoo 350 ml;Higiene;Loja física;Fábio Nunes;Nordeste;4;15,95;63,80
+1365;2026-10-30;Pão francês (kg);Padaria;WhatsApp;Bruno Lima;Sudeste;9;17,40;156,60
+451;2026-10-31;Arroz branco 5 kg;Mercearia;WhatsApp;Ana Souza;Sudeste;1;24,77;24,77
+1027;2026-10-31;Pão francês (kg);Padaria;WhatsApp;Carla Mendes;Norte;1;17,08;17,08
+1325;2026-11-01;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;1;8,51;8,51
+1039;2026-11-02;Banana prata (kg);Hortifruti;Loja física;Bruno Lima;Centro-Oeste;1;7,03;7,03
+472;2026-11-03;Açúcar cristal 1 kg;Mercearia;Site;Elisa Prado;Centro-Oeste;1;5,10;5,10
+1153;2026-11-03;Frango resfriado (kg);Açougue;Marketplace;Elisa Prado;Sul;1;12,05;12,05
+87;2026-11-04;Café torrado 500 g;Mercearia;Loja física;Bruno Lima;Centro-Oeste;10;20,60;206,00
+1402;2026-11-04;Sabão em pó 1 kg;Limpeza;Site;Elisa Prado;Sul;2;13,03;26,06
+71;2026-11-05;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sudeste;1;7,30;7,30
+247;2026-11-05;Leite integral 1 L;Laticínios;Loja física;Elisa Prado;Centro-Oeste;6;5,28;31,68
+875;2026-11-05;Leite integral 1 L;Laticínios;WhatsApp;Diego Ramos;Sul;1;5,28;5,28
+1281;2026-11-05;Leite integral 1 L;Laticínios;WhatsApp;Elisa Prado;Sul;2;5,54;11,08
+1373;2026-11-05;Arroz branco 5 kg;Mercearia;Loja física;Ana Souza;Sul;2;25,57;51,14
+584;2026-11-06;Café torrado 500 g;Mercearia;Marketplace;Diego Ramos;Sul;3;20,80;62,40
+1033;2026-11-06;Sabão em pó 1 kg;Limpeza;Marketplace;Diego Ramos;Sul;8;13,03;104,24
+918;2026-11-07;Pão francês (kg);Padaria;WhatsApp;Elisa Prado;Sul;4;17,54;70,16
+957;2026-11-07;Óleo de soja 900 ml;Mercearia;Loja física;Elisa Prado;Centro-Oeste;7;7,50;52,50
+526;2026-11-08;Pão francês (kg);Padaria;Loja física;Fábio Nunes;Nordeste;9;16,34;147,06
+631;2026-11-08;Feijão carioca 1 kg;Mercearia;Loja física;Ana Souza;Sul;6;8,30;49,80
+895;2026-11-08;Leite integral 1 L;Laticínios;Marketplace;Ana Souza;Sul;3;5,74;17,22
+1305;2026-11-08;Frango resfriado (kg);Açougue;WhatsApp;Bruno Lima;Centro-Oeste;1;11,89;11,89
+463;2026-11-09;Frango resfriado (kg);Açougue;WhatsApp;Carla Mendes;Norte;2;12,40;24,80
+990;2026-11-09;Sabão em pó 1 kg;Limpeza;Site;Carla Mendes;Nordeste;8;13,11;104,88
+1280;2026-11-09;Ovos brancos 12 un.;Laticínios;Representante;Fábio Nunes;Sudeste;7;14,22;99,54
+637;2026-11-10;Açúcar cristal 1 kg;Mercearia;Loja física;Fábio Nunes;Sudeste;6;5,06;30,36
+680;2026-11-10;Leite integral 1 L;Laticínios;Loja física;Carla Mendes;Norte;7;5,42;37,94
+819;2026-11-10;Arroz branco 5 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;9;24,43;219,87
+1377;2026-11-10;Açúcar cristal 1 kg;Mercearia;Marketplace;Ana Souza;Sudeste;4;4,93;19,72
+221;2026-11-11;Pão francês (kg);Padaria;Marketplace;Elisa Prado;Centro-Oeste;1;17,16;17,16
+454;2026-11-11;Óleo de soja 900 ml;Mercearia;Site;Fábio Nunes;Nordeste;2;7,98;15,96
+198;2026-11-12;Café torrado 500 g;Mercearia;WhatsApp;Ana Souza;Sul;1;19,41;19,41
+391;2026-11-12;Ovos brancos 12 un.;Laticínios;WhatsApp;Ana Souza;Sul;1;13,83;13,83
+469;2026-11-12;Banana prata (kg);Hortifruti;Representante;Bruno Lima;Sudeste;2;7,25;14,50
+851;2026-11-12;Sabão em pó 1 kg;Limpeza;Marketplace;Ana Souza;Sul;2;12,43;24,86
+420;2026-11-13;Óleo de soja 900 ml;Mercearia;WhatsApp;Ana Souza;Sudeste;1;8,23;8,23
+677;2026-11-13;Café torrado 500 g;Mercearia;WhatsApp;Elisa Prado;Centro-Oeste;5;18,95;94,75
+1440;2026-11-13;Açúcar cristal 1 kg;Mercearia;WhatsApp;Diego Ramos;Sudeste;2;5,22;10,44
+815;2026-11-14;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Sudeste;4;8,85;35,40
+845;2026-11-14;Pão francês (kg);Padaria;WhatsApp;Ana Souza;Sudeste;1;17,61;17,61
+169;2026-11-15;Café torrado 500 g;Mercearia;Site;Fábio Nunes;Sudeste;2;19,09;38,18
+250;2026-11-15;Sabão em pó 1 kg;Limpeza;Loja física;Ana Souza;Sul;2;12,30;24,60
+462;2026-11-15;Café torrado 500 g;Mercearia;Loja física;Elisa Prado;Sul;2;20,55;41,10
+1420;2026-11-15;Ovos brancos 12 un.;Laticínios;Loja física;Elisa Prado;Centro-Oeste;5;13,81;69,05
+1434;2026-11-15;Frango resfriado (kg);Açougue;Representante;Elisa Prado;Sul;4;12,25;49,00
+69;2026-11-16;Sabão em pó 1 kg;Limpeza;Loja física;Fábio Nunes;Sudeste;3;12,45;37,35
+97;2026-11-16;Leite integral 1 L;Laticínios;Marketplace;Fábio Nunes;Nordeste;6;5,36;32,16
+446;2026-11-16;Banana prata (kg);Hortifruti;Loja física;Fábio Nunes;Nordeste;1;7,20;7,20
+766;2026-11-16;Frango resfriado (kg);Açougue;WhatsApp;Bruno Lima;Centro-Oeste;5;12,66;63,30
+275;2026-11-17;Açúcar cristal 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;10;5,01;50,10
+470;2026-11-17;Feijão carioca 1 kg;Mercearia;Loja física;Fábio Nunes;Nordeste;8;8,21;65,68
+102;2026-11-18;Óleo de soja 900 ml;Mercearia;Loja física;Bruno Lima;Centro-Oeste;1;8,00;8,00
+533;2026-11-18;Sabão em pó 1 kg;Limpeza;Representante;Bruno Lima;Centro-Oeste;9;12,49;112,41
+750;2026-11-19;Feijão carioca 1 kg;Mercearia;Loja física;Bruno Lima;Centro-Oeste;3;8,39;25,17
+323;2026-11-20;Óleo de soja 900 ml;Mercearia;Loja física;Carla Mendes;Nordeste;4;7,81;31,24
+995;2026-11-20;Leite integral 1 L;Laticínios;Marketplace;Carla Mendes;Norte;9;5,43;48,87
+1258;2026-11-20;Café torrado 500 g;Mercearia;Loja física;Fábio Nunes;Sudeste;2;20,47;40,94
+1102;2026-11-21;Banana prata (kg);Hortifruti;Loja física;Diego Ramos;Sudeste;5;7,16;35,80
+400;2026-11-22;Shampoo 350 ml;Higiene;WhatsApp;Ana Souza;Sul;2;16,59;33,18
+1084;2026-11-22;Banana prata (kg);Hortifruti;Site;Fábio Nunes;Sudeste;2;6,80;13,60
+297;2026-11-24;Ovos brancos 12 un.;Laticínios;Marketplace;Bruno Lima;Sudeste;6;13,21;79,26
+1302;2026-11-24;Pão francês (kg);Padaria;Loja física;Diego Ramos;Sudeste;1;16,08;16,08
+176;2026-11-25;Sabão em pó 1 kg;Limpeza;WhatsApp;Carla Mendes;Nordeste;3;12,57;37,71
+582;2026-11-25;Sabão em pó 1 kg;Limpeza;WhatsApp;Ana Souza;Sudeste;6;12,56;75,36
+530;2026-11-27;Banana prata (kg);Hortifruti;WhatsApp;Ana Souza;Sudeste;1;7,04;7,04
+964;2026-11-28;Frango resfriado (kg);Açougue;Loja física;Carla Mendes;Nordeste;3;12,20;36,60
+329;2026-11-29;Ovos brancos 12 un.;Laticínios;Site;Diego Ramos;Sul;3;13,84;41,52
+928;2026-11-29;Banana prata (kg);Hortifruti;WhatsApp;Elisa Prado;Centro-Oeste;2;6,88;13,76
+1110;2026-11-29;Arroz branco 5 kg;Mercearia;WhatsApp;Carla Mendes;Nordeste;2;23,98;47,96

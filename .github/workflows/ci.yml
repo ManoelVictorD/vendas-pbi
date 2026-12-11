@@ -1,0 +1,245 @@
+# CI do vendas-pbi — testes + segurança.
+#
+# Site estático (JS vanilla, zero dependência de runtime), sem back-end.
+# Todas as Actions de terceiros são fixadas por SHA (baseline A17) — SHAs
+# verificados na API do GitHub nos projetos notas-blindadas (2026-12-07),
+# pulso-financeiro (2026-12-09) e chico-ai (2026-12-10); o Dependabot propõe
+# PR quando sai versão nova. O `actions.lock` é verificado no job `lockfile`.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Permissões mínimas no nível do workflow: as escritas vivem nos jobs
+# que precisam delas (zizmor: excessive-permissions quando ficam no topo).
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          fetch-depth: 0 # histórico completo para o Gitleaks
+          persist-credentials: false
+
+      - name: Setup Node.js 24.24.0
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24.24.0
+          cache: npm
+
+      - name: Instalar dependências (npm)
+        run: npm ci
+
+      - name: Checar sintaxe (node --check)
+        run: |
+          node --check src/analytics.mjs
+          node --check src/app.mjs
+          node --check scripts/generate-data.mjs
+          node --check scripts/serve.mjs
+          node --check scripts/console-check.mjs
+
+      - name: Testes (node:test — 43 testes)
+        run: npm test
+
+  audit:
+    name: Auditoria de dependências
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js 24.24.0
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24.24.0
+
+      - name: npm audit (sem vulnerabilidades altas/críticas)
+        run: npm audit --audit-level=high
+
+  gitleaks:
+    name: Gitleaks (histórico completo)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      # Trava A51 — a config do Gitleaks não pode anular a detecção: se o
+      # .gitleaks.toml existir sem [extend] useDefault = true, o CI reprova
+      # ANTES do scan (o scan ficaria verde sem detectar nada).
+      - name: Trava A51 — validar config do Gitleaks
+        run: |
+          if [ -f .gitleaks.toml ]; then
+            if ! sed -n '/^\[extend\]/,/^\[/p' .gitleaks.toml | grep -q 'useDefault *= *true'; then
+              echo "::error::A51: .gitleaks.toml sem [extend] useDefault = true — a config anula a detecção do Gitleaks. Corrija o arquivo antes de subir."
+              exit 1
+            fi
+          fi
+          echo "A51: config do Gitleaks OK (regras padrão ativas)."
+      # Não há allowlist no .gitleaks.toml de propósito: nenhum arquivo
+      # versionado contém segredo — nem falso. Os testes geram os valores
+      # hostis em tempo de execução e nenhum fixture com segredo é commitado.
+      - name: Gitleaks detect
+        uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_CONFIG: .gitleaks.toml
+          GITLEAKS_VERSION: 8.28.0
+
+  trivy:
+    name: Trivy (arquivos + lockfiles)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Trivy fs scan (CRITICAL/HIGH bloqueiam)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          severity: CRITICAL,HIGH
+          exit-code: "1"
+          format: table
+
+  semgrep:
+    name: Semgrep (SAST)
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Instalar Semgrep
+        run: pipx install semgrep==1.188.0
+      - name: Semgrep — varredura SAST (ERROR bloqueia) + SARIF
+        run: semgrep scan --config auto --severity ERROR --error --sarif --output semgrep.sarif --exclude node_modules --exclude package-lock.json --exclude coverage
+      - name: Enviar SARIF ao code scanning
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4
+        with:
+          sarif_file: semgrep.sarif
+
+  dependency-review:
+    name: Dependency review (PRs)
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Dependency review (HIGH/CRITICAL bloqueiam o PR)
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+        with:
+          fail-on-severity: high
+
+  sbom:
+    name: SBOM (CycloneDX)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js 24.24.0
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24.24.0
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Gerar SBOM (CycloneDX)
+        run: npm sbom --sbom-format cyclonedx > sbom.cdx.json
+
+      - name: Publicar SBOM como artefato
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: sbom-cyclonedx
+          path: sbom.cdx.json
+          retention-days: 90
+
+  lockfile:
+    name: Verificar actions.lock
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Instalar gh actions-lock
+        run: gh extension install github/gh-actions-lock --pin v0.5.1
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verificar lockfile
+        run: gh actions-lock --verify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  console:
+    name: Console silencioso (A39)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js 24.24.0
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24.24.0
+          cache: npm
+
+      - name: Instalar dependências (npm)
+        run: npm ci
+
+      # A39 — o console tem que estar TOTALMENTE silencioso (zero
+      # mensagens de qualquer nível). O script sobe o site e o abre no
+      # Chrome pré-instalado do runner, pilotado pelo Playwright
+      # (playwright-core, sem baixar navegador — usa o Chrome do runner;
+      # localmente usa o chromium_headless_shell do cache). Interage de
+      # verdade: troca período, filtra por canal, faz drill-down e regenera
+      # os dados.
+      - name: Console silencioso (A39)
+        run: |
+          node scripts/serve.mjs 4173 > /tmp/vendas-preview.log 2>&1 &
+          SERVE_PID=$!
+          trap 'kill $SERVE_PID 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            curl -fsS -o /dev/null http://127.0.0.1:4173/ && break
+            sleep 1
+          done
+          curl -fsS -o /dev/null http://127.0.0.1:4173/
+          node scripts/console-check.mjs --url http://127.0.0.1:4173/
+
+  zizmor:
+    name: Zizmor (auditoria dos workflows)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Auditar workflows com zizmor
+        uses: zizmorcore/zizmor-action@bd12b495c90993a4301c73398142281a61499af3 # v0.9.0
+        with:
+          inputs: .github/workflows/
+          advanced-security: false
+          online-audits: false

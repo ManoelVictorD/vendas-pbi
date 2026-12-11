@@ -1,0 +1,6 @@
+# Vendas PBI — .gitignore
+node_modules/
+coverage/
+dist/
+.DS_Store
+*.log

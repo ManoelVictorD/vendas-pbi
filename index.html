@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vendas PBI — Dashboard de vendas do Mercadinho Bom Preço</title>
+  <meta name="description" content="Dashboard de vendas simples e padrão para pequena empresa: KPIs com tendência, evolução temporal, vendas por produto, canal, vendedor e região, filtros, drill-down e exportação CSV. Dados fictícios gerados localmente.">
+  <!-- CSP via meta (GitHub Pages não permite header). Sem frame-ancestors aqui:
+       a diretiva só vale por header HTTP e geraria mensagem no console (A39);
+       a proteção contra framing é o frame-buster em src/app.mjs. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23EA580C'/%3E%3Crect x='14' y='34' width='8' height='16' fill='%23FFF7ED'/%3E%3Crect x='28' y='24' width='8' height='26' fill='%23FFF7ED'/%3E%3Crect x='42' y='14' width='8' height='36' fill='%23FFF7ED'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-interno">
+      <div class="marca">
+        <span class="marca-logo" aria-hidden="true">V</span>
+        <div>
+          <h1>Vendas PBI</h1>
+          <p>Dashboard de vendas · Mercadinho Bom Preço · jan/2025 – nov/2026</p>
+        </div>
+      </div>
+      <div class="topo-acoes">
+        <div class="periodo" role="group" aria-label="Período">
+          <button type="button" data-periodo="30d">30 dias</button>
+          <button type="button" data-periodo="90d">90 dias</button>
+          <button type="button" data-periodo="180d" class="ativo" aria-pressed="true">180 dias</button>
+          <button type="button" data-periodo="365d">12 meses</button>
+          <button type="button" data-periodo="2025">2025</button>
+          <button type="button" data-periodo="2026">2026</button>
+          <button type="button" data-periodo="tudo">Tudo</button>
+        </div>
+        <button type="button" id="exportar-csv" class="botao botao-claro">Exportar CSV</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="conteudo">
+    <section class="filtros" aria-label="Filtros">
+      <div class="campo">
+        <label for="filtro-canal">Canal</label>
+        <select id="filtro-canal"></select>
+      </div>
+      <div class="campo">
+        <label for="filtro-regiao">Região</label>
+        <select id="filtro-regiao"></select>
+      </div>
+      <div class="campo">
+        <label for="filtro-vendedor">Vendedor</label>
+        <select id="filtro-vendedor"></select>
+      </div>
+      <div class="campo">
+        <label for="filtro-produto">Produto</label>
+        <select id="filtro-produto"></select>
+      </div>
+      <div class="campo campo-busca">
+        <label for="filtro-busca">Buscar produto</label>
+        <input id="filtro-busca" type="search" placeholder="Ex.: café, arroz…" maxlength="60" autocomplete="off">
+      </div>
+      <button type="button" id="limpar-filtros" class="botao botao-secundario">Limpar filtros</button>
+      <p class="filtros-ativos" id="filtros-ativos" aria-live="polite"></p>
+    </section>
+
+    <section class="kpis" aria-label="Indicadores">
+      <article class="kpi">
+        <h2>Receita</h2>
+        <p class="kpi-valor" id="kpi-receita-valor">—</p>
+        <p class="kpi-tendencia" id="kpi-receita-tendencia">—</p>
+        <p class="kpi-nota">vs. período anterior</p>
+      </article>
+      <article class="kpi">
+        <h2>Pedidos</h2>
+        <p class="kpi-valor" id="kpi-pedidos-valor">—</p>
+        <p class="kpi-tendencia" id="kpi-pedidos-tendencia">—</p>
+        <p class="kpi-nota">vs. período anterior</p>
+      </article>
+      <article class="kpi">
+        <h2>Ticket médio</h2>
+        <p class="kpi-valor" id="kpi-ticket-valor">—</p>
+        <p class="kpi-tendencia" id="kpi-ticket-tendencia">—</p>
+        <p class="kpi-nota">vs. período anterior</p>
+      </article>
+      <article class="kpi">
+        <h2>Itens vendidos</h2>
+        <p class="kpi-valor" id="kpi-itens-valor">—</p>
+        <p class="kpi-tendencia" id="kpi-itens-tendencia">—</p>
+        <p class="kpi-nota">vs. período anterior</p>
+      </article>
+    </section>
+
+    <section class="cartao cartao-largo" aria-labelledby="titulo-evolucao">
+      <div class="cartao-cabecalho">
+        <h2 id="titulo-evolucao">Evolução da receita</h2>
+        <p class="cartao-subtitulo" id="evolucao-subtitulo">Receita mensal no período filtrado</p>
+      </div>
+      <div id="grafico-evolucao" class="grafico" role="img" aria-label="Gráfico de linha da receita mensal"></div>
+    </section>
+
+    <div class="grade-2">
+      <section class="cartao" aria-labelledby="titulo-produto">
+        <div class="cartao-cabecalho">
+          <h2 id="titulo-produto">Vendas por produto</h2>
+          <p class="cartao-subtitulo">Clique numa barra para detalhar (drill-down)</p>
+        </div>
+        <div id="grafico-produto" class="grafico"></div>
+      </section>
+
+      <section class="cartao" aria-labelledby="titulo-canal">
+        <div class="cartao-cabecalho">
+          <h2 id="titulo-canal">Vendas por canal</h2>
+          <p class="cartao-subtitulo">Clique numa barra para detalhar (drill-down)</p>
+        </div>
+        <div id="grafico-canal" class="grafico"></div>
+      </section>
+
+      <section class="cartao" aria-labelledby="titulo-vendedor">
+        <div class="cartao-cabecalho">
+          <h2 id="titulo-vendedor">Vendas por vendedor</h2>
+          <p class="cartao-subtitulo">Clique numa barra para detalhar (drill-down)</p>
+        </div>
+        <div id="grafico-vendedor" class="grafico"></div>
+      </section>
+
+      <section class="cartao" aria-labelledby="titulo-regiao">
+        <div class="cartao-cabecalho">
+          <h2 id="titulo-regiao">Vendas por região</h2>
+          <p class="cartao-subtitulo">Clique numa barra para detalhar (drill-down)</p>
+        </div>
+        <div id="grafico-regiao" class="grafico"></div>
+      </section>
+    </div>
+
+    <section class="cartao cartao-largo" aria-labelledby="titulo-tabela">
+      <div class="cartao-cabecalho">
+        <h2 id="titulo-tabela">Top produtos no período</h2>
+        <p class="cartao-subtitulo" id="tabela-subtitulo">—</p>
+      </div>
+      <div class="tabela-rolagem">
+        <table id="tabela-top-produtos">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Produto</th>
+              <th scope="col">Categoria</th>
+              <th scope="col">Receita</th>
+              <th scope="col">Pedidos</th>
+              <th scope="col">Itens</th>
+              <th scope="col">Ticket médio</th>
+              <th scope="col">Participação</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cartao cartao-largo gerador" aria-labelledby="titulo-gerador">
+      <div class="cartao-cabecalho">
+        <h2 id="titulo-gerador">Gerador de dados</h2>
+        <p class="cartao-subtitulo">O dataset é fictício e gerado no seu navegador — nada sai daqui. Mude a semente ou a quantidade e gere um novo cenário para testar o dashboard.</p>
+      </div>
+      <form id="form-gerador" class="gerador-form">
+        <div class="campo">
+          <label for="gerador-seed">Semente</label>
+          <input id="gerador-seed" type="number" value="42" min="0" max="2147483647" step="1">
+        </div>
+        <div class="campo">
+          <label for="gerador-count">Nº de vendas</label>
+          <input id="gerador-count" type="number" value="1500" min="100" max="10000" step="1">
+        </div>
+        <button type="submit" id="gerar-dados" class="botao">Gerar novo dataset</button>
+        <a class="botao botao-secundario" href="data/vendas.csv" download="vendas.csv">Baixar dataset CSV (1.500 vendas)</a>
+      </form>
+      <p class="gerador-nota" id="gerador-nota" aria-live="polite">Dataset atual: semente 42, 1.500 vendas, jan/2025 – nov/2026.</p>
+    </section>
+
+    <section class="cartao cartao-largo sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Como ler este dashboard</h2>
+      <ul>
+        <li><strong>KPIs com tendência:</strong> comparam o período selecionado com o período anterior de mesmo tamanho.</li>
+        <li><strong>Drill-down:</strong> clicar numa barra de produto, canal, vendedor ou região filtra todo o dashboard por aquele item. Use “Limpar filtros” para voltar.</li>
+        <li><strong>Modelo Power BI:</strong> o modelo dimensional (fato_vendas + dimensões) e as medidas DAX estão em <code>powerbi/</code>; as tabelas em CSV estão em <code>data/</code>. O dashboard web é o equivalente interativo do .pbix.</li>
+        <li><strong>Dados fictícios:</strong> nenhuma venda real, nenhum dado pessoal. O gerador acima reproduz o dataset com a semente 42.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Vendas PBI · projeto-baseline da série BI · código aberto (MIT) · <a href="https://github.com/ManoelVictorD/vendas-pbi">repositório no GitHub</a> · <a href="docs/architecture.md">arquitetura</a> · <a href="SECURITY.md">segurança</a></p>
+  </footer>
+
+  <script type="module" src="src/app.mjs"></script>
+</body>
+</html>
