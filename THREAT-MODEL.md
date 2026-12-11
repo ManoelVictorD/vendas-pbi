@@ -67,12 +67,7 @@ não haver dúvida.
 - **A27 Segurança de domínio:** N/A — o site usa domínio do GitHub Pages
   (`manoelvictord.github.io`), não domínio próprio.
 - **A28 Monitoramento:** `uptime.yml` (check horário + issue de alerta).
-- **A49 Canary tokens:** PENDENTE DE CRIAÇÃO VIA NAVEGADOR — a criação do
-  token URL exige a interface web da canarytokens.org; a API pública não
-  respondeu neste ambiente (tentativa registrada em 11/12/2026, retorno vazio).
-  A URL canary será plantada no README assim que criada, sem depender de
-  nenhuma outra entrega. Não é credencial (nunca canary de credencial — ela
-  tripularia o A1).
+- **A49 Canary tokens:** PLANTADA 11/12 — URL: https://canarytokens.com/tags/terms/n6ohkoo2p9acb1sxtf5jxaj25/post.jsp, alerta para victorduarterabelo@gmail.com (tipo URL, nunca credencial).
 - **A50 security.txt:** `/.well-known/security.txt` no site (RFC 9116).
 
 ## Exceções

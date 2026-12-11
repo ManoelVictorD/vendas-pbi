@@ -92,6 +92,7 @@ segurança estática do front-end (sem `innerHTML`/`eval`, CSP sem
 - CI com Gitleaks (histórico completo + trava A51), TruffleHog `--verify`,
   Trivy, Semgrep + SARIF, dependency review, Socket.dev, ZAP DAST semanal e
   OSSF Scorecard. Ver `SECURITY.md` e `THREAT-MODEL.md`.
+- **Canary token (A49):** tripwire de detecção — https://canarytokens.com/tags/terms/n6ohkoo2p9acb1sxtf5jxaj25/post.jsp — se alguém acessar essa URL, um alerta vai para o e-mail de monitoramento do mantenedor.
 
 ## Roadmap
 
