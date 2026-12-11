@@ -129,6 +129,36 @@ jobs:
         with:
           sarif_file: semgrep.sarif
 
+  codeql:
+    name: CodeQL (SAST, security-extended)
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Inicializar CodeQL
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        with:
+          languages: javascript-typescript
+          queries: security-extended
+
+      - name: Setup Node.js 24.24.0
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24.24.0
+          cache: npm
+
+      - name: Instalar dependências (npm)
+        run: npm ci
+
+      - name: Analisar (envia SARIF automaticamente)
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+
   dependency-review:
     name: Dependency review (PRs)
     runs-on: ubuntu-latest
