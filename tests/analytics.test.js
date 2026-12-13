@@ -226,6 +226,16 @@ describe("exportação CSV", () => {
     assert.ok(csv.includes("'+mal") && csv.includes("'-mal"));
   });
 
+  it("neutraliza fórmula com espaço(s) antes do sinal", () => {
+    const hostil = [
+      { id: 1, date: "2026-01-01", productName: " =2+2", category: " @SUM(A1)", channelName: "  +mal", sellerName: " -mal", regionName: "W", qty: 1, unitPrice: 1, total: 1 },
+    ];
+    const csv = salesToCsv(hostil);
+    assert.ok(csv.includes("' =2+2"), "espaço+fórmula sem neutralização");
+    assert.ok(csv.includes("' @SUM(A1)"));
+    assert.ok(csv.includes("'  +mal") && csv.includes("' -mal"));
+  });
+
   it("escapa aspas e ponto e vírgula dentro de campo", () => {
     const csv = salesToCsv([
       { id: 1, date: "2026-01-01", productName: 'Arroz "tipo 1"; premium', category: "X", channelName: "Y", sellerName: "Z", regionName: "W", qty: 1, unitPrice: 1, total: 1 },

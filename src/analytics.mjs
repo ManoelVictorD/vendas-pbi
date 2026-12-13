@@ -344,13 +344,15 @@ export function monthlySeries(sales) {
 
 // ---------------------------------------------------------------------------
 // Exportação CSV — com neutralização de injeção de fórmula (OWASP: CSV Injection).
-// Célula que começa com =, +, -, @, tab ou CR ganha prefixo de aspas simples.
+// Célula que começa com =, +, -, @, tab ou CR ganha prefixo de aspas
+// simples — inclusive com espaço(s) antes do sinal (" =2+2"), que
+// planilhas podem aparar e interpretar como fórmula.
 // ---------------------------------------------------------------------------
 const CSV_HEADERS = ["id", "data", "produto", "categoria", "canal", "vendedor", "regiao", "quantidade", "preco_unitario", "total"];
 
 export function csvEscape(value) {
   let text = String(value ?? "");
-  if (/^[=+\-@\t\r]/.test(text)) text = `'${text}`;
+  if (/^[\s\uFEFF]*[=+\-@]/.test(text) || /^[\t\r]/.test(text)) text = `'${text}`;
   if (/[";\n\r]/.test(text)) return `"${text.replace(/"/g, '""')}"`;
   return text;
 }

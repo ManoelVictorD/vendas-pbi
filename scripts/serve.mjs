@@ -1,9 +1,9 @@
 // Servidor estático mínimo para o console-check (A39) — sem dependência.
 // Uso: node scripts/serve.mjs [porta] — serve o diretório do projeto em
 // 127.0.0.1, com Content-Type correto e sem logar nada no console do navegador.
-import { createReadStream, existsSync, statSync } from "node:fs";
+import { createReadStream, existsSync, realpathSync, statSync } from "node:fs";
 import { createServer } from "node:http";
-import { extname, join, normalize, resolve } from "node:path";
+import { extname, join, normalize, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(join(new URL(".", import.meta.url).pathname, ".."));
@@ -21,17 +21,45 @@ const TYPES = {
   ".ico": "image/x-icon",
 };
 
+// Resolve o caminho pedido DENTRO da raiz ou devolve null. Duas travas:
+// (1) lexical com separador — "/../vendas-pbi-evil/x" (irmão cujo nome
+// começa com o da raiz) não passa, porque exige raiz + sep; (2) realpath
+// — symlink dentro da raiz apontando para fora também não passa.
+export function caminhoSeguro(raiz, pathname) {
+  let raizReal;
+  try {
+    raizReal = realpathSync(raiz);
+  } catch {
+    return null;
+  }
+  let decodificado;
+  try {
+    decodificado = decodeURIComponent(pathname);
+  } catch {
+    return null;
+  }
+  if (decodificado.includes("\0")) return null;
+  let caminho = normalize(join(raizReal, decodificado));
+  if (caminho !== raizReal && !caminho.startsWith(raizReal + sep)) return null;
+  if (!existsSync(caminho)) return null;
+  if (statSync(caminho).isDirectory()) caminho = join(caminho, "index.html");
+  if (!existsSync(caminho)) return null;
+  let real;
+  try {
+    real = realpathSync(caminho);
+  } catch {
+    return null;
+  }
+  if (real !== raizReal && !real.startsWith(raizReal + sep)) return null;
+  if (!statSync(real).isFile()) return null;
+  return real;
+}
+
 const server = createServer((req, res) => {
   try {
     const url = new URL(req.url ?? "/", "http://127.0.0.1");
-    let path = normalize(join(root, decodeURIComponent(url.pathname)));
-    if (!path.startsWith(root)) {
-      res.writeHead(400);
-      res.end("bad request");
-      return;
-    }
-    if (existsSync(path) && statSync(path).isDirectory()) path = join(path, "index.html");
-    if (!existsSync(path)) {
+    const path = caminhoSeguro(root, url.pathname);
+    if (!path) {
       res.writeHead(404);
       res.end("not found");
       return;
@@ -44,6 +72,9 @@ const server = createServer((req, res) => {
   }
 });
 
-server.listen(port, "127.0.0.1", () => {
-  console.log(`servindo ${root} em http://127.0.0.1:${port}/`);
-});
+// Só escuta quando executado direto (os testes importam caminhoSeguro).
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  server.listen(port, "127.0.0.1", () => {
+    console.log(`servindo ${root} em http://127.0.0.1:${port}/`);
+  });
+}
