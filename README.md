@@ -105,3 +105,6 @@ segurança estática do front-end (sem `innerHTML`/`eval`, CSP sem
 ## Licença
 
 MIT — ver `LICENSE`.
+
+
+Matriz de camadas de testes (baseline A65): [docs/MATRIZ-TESTES.md](docs/MATRIZ-TESTES.md).
