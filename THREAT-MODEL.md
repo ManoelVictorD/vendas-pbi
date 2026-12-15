@@ -137,3 +137,7 @@ superfície inexistente — probabilidade baixa nunca exclui ameaça.
 | 38 | Backup/ransomware/restore | N/A | superfície inexistente neste repo (backend/dados) — nunca por improbabilidade |
 | 39 | Log forjado/ausente | N/A | superfície inexistente neste repo (auth/backend) — nunca por improbabilidade |
 | 40 | Licença/acessibilidade/performance | aplicável | controles da baseline + evidência em CI (ver acima) |
+
+## A49 conferência nominal (15/12/2026)
+
+Conferência nominal sem acessar URL: os arquivos do repo trazem URLs de canário **divergentes** entre si (hashes distintos). Qual token é o válido não é provable localmente; unificação aguarda geração/confirmação com o cartão do Manoel — nenhum token inventado, nenhuma URL acessada ou removida. A trava atual confere presença do domínio, não igualdade nominal: registrado como gap até a unificação.
