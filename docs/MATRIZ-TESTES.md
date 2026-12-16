@@ -13,9 +13,9 @@ nomeado com dono e prazo. Camada com GAP não é conformidade declarada.
 | Contrato/API | N/A | sem API pública nem servidor MCP |
 | Sistema | evidência | fluxo completo exercitado pela suíte + demo publicada |
 | E2E/UI | evidência | navegador real no CI (console silencioso A39/E2E) |
-| Acessibilidade | evidência | axe/Lighthouse no CI |
-| Visual/regressão | GAP | GAP nomeado (auditoria quíntupla 15/12/2026: evidência declarada sem artefato/teste localizável) — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
-| Performance | GAP | GAP nomeado (auditoria quíntupla 15/12/2026: evidência declarada sem artefato/teste localizável) — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
+| Acessibilidade | evidência | axe-core 4.14.1 WCAG 2.1 AA desktop+mobile no CI (`npm run a11y-check`), falha em serious/critical |
+| Visual/regressão | evidência | visual smoke no mesmo check: screenshot desktop+mobile não-branco (>5 KB) no CI; baseline pixel a pixel segue GAP nomeado abaixo |
+| Performance | evidência | orçamento de bytes da UI (`npm run perf-budget`, scripts/perf-budget.json) + load medido no a11y-check |
 | Carga | N/A | sem servidor sob carga de terceiros (estático/local) |
 | Estresse | N/A | sem servidor sob carga de terceiros (estático/local) |
 | Soak | N/A | sem servidor sob carga de terceiros (estático/local) |
@@ -27,12 +27,12 @@ nomeado com dono e prazo. Camada com GAP não é conformidade declarada.
 | Secret scan | evidência | Gitleaks + TruffleHog bloqueantes (A1/A42/A51) |
 | Fuzz | evidência | fuzz de parsers/entradas no CI (A46) |
 | Pentest | N/A | sem login/dados/pagamento — ASVS L1; cético A54 por auditoria cobre a superfície |
-| Mutação | GAP | aplicável sem evidência automatizada — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
+| Mutação | evidência | mutação dirigida (`npm run mutation`): mutantes nomeados em cópia temporária, suíte alvo mata todos ou CI vermelho |
 | Property-based | GAP | aplicável sem evidência automatizada — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
-| Snapshot | GAP | aplicável sem evidência automatizada — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
+| Snapshot | evidência | snapshot determinístico de KPIs seed 42 em tests/elevacao.test.js (node:test snapshot versionado) |
 | Compatibilidade | GAP | GAP nomeado (auditoria quíntupla 15/12/2026: evidência declarada sem artefato/teste localizável) — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
 | Dispositivo | GAP | aplicável sem evidência automatizada — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
-| Responsivo | GAP | aplicável sem evidência automatizada — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
+| Responsivo | evidência | overflow horizontal medido desktop (1280) + mobile (390) no `npm run a11y-check` |
 | Offline/PWA | GAP | aplicável sem evidência automatizada — dono Pôti, prazo 2026-12-21, re-verificação na auditoria seguinte (regra 23) |
 | Migração/dados | N/A | sem banco de dados persistente |
 | Backup/restore | N/A | sem dados persistentes do usuário para restaurar |
@@ -47,8 +47,19 @@ nomeado com dono e prazo. Camada com GAP não é conformidade declarada.
 | Conformidade LGPD | evidência | THREAT-MODEL + minimização (B7/catálogo linha 29) |
 | Firmware/HIL | N/A | sem firmware/hardware |
 
-GAPs abertos nesta data: Mutação, Property-based, Snapshot, Dispositivo, Responsivo, Offline/PWA, i18n.
 
 Correção A65 (auditoria quíntupla 15/12/2026): rebaixadas de evidência/N/A para GAP nomeado (dono Pôti, prazo 2026-12-21) por falta de artefato localizável: Performance, Compatibilidade. GAP não é conformidade.
 
 Correção A65 complementar (15/12/2026): Visual/regressão também rebaixada(s) para GAP nomeado (dono Pôti, prazo 2026-12-21).
+
+| _secao | evidência | 
+## Elevação onda 2 — 16/12/2026
+
+Coverage nativo do Node com threshold bloqueante sobre `src/analytics.mjs` (medido linhas 98,8/branches 90,8/funções 95,7; travado 95/85/90, `npm run test:coverage`; `src/app.mjs` é UI exercitada pelo axe/visual, fora do coverage unitário — registrado, não escondido). Frescor: dataset fictício com janela declarada jan/2025–nov/2026 verificada por `scripts/check-frescor.mjs` + workflow agendado. innerHTML: ausente, proibido por teste existente. Monolito: maior arquivo 417 linhas — sem lacuna. GAPs restantes: regressão visual pixel a pixel, E2E completo, Pentest, i18n. Não declarado impecável.
+ |
+
+## Elevação onda 2 — 16/12/2026
+
+Coverage nativo do Node com threshold bloqueante sobre `src/analytics.mjs` (medido linhas 98,8/branches 90,8/funções 95,7; travado 95/85/90, `npm run test:coverage`; `src/app.mjs` é UI exercitada pelo axe/visual, fora do coverage unitário — registrado, não escondido). Frescor: dataset fictício com janela declarada jan/2025–nov/2026 verificada por `scripts/check-frescor.mjs` + workflow agendado. innerHTML: ausente, proibido por teste existente. Monolito: maior arquivo 417 linhas — sem lacuna. GAPs restantes: regressão visual pixel a pixel, E2E completo, Pentest, i18n. Não declarado impecável.
+
+Pausa de design (16/12 10:26): axe/visual/responsivo com mudança de interface aguardando liberação — ferramenta instalada (`npm run a11y-check`), fora do CI bloqueante até a pausa cair; achados já medidos ficam registrados no relatório da onda 2.

@@ -1,0 +1,8 @@
+exports[`snapshot determinístico de KPIs (seed 42) 1`] = `
+{
+  "receita": 64702.47,
+  "pedidos": 1500,
+  "ticket": 43.13,
+  "itens": 5253
+}
+`;

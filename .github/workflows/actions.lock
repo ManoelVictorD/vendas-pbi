@@ -52,6 +52,9 @@ workflows:
     # entrada existe vazia para o `gh actions-lock --verify` não falhar
     # com "workflow has no lockfile entry" (CI 48084317632, 08/12/2026).
     '.github/workflows/uptime.yml': []
+    '.github/workflows/frescor-dados.yml':
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
 dependencies:
     'actions/checkout@11d5960a326750d5838078e36cf38b85af677262':
         ref: 'v4.4.0'
@@ -173,3 +176,8 @@ dependencies:
         repo_id: 985558803
         uses:
             - 'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066'
+    'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
+        owner_id: 44036562
+        repo_id: 189476904

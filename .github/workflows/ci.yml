@@ -47,7 +47,11 @@ jobs:
           node --check scripts/console-check.mjs
 
       - name: Testes (node:test — 43 testes)
-        run: npm test
+        run: npm run test:coverage
+      - name: Elevação — mutação dirigida
+        run: npm run mutation
+      - name: Elevação — orçamento de performance
+        run: npm run perf-budget
 
   audit:
     name: Auditoria de dependências
