@@ -1,6 +1,14 @@
 // mutation-check.mjs — elevação onda 2 (16/12/2026): mutação dirigida.
 // Mutantes nomeados em cópias temporárias; a suíte alvo tem que matar
 // cada um. Mutante vivo = teste fraco = exit 1. Sem tocar o repo.
+//
+// Break ratchet medido (reconciliação itens C, 16/12/2026): o score
+// medido é 2/2 mutantes mortos = 100% (CI do HEAD ef62948, run
+// 49877280565, job Testes executando `npm run mutation` verde — a
+// ferramenta já reprovava com qualquer mutante vivo). O break fica
+// fixado nesse valor medido, nunca abaixo dele; ao adicionar mutantes,
+// o break só sobe (ou se mantém) com o novo score medido registrado.
+const thresholds = { break: 100 };
 import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -41,5 +49,11 @@ for (const [arquivo, original, mutado, descricao] of MUTANTES) {
     if (!morto) vivos += 1;
   } finally { rmSync(tmp, { recursive: true, force: true }); }
 }
-if (vivos > 0) { console.error(`FALHA: ${vivos} mutante(s) vivo(s).`); process.exit(1); }
-console.log(`OK: ${MUTANTES.length}/${MUTANTES.length} mutantes mortos.`);
+const mortos = MUTANTES.length - vivos;
+const score = MUTANTES.length === 0 ? 0 : (100 * mortos) / MUTANTES.length;
+console.log(`mutação: ${mortos}/${MUTANTES.length} mortos = score ${score}% (break: ${thresholds.break}%)`);
+if (score < thresholds.break) {
+  console.error(`FALHA: score ${score}% abaixo do break ${thresholds.break}% (${vivos} mutante(s) vivo(s)).`);
+  process.exit(1);
+}
+console.log(`OK: ${mortos}/${MUTANTES.length} mutantes mortos.`);

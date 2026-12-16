@@ -1,0 +1,34 @@
+name: Mutação (mutation-check)
+
+# Reconciliação itens C (16/12/2026): invocação agendada + manual da
+# ferramenta já presente (scripts/mutation-check.mjs, npm run mutation),
+# com break ratchet medido no próprio script (thresholds.break = 100,
+# score medido 2/2 mutantes mortos no CI). Mutante vivo reprova o job.
+# Actions pinadas por SHA, mesmas do frescor-dados.yml (actions.lock).
+on:
+  schedule:
+    - cron: '43 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mutacao:
+    name: mutação dirigida (break 100)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.24.0'
+          cache: npm
+      - name: Instalar dependências (npm)
+        run: npm ci
+      - name: Mutação dirigida (score abaixo do break reprova)
+        run: npm run mutation
