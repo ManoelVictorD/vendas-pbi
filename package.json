@@ -2,7 +2,9 @@
   "description": "Dashboard de vendas simples e padrão para pequena empresa: KPIs com tendência, evolução temporal, vendas por produto, canal, vendedor e região, filtros, drill-down e exportação CSV. Dados fictícios gerados localmente.",
   "devDependencies": {
     "axe-core": "4.14.1",
-    "playwright-core": "^1.55.0"
+    "playwright-core": "^1.55.0",
+    "pngjs": "7.0.0",
+    "typescript": "5.9.3"
   },
   "engines": {
     "node": ">=24.24.0"
@@ -18,7 +20,9 @@
     "perf-budget": "node scripts/perf-budget.mjs",
     "mutation": "node scripts/mutation-check.mjs",
     "test:coverage": "node --test --experimental-test-coverage --test-coverage-include='src/analytics.mjs' --test-coverage-lines=95 --test-coverage-branches=85 --test-coverage-functions=90 tests/*.test.js",
-    "check-frescor": "node scripts/check-frescor.mjs"
+    "check-frescor": "node scripts/check-frescor.mjs",
+    "test:qa-visual": "node scripts/qa-visual.mjs",
+    "typecheck": "tsc -p tsconfig.json"
   },
   "type": "module",
   "version": "1.0.0"

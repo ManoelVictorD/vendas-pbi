@@ -39,6 +39,8 @@
   </header>
 
   <main id="conteudo" class="conteudo">
+    <p class="estado-carregando" data-estado="carregando" role="status" aria-busy="true">Carregando as vendas do Mercadinho Bom Preço…</p>
+    <p class="estado-erro" data-estado="erro" role="alert" hidden></p>
     <section class="filtros" aria-label="Filtros">
       <div class="campo">
         <label for="filtro-canal">Canal</label>
@@ -138,7 +140,7 @@
         <h2 id="titulo-tabela">Top produtos no período</h2>
         <p class="cartao-subtitulo" id="tabela-subtitulo">Os 10 produtos com maior receita no período filtrado (12 produtos com vendas).</p>
       </div>
-      <div class="tabela-rolagem">
+      <div class="tabela-rolagem" tabindex="0" aria-label="Tabela de produtos (área rolável)">
         <table id="tabela-top-produtos">
           <thead>
             <tr>

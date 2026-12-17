@@ -90,7 +90,7 @@ a:hover { color: var(--laranja); }
   cursor: pointer;
 }
 .periodo button:hover { border-color: var(--laranja); color: var(--laranja-claro); }
-.periodo button.ativo { background: var(--laranja); border-color: var(--laranja); color: #fff; font-weight: 700; }
+.periodo button.ativo { background: var(--laranja-escuro); border-color: var(--laranja-escuro); color: #fff; font-weight: 700; }
 .periodo button:focus-visible, .botao:focus-visible, select:focus-visible, input:focus-visible, .barra:focus-visible {
   outline: 3px solid var(--laranja-claro);
   outline-offset: 2px;
@@ -101,7 +101,7 @@ a:hover { color: var(--laranja); }
   display: inline-block;
   border: none;
   border-radius: 8px;
-  background: var(--laranja);
+  background: var(--laranja-escuro);
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -240,3 +240,10 @@ tbody tr:hover { background: var(--creme); }
   .kpis { grid-template-columns: 1fr; }
   .kpi-valor { font-size: 1.4rem; }
 }
+
+/* Estados da UI (A95): carregando/vazio/erro na identidade do mercadinho. */
+.estado-carregando{font-weight:700;color:var(--laranja-escuro)}
+.estado-carregando::after{content:"";display:block;height:12px;margin-top:8px;border-radius:6px;background:linear-gradient(90deg,var(--creme-escuro) 25%,var(--laranja-claro) 50%,var(--creme-escuro) 75%);background-size:200% 100%;animation:brilho-vendas 1.4s ease-in-out infinite}
+@keyframes brilho-vendas{from{background-position:120% 0}to{background-position:-80% 0}}
+@media (prefers-reduced-motion: reduce){.estado-carregando::after{animation:none}}
+.estado-erro{border:1px solid var(--vermelho);background:#fef2f2;border-radius:var(--raio);padding:12px;font-weight:600}

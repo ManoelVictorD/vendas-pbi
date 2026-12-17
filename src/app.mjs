@@ -274,6 +274,8 @@ function renderActiveFilters() {
 }
 
 function render() {
+  const carregando = document.querySelector("[data-estado='carregando']");
+  if (carregando) carregando.remove();
   const range = periodRange(sales, filters.period);
   const current = filterSales(sales, filters);
   // Período anterior com os MESMOS filtros de dimensão (só o período muda).
@@ -397,6 +399,18 @@ function init() {
 
   document.getElementById("form-gerador").addEventListener("submit", (event) => {
     event.preventDefault();
+    const seedBruta = Number(document.getElementById("gerador-seed").value);
+    const countBruta = Number(document.getElementById("gerador-count").value);
+    const erroEl = document.querySelector("[data-estado='erro']");
+    if (!Number.isInteger(seedBruta) || seedBruta < 0 || seedBruta > 2147483647
+        || !Number.isInteger(countBruta) || countBruta < 100 || countBruta > 10000) {
+      if (erroEl) {
+        erroEl.hidden = false;
+        erroEl.textContent = "Erro: semente deve ser inteira entre 0 e 2147483647 e quantidade entre 100 e 10000. O dataset atual foi mantido — corrija e gere de novo.";
+      }
+      return;
+    }
+    if (erroEl) erroEl.hidden = true;
     const nextSeed = clampInt(document.getElementById("gerador-seed").value, 0, 2147483647, DEFAULT_SEED);
     const nextCount = clampInt(document.getElementById("gerador-count").value, 100, 10000, DEFAULT_COUNT);
     seed = nextSeed;

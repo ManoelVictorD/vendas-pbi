@@ -21,7 +21,7 @@
 # SEGURANÇA: nenhuma credencial — só um GET público. Sem `uses:` (nenhuma
 # Action de terceiros), então não há SHA para fixar — mas o workflow TEM
 # entrada no actions.lock (lista vazia `'.github/workflows/uptime.yml': []`):
-# o `gh actions-lock --verify` exige entrada para TODO workflow e falha com
+# o `gh actions-lock --verify` exige entrada para cada workflow e falha com
 # "workflow has no lockfile entry" sem ela. Permissões mínimas
 # (contents: read + issues: write só para abrir a issue de alerta).
 name: Monitoramento (uptime)

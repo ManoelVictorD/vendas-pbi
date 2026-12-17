@@ -1,0 +1,34 @@
+{
+  "dir": ".",
+  "base": "/",
+  "toolsDir": ".",
+  "entry": "index.html",
+  "keyText": "Vendas PBI",
+  "estados": {
+    "carregando": {
+      "delay": "**/src/app.mjs"
+    },
+    "vazio": {
+      "steps": [
+        {
+          "fill": "#filtro-busca",
+          "value": "produto-inexistente-xyz"
+        }
+      ],
+      "assertText": "Nenhum produto no período filtrado"
+    },
+    "erro": {
+      "steps": [
+        {
+          "evaluate": "() => { document.getElementById('gerador-count').value='5'; document.getElementById('form-gerador').dispatchEvent(new Event('submit',{cancelable:true})); }"
+        }
+      ],
+      "assertText": "Erro: semente deve ser inteira"
+    }
+  },
+  "baseline": "tests/visual/baseline-1440.png",
+  "maxDiffRatio": 0.045,
+  "axeMaxGraves": 0,
+  "overflowMaxPx": 1,
+  "settleMs": 700
+}

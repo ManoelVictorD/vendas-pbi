@@ -193,11 +193,14 @@ export function emptyFilters() {
   };
 }
 
-/** Valida filtros vindos da URL, do formulário ou do drill-down. Nunca lança. */
+/** Valida filtros vindos da URL, do formulário ou do drill-down. Nunca lança.
+ * @param {Record<string, unknown>} [raw] filtros não confiáveis
+ * @returns {ReturnType<typeof emptyFilters>} filtros validados
+ */
 export function sanitizeFilters(raw = {}) {
   const out = emptyFilters();
   if (typeof raw !== "object" || raw === null) return out;
-  if (PERIOD_PRESETS.includes(raw.period)) out.period = raw.period;
+  if (typeof raw.period === "string" && PERIOD_PRESETS.includes(raw.period)) out.period = raw.period;
   if (typeof raw.channel === "string" && (raw.channel === "todos" || CHANNELS.some((c) => c.id === raw.channel))) {
     out.channel = raw.channel;
   }
