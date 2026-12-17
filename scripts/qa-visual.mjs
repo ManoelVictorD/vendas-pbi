@@ -124,6 +124,9 @@ function escutaConsole(page, rotulo, ignorar = []) {
 
 async function abrePagina(viewport) {
   const contexto = await browser.newContext({ viewport: { width: viewport.width, height: viewport.height }, deviceScaleFactor: 1, colorScheme: "light", reducedMotion: "reduce", bypassCSP: true });
+  // cfg.initScript: determinismo (ex.: congelar relógio) antes de qualquer
+  // script da página — baseline não pode depender do dia da execução.
+  if (cfg.initScript) await contexto.addInitScript(cfg.initScript);
   return contexto.newPage();
 }
 

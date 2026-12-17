@@ -30,5 +30,6 @@
   "maxDiffRatio": 0.045,
   "axeMaxGraves": 0,
   "overflowMaxPx": 1,
-  "settleMs": 700
+  "settleMs": 700,
+  "initScript": "() => { const fixo = new Date('2026-12-17T15:00:00-03:00').getTime(); const Orig = Date; class DataFixa extends Orig { constructor(...a) { super(...(a.length ? a : [fixo])); } static now() { return fixo; } } window.Date = DataFixa; }"
 }
