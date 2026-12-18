@@ -52,7 +52,7 @@ Correção A65 (auditoria quíntupla 15/12/2026): rebaixadas de evidência/N/A p
 
 Correção A65 complementar (15/12/2026): Visual/regressão também rebaixada(s) para GAP nomeado (dono Pôti, prazo 2026-12-21).
 
-| _secao | evidência | 
+| _secao | evidência |
 ## Elevação onda 2 — 16/12/2026
 
 Coverage nativo do Node com threshold bloqueante sobre `src/analytics.mjs` (medido linhas 98,8/branches 90,8/funções 95,7; travado 95/85/90, `npm run test:coverage`; `src/app.mjs` é UI exercitada pelo axe/visual, fora do coverage unitário — registrado, não escondido). Frescor: dataset fictício com janela declarada jan/2025–nov/2026 verificada por `scripts/check-frescor.mjs` + workflow agendado. innerHTML: ausente, proibido por teste existente. Monolito: maior arquivo 417 linhas — sem lacuna. GAPs restantes: regressão visual pixel a pixel, E2E completo, Pentest, i18n. Não declarado impecável.

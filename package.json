@@ -22,7 +22,10 @@
     "test:coverage": "node --test --experimental-test-coverage --test-coverage-include='src/analytics.mjs' --test-coverage-lines=95 --test-coverage-branches=85 --test-coverage-functions=90 tests/*.test.js",
     "check-frescor": "node scripts/check-frescor.mjs",
     "test:qa-visual": "node scripts/qa-visual.mjs",
-    "typecheck": "tsc -p tsconfig.json"
+    "typecheck": "tsc -p tsconfig.json",
+    "teclado-check": "node scripts/teclado-check.mjs",
+    "format-check": "node scripts/format-check.mjs",
+    "lint": "node scripts/lint-real.mjs"
   },
   "type": "module",
   "version": "1.0.0"
