@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" lang="pt-BR" lang="pt-BR">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
   <!-- CSP via meta (GitHub Pages não permite header). Sem frame-ancestors aqui:
        a diretiva só vale por header HTTP e geraria mensagem no console (A39);
        a proteção contra framing é o frame-buster em src/app.mjs. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://github.com; style-src 'self' https://github.com; script-src 'self' https://github.com; font-src 'self' data: https://github.com; connect-src 'self' https://github.com; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23EA580C'/%3E%3Crect x='14' y='34' width='8' height='16' fill='%23FFF7ED'/%3E%3Crect x='28' y='24' width='8' height='26' fill='%23FFF7ED'/%3E%3Crect x='42' y='14' width='8' height='36' fill='%23FFF7ED'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="a11y-elevacao.css">
@@ -16,12 +16,6 @@
 <meta property="og:description" content="Dashboard de vendas simples e padrão para pequena empresa: KPIs com tendência, evolução temporal, vendas por produto, canal, vendedor e região, filtros, drill-down e exportação CSV">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<style data-elevacao-a11y>
-:focus-visible{outline:3px solid currentColor;outline-offset:2px}
-.skip-link{position:absolute;left:-9999px;top:0;padding:.6rem 1rem;background:#111827;color:#fff;z-index:9999}
-.skip-link:focus{left:0}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-</style>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
