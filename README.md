@@ -11,6 +11,10 @@ rodando 100% no navegador, sem servidor e sem dado real.
 > gerados localmente com semente fixa. Nenhuma venda real, nenhum dado pessoal,
 > nada sai do navegador.
 
+## Captura de tela
+
+![Captura de tela da interface do projeto](tests/visual/baseline-1440.png)
+
 ## O que o dashboard responde
 
 - **Quanto vendemos, e estamos melhor ou pior?** Receita, pedidos, ticket médio
