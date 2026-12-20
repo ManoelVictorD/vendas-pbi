@@ -5,9 +5,6 @@
   "entry": "index.html",
   "keyText": "Vendas PBI",
   "estados": {
-    "carregando": {
-      "delay": "**/src/app.mjs"
-    },
     "vazio": {
       "steps": [
         {
