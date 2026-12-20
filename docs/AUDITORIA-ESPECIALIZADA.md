@@ -72,6 +72,6 @@ bytes medidos, teto 71.200). Regressão nomeada em
 filtros e tabela pré-renderizados"). Re-verificação local sem
 interceptação: CLS 0,000 desktop e 0,000 mobile nas 3 repetições,
 console zero, suíte 53/53, lint, format-check e perf-budget
-verdes. AUD-04 PASSA após correção; demais auditores sem alteração
+verdes. AUD-04 acessibilidade/performance PASSA após correção, evidência: CLS desktop 0,458 para 0,000 e mobile 0,099 para 0,000 (re-verificação local sem interceptação, 3 repetições por viewport, 20/12/2026, console zero), regressão em `tests/design-kpis-prerender.test.js` ("CLS AUD-04: gráficos, filtros e tabela pré-renderizados"); demais auditores sem alteração
 nesta frente (disciplinas A98–A106 mantidas). A URL do canário A49
 nunca foi acessada.
