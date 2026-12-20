@@ -50,3 +50,28 @@ por linguagem; workflow `CI` reativado via API (`PUT actions/workflows/<id>/enab
 |---|---|---|
 | AUD-06 back-end/API/segurança | PASSA | Matriz CodeQL cobre `javascript-typescript` com security-extended e category por linguagem; workflow `CI` reativado via API (`PUT actions/workflows/<id>/enable`) antes do push. |
 | AUD-09 cético | PASSA | Linguagens presentes conferidas pela árvore do repo contra a matriz declarada, sem linguagem fora da análise. |
+
+## Auditoria especializada — confirmação CLS AUD-04 — 20/12/2026
+
+AUD-04 NÃO PASSA → corrigido na mesma passada. Confirmação servindo
+local sem interceptação (artefato da raiz em 127.0.0.1, Playwright/
+Chromium headless, 3 repetições por viewport): desktop 1440×900 CLS
+0,458 e mobile 390×844 CLS 0,099, deslocando cartão largo, grade de
+gráficos e KPIs. Causa raiz: gráficos SVG, opções dos filtros,
+resumo de filtros ativos e tabela top produtos só eram montados
+pelo módulo JS deferido após a primeira pintura (gráfico de
+evolução 0 → 352 px no desktop), e o aviso "Carregando…" era
+removido na inicialização — os KPIs já vinham pré-renderizados
+desde 16/12, o restante não. Correção na causa: estado inicial
+completo pré-renderizado no `index.html` (5 gráficos, 4 selects,
+filtros ativos, subtítulo de evolução e tabela), aviso de
+carregamento removido, JS substituindo com `replaceChildren()` sem
+duplicar e orçamento de bytes recalibrado com nota datada (70.137
+bytes medidos, teto 71.200). Regressão nomeada em
+`tests/design-kpis-prerender.test.js` ("CLS AUD-04: gráficos,
+filtros e tabela pré-renderizados"). Re-verificação local sem
+interceptação: CLS 0,000 desktop e 0,000 mobile nas 3 repetições,
+console zero, suíte 53/53, lint, format-check e perf-budget
+verdes. AUD-04 PASSA após correção; demais auditores sem alteração
+nesta frente (disciplinas A98–A106 mantidas). A URL do canário A49
+nunca foi acessada.

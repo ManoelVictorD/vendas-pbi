@@ -4,6 +4,6 @@
     "styles.css",
     "src"
   ],
-  "maxBytes": 61000,
-  "nota": "medido na elevação onda 2 (16/12/2026) + margem ~20%; estouro falha o CI"
+  "maxBytes": 71200,
+  "nota": "medido 20/12/2026 apos pre-renderizacao de graficos/filtros/tabela no HTML (correcao CLS AUD-04: 70137 bytes; budget = medido +1,5% ratchet apertado, era 61000 com conteudo so via JS)"
 }
