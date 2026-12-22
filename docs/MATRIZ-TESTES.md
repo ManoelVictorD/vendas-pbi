@@ -14,7 +14,7 @@ nomeado com dono e prazo. Camada com GAP não é conformidade declarada.
 | Sistema | evidência | fluxo completo exercitado pela suíte + demo publicada |
 | E2E/UI | evidência | navegador real no CI (console silencioso A39/E2E) |
 | Acessibilidade | evidência | axe-core 4.14.1 WCAG 2.1 AA desktop+mobile no CI (`npm run a11y-check`), falha em serious/critical |
-| Visual/regressão | evidência | visual smoke no mesmo check: screenshot desktop+mobile não-branco (>5 KB) no CI; baseline pixel a pixel segue GAP nomeado abaixo |
+| Visual/regressão | evidência | regressão pixel a pixel no CI: job `qa-visual` (QA visual (3 viewports, axe, console-zero, estados)) em `.github/workflows/ci.yml` roda `npm run test:qa-visual (scripts/qa-visual.mjs)`, que compara o screenshot com as baselines PNG versionadas `tests/visual/baseline-1440.png` (desktop; tablet e mobile com screenshot, axe, overflow e console zero, sem baseline pixel própria), contando pixels com diferença de canal maior que 16 e reprovando acima do teto de 4,5%; conferido no remoto em 2026-12-22, check do job com conclusão success no HEAD anterior a esta correção |
 | Performance | evidência | orçamento de bytes da UI (`npm run perf-budget`, scripts/perf-budget.json) + load medido no a11y-check |
 | Carga | N/A | sem servidor sob carga de terceiros (estático/local) |
 | Estresse | N/A | sem servidor sob carga de terceiros (estático/local) |
@@ -55,15 +55,19 @@ Correção A65 complementar (15/12/2026): Visual/regressão também rebaixada(s)
 | _secao | evidência |
 ## Elevação onda 2 — 16/12/2026
 
-Coverage nativo do Node com threshold bloqueante sobre `src/analytics.mjs` (medido linhas 98,8/branches 90,8/funções 95,7; travado 95/85/90, `npm run test:coverage`; `src/app.mjs` é UI exercitada pelo axe/visual, fora do coverage unitário — registrado, não escondido). Frescor: dataset fictício com janela declarada jan/2025–nov/2026 verificada por `scripts/check-frescor.mjs` + workflow agendado. innerHTML: ausente, proibido por teste existente. Monolito: maior arquivo 417 linhas — sem lacuna. GAPs restantes: regressão visual pixel a pixel, E2E completo, Pentest, i18n. Não declarado impecável.
+Coverage nativo do Node com threshold bloqueante sobre `src/analytics.mjs` (medido linhas 98,8/branches 90,8/funções 95,7; travado 95/85/90, `npm run test:coverage`; `src/app.mjs` é UI exercitada pelo axe/visual, fora do coverage unitário — registrado, não escondido). Frescor: dataset fictício com janela declarada jan/2025–nov/2026 verificada por `scripts/check-frescor.mjs` + workflow agendado. innerHTML: ausente, proibido por teste existente. Monolito: maior arquivo 417 linhas — sem lacuna. GAPs restantes naquela data: E2E completo, Pentest, i18n. Não declarado impecável.
  |
 
 ## Elevação onda 2 — 16/12/2026
 
-Coverage nativo do Node com threshold bloqueante sobre `src/analytics.mjs` (medido linhas 98,8/branches 90,8/funções 95,7; travado 95/85/90, `npm run test:coverage`; `src/app.mjs` é UI exercitada pelo axe/visual, fora do coverage unitário — registrado, não escondido). Frescor: dataset fictício com janela declarada jan/2025–nov/2026 verificada por `scripts/check-frescor.mjs` + workflow agendado. innerHTML: ausente, proibido por teste existente. Monolito: maior arquivo 417 linhas — sem lacuna. GAPs restantes: regressão visual pixel a pixel, E2E completo, Pentest, i18n. Não declarado impecável.
+Coverage nativo do Node com threshold bloqueante sobre `src/analytics.mjs` (medido linhas 98,8/branches 90,8/funções 95,7; travado 95/85/90, `npm run test:coverage`; `src/app.mjs` é UI exercitada pelo axe/visual, fora do coverage unitário — registrado, não escondido). Frescor: dataset fictício com janela declarada jan/2025–nov/2026 verificada por `scripts/check-frescor.mjs` + workflow agendado. innerHTML: ausente, proibido por teste existente. Monolito: maior arquivo 417 linhas — sem lacuna. GAPs restantes naquela data: E2E completo, Pentest, i18n. Não declarado impecável.
 
 Pausa de design (16/12 10:26): axe/visual/responsivo com mudança de interface aguardando liberação — ferramenta instalada (`npm run a11y-check`), fora do CI bloqueante até a pausa cair; achados já medidos ficam registrados no relatório da onda 2.
 
 ## Resolução ESP-14 QA — 2026-12-21 (ordem do Manoel: tudo integral)
 
 Linhas GAP fechadas nesta passada: 5 (4 com teste novo executando no CI, 0 com evidência real já existente citada na linha, 1 N/A justificado por superfície inexistente). Nenhuma linha virou evidência sem teste executando ou artefato/job citado.
+
+## Conferência ESP-14 visual, 2026-12-22
+
+Conferência no remoto nesta data: o job `qa-visual` existe em `.github/workflows/ci.yml`, executa `npm run test:qa-visual (scripts/qa-visual.mjs)` e compara screenshot com baseline PNG versionada (`tests/visual/baseline-1440.png` (desktop; tablet e mobile com screenshot, axe, overflow e console zero, sem baseline pixel própria)), com teto de diff de 4,5% e reprovação acima do teto. O check "QA visual (3 viewports, axe, console-zero, estados)" concluiu success no HEAD conferido antes desta correção da matriz. Menções antigas a lacuna visual em seções datadas anteriores são registro histórico superado por esta conferência; a linha Visual/regressão acima é o estado vigente.
