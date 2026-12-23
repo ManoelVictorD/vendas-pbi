@@ -36,7 +36,15 @@ test("Pentest: superficie sem sink, sem http e filtro saneado", () => {
   assert.doesNotMatch(app, /\beval\s*\(/);
   assert.doesNotMatch(app, /new Function\s*\(/);
   const saneado = sanitizeFilters({ periodo: "<script>", regiao: "'; DROP" });
-  assert.doesNotMatch(JSON.stringify(saneado), /<script>/);
+  assert.doesNotMatch(JSON.stringify(saneado), /<script\b[^>]*>/i);
+  // Allowlist de verdade: valor fora da lista cai para o padrao,
+  // inclusive tag em maiusculas com atributos (alerta CodeQL 9,
+  // js/bad-tag-filter, fechamento 23/12/2026).
+  const saneadoMaiusculas = sanitizeFilters({
+    period: '<SCRIPT src="x">alert(1)</SCRIPT>',
+    region: "'; DROP",
+  });
+  assert.doesNotMatch(JSON.stringify(saneadoMaiusculas), /<script\b[^>]*>/i);
   assert.match(css, /@media \(forced-colors: active\)/);
 });
 
