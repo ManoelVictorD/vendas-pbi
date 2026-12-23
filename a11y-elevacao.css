@@ -2,3 +2,42 @@
 .skip-link{position:absolute;left:-9999px;top:0;padding:.6rem 1rem;background:#111827;color:#fff;z-index:9999}
 .skip-link:focus{left:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Cores forcadas (ESP-16): tendencia positiva, negativa e neutra, periodo ativo e estado de erro nao dependem so da cor; tendencia se distingue por peso e sublinhado, periodo ativo vira Highlight. */
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  a { color: LinkText; }
+  button, input[type="button"], input[type="submit"] {
+    background: ButtonFace; color: ButtonText;
+    border: 1px solid ButtonText; box-shadow: none; }
+  button:disabled, input:disabled, select:disabled {
+    color: GrayText; border-color: GrayText; }
+  input, select, textarea { background: Field; color: FieldText;
+    border: 1px solid ButtonText; }
+  input[type="checkbox"], input[type="radio"], input[type="range"] {
+    accent-color: Highlight; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  .skip-link, .pular { background: Canvas; color: LinkText;
+    border: 1px solid CanvasText; }
+  ::selection { background: Highlight; color: HighlightText; }
+  .cartao, .kpi, .grafico { background: Canvas; color: CanvasText;
+    border: 1px solid CanvasText; box-shadow: none; }
+  .botao, .botao-claro, .botao-secundario { background: ButtonFace;
+    color: ButtonText; border: 1px solid ButtonText; }
+  .periodo.ativo, .periodo[aria-pressed="true"],
+  .filtros-ativos .ativo { background: Highlight; color: HighlightText;
+    border: 2px solid Highlight; font-weight: bold; }
+  .positiva, .negativa { font-weight: bold; text-decoration: underline; }
+  .neutra { font-weight: bold; }
+  .kpi-tendencia { border: 1px solid CanvasText; }
+  .estado-erro { border: 2px solid Highlight; font-weight: bold;
+    text-decoration: underline; }
+  .estado-carregando { border: 1px dashed GrayText; }
+  .barra { background: Highlight; border: 1px solid CanvasText; }
+  .fundo { background: Canvas; border: 1px solid CanvasText; }
+  .ponto-receita { background: CanvasText; border: 1px solid CanvasText; }
+  .campo input, .campo-busca input, .gerador-form input,
+  .gerador-form select { background: Field; color: FieldText;
+    border: 1px solid ButtonText; }
+  th, td { border: 1px solid CanvasText; }
+}

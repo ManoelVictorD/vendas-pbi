@@ -47,6 +47,10 @@ nomeado com dono e prazo. Camada com GAP não é conformidade declarada.
 | Conformidade LGPD | evidência | THREAT-MODEL + minimização (B7/catálogo linha 29) |
 | Firmware/HIL | N/A | sem firmware/hardware |
 
+GAPs abertos nesta data: nenhum (resolução ESP-14 2026-12-23; ver seção abaixo).
+
+
+## Correção A65 (auditoria quíntupla 15/12/2026)
 
 Correção A65 (auditoria quíntupla 15/12/2026): rebaixadas de evidência/N/A para GAP nomeado (dono Pôti, prazo 2026-12-21) por falta de artefato localizável: Performance, Compatibilidade. GAP não é conformidade.
 
@@ -71,3 +75,7 @@ Linhas GAP fechadas nesta passada: 5 (4 com teste novo executando no CI, 0 com e
 ## Conferência ESP-14 visual, 2026-12-22
 
 Conferência no remoto nesta data: o job `qa-visual` existe em `.github/workflows/ci.yml`, executa `npm run test:qa-visual (scripts/qa-visual.mjs)` e compara screenshot com baseline PNG versionada (`tests/visual/baseline-1440.png` (desktop; tablet e mobile com screenshot, axe, overflow e console zero, sem baseline pixel própria)), com teto de diff de 4,5% e reprovação acima do teto. O check "QA visual (3 viewports, axe, console-zero, estados)" concluiu success no HEAD conferido antes desta correção da matriz. Menções antigas a lacuna visual em seções datadas anteriores são registro histórico superado por esta conferência; a linha Visual/regressão acima é o estado vigente.
+
+## Resolução ESP-14 QA — 2026-12-23 (resolução integral, frente H)
+
+Linhas GAP fechadas nesta passada: 6 (6 com teste novo executando no CI em tests/resolucao-23-12.test.js, 0 com evidência real já existente citada na linha, 0 N/A justificado por superfície inexistente). Camadas provadas de novo nesta data: E2E completo, Pentest, i18n, Performance, Compatibilidade e Visual/regressão. As menções a lacuna nas seções datadas anteriores são registro histórico superado pela resolução ESP-14 de 21/12/2026 e por esta prova de 23/12/2026; as linhas da tabela acima são o estado vigente. Nenhuma linha virou evidência sem teste executando ou artefato/job citado. Na mesma passada, forced-colors real (ESP-16) entrou na folha de acessibilidade ligada pela página, com cores de sistema, borda, padrão de linha, peso e foco visível nos seletores reais de estado, e o RUNBOOK de operação (ESP-20) foi criado em docs/RUNBOOK.md a partir do README, dos workflows, de docs/SLO.md e de docs/ROLLBACK.md.
