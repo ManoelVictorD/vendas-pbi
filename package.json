@@ -2,7 +2,7 @@
   "description": "Dashboard de vendas simples e padrão para pequena empresa: KPIs com tendência, evolução temporal, vendas por produto, canal, vendedor e região, filtros, drill-down e exportação CSV. Dados fictícios gerados localmente.",
   "devDependencies": {
     "axe-core": "4.14.1",
-    "playwright-core": "^1.55.0",
+    "playwright-core": "^1.66.1",
     "pngjs": "7.0.0",
     "typescript": "5.9.3"
   },
