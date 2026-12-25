@@ -260,6 +260,6 @@ describe("formatação pt-BR", () => {
   it("formatTrend mostra sinal e vírgula decimal", () => {
     assert.equal(formatTrend(12.5), "+12,5%");
     assert.equal(formatTrend(-3), "-3%");
-    assert.equal(formatTrend(null), "—");
+    assert.equal(formatTrend(null), "-");
   });
 });
