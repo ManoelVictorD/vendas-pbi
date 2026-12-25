@@ -228,12 +228,12 @@ function renderTable(rows, totalRevenue) {
     const cells = [
       String(i + 1),
       row.label,
-      product?.category ?? "—",
+      product?.category ?? "-",
       formatBRL(row.revenue),
       formatNumber(row.orders),
       formatNumber(row.items),
       formatBRL(row.orders > 0 ? row.revenue / row.orders : 0),
-      totalRevenue > 0 ? `${((row.revenue / totalRevenue) * 100).toFixed(1).replace(".", ",")}%` : "—",
+      totalRevenue > 0 ? `${((row.revenue / totalRevenue) * 100).toFixed(1).replace(".", ",")}%` : "-",
     ];
     cells.forEach((value, j) => {
       const cell = document.createElement(j === 0 ? "th" : "td");
@@ -270,7 +270,7 @@ function renderActiveFilters() {
   node.appendChild(document.createTextNode("Filtros ativos: "));
   const strong = el("strong", {}, parts.join(" · "));
   node.appendChild(strong);
-  node.appendChild(document.createTextNode(" — clique numa barra para detalhar mais, ou em “Limpar filtros”."));
+  node.appendChild(document.createTextNode(", clique numa barra para detalhar mais, ou em “Limpar filtros”."));
 }
 
 function render() {
@@ -406,7 +406,7 @@ function init() {
         || !Number.isInteger(countBruta) || countBruta < 100 || countBruta > 10000) {
       if (erroEl) {
         erroEl.hidden = false;
-        erroEl.textContent = "Erro: semente deve ser inteira entre 0 e 2147483647 e quantidade entre 100 e 10000. O dataset atual foi mantido — corrija e gere de novo.";
+        erroEl.textContent = "Erro: semente deve ser inteira entre 0 e 2147483647 e quantidade entre 100 e 10000. O dataset atual foi mantido, corrija e gere de novo.";
       }
       return;
     }
@@ -419,7 +419,7 @@ function init() {
     document.getElementById("gerador-seed").value = String(seed);
     document.getElementById("gerador-count").value = String(count);
     document.getElementById("gerador-nota").textContent =
-      `Dataset atual: semente ${seed}, ${formatNumber(count)} vendas, jan/2025 – nov/2026. ` +
+      `Dataset atual: semente ${seed}, ${formatNumber(count)} vendas, jan/2025 a nov/2026. ` +
       `Os números do dashboard foram recalculados com o novo dataset.`;
     render();
   });
